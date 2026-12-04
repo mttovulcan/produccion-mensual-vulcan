@@ -191,5 +191,12 @@
     "operada": 20776,
     "fiscalizada": 20603,
     "obs": "(250) Cabillero\n* *MFC0050(50) Tubería Rota\n(400) Optimización\n* MFC0143(200) Postservicio\n* MFC0164(200) Postservicio\n* MFC0083(150*) RA-RC\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n(961) Balance negativo de la Segregación DCO."
+  },
+  "2026-11-29": {
+    "meta": 21300,
+    "metaLocked": false,
+    "operada": 22330,
+    "fiscalizada": 21368,
+    "obs": "(250) Cabillero\n* MFC0143(200) Bomba Mala\n* *MFC0050(50) Tubería Rota\n(200) Optimización\n* MFC0164(200) Postservicio\n* MFC0083(150*) RA-RC\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n1.016 Balance positivo de la Segregación DCO."
   }
 }
