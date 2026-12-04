@@ -19,9 +19,9 @@
   },
   "2026-12-04": {
     "meta": 21200,
-    "operada": null,
-    "fiscalizada": null,
-    "obs": ""
+    "operada": 21718,
+    "fiscalizada": 23968,
+    "obs": "(80) Cabillero\n* MFC0050(50) Tubería Rota \n* MFC0114(30) Bomba dañada.\n\n(100) Optimización\n* MFC0143(100) Postservicio\n* MFC0083(150*) RA-RC\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n308 Balance positivo de la Segregación DCO."
   },
   "2026-12-05": {
     "meta": 21200,
@@ -401,5 +401,33 @@
     "operada": 20664,
     "fiscalizada": 21459,
     "obs": "\"(345) Diferida de Cabillero\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0062(100) Bomba dañada.\n* MFC0089(100) Bomba dañada\n\n(780) Optimización\n* MFC0046(100') Postservicio.\n* MFC0139(150') Postservicio.\n* MFC0141(300') Postservicio.\n* MFC0151(280) Sin producción \n* MFC0193(100) Postservicio\n* MFC0140(100) Postservicio\n* MFC0074(100) Postservicio\n* MFC0102(100) Postservicio\n* MFC0059(100) Postservicio \n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n360 Balance de inventario de NAFTA del COB.\""
+  },
+  "2026-10-02": {
+    "meta": 21100,
+    "metaLocked": false,
+    "operada": 19329,
+    "fiscalizada": 19750,
+    "obs": "\"(345) Diferida de Cabillero\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0062(100) Bomba dañada.\n* MFC0089(100) Bomba dañada\n\n(580) Optimización\n* MFC0151(280) Sin producción \n* MFC0140(100) Postservicio\n* MFC0074(100) Postservicio\n* MFC0059(100) Postservicio \n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* *MFC0218(50') Reactivacion\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(600) Estabilización de la interfaz del tanque de Lavado 20005 por la especificacion del crudo de rebose hacia tanque de almacenamiento 55006.\n\n(705) Balance negativo de la segregación DCO.\""
+  },
+  "2026-10-03": {
+    "meta": 21100,
+    "metaLocked": false,
+    "operada": 20953,
+    "fiscalizada": 19874,
+    "obs": "\"(345) Diferida de Cabillero\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0062(100) Bomba dañada.\n* MFC0089(100) Bomba dañada\n\n(280) Optimización\n* MFC0151(280) Sin producción \n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* *MFC0218(50') Reactivacion\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n600 Incremento de la interfaz del tanque de Lavado 20005.\n\n(249) Balance negativo de la Segregación DCO.\""
+  },
+  "2026-10-04": {
+    "meta": 21100,
+    "metaLocked": false,
+    "operada": 21361,
+    "fiscalizada": 21054,
+    "obs": "\"(345) Diferida de Cabillero\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0062(100) Bomba dañada.\n* MFC0089(100) Bomba dañada\n\n(280) Optimización\n* MFC0151(280)  Deficiente\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* *MFC0218(50') Reactivacion\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(300) Disparo sin reenganche en circuito Pedro Vasquez, con potencial asociado de 26 pozos, 2.905 BNPD y 11.389 BBPD.\n\n600 Incremento en la Interfaz del tanque de lavado 40001.\n\n(384) Balance negativo de la Segregación DCO.\""
+  },
+  "2026-10-05": {
+    "meta": 21100,
+    "metaLocked": false,
+    "operada": 21448,
+    "fiscalizada": 21564,
+    "obs": "\"(505) Diferida de Cabillero\n* MFC0064(80) Bomba dañada.\n* MFC0110(65) Bomba dañada.\n* MFC0089(100) Bomba dañada.\n* MFC0114(30) Cabilla Suelta.\n* MFC0194(230) Cabilla Suelta.\n\n(100) Optimización\n* MFC0062(100) Postservicio\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* *MFC0218(50') Reactivacion\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(121) Balance negativo de la Segregación DCO.\""
   }
 }
