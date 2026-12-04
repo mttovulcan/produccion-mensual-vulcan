@@ -1,0 +1,1530 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Producción Mensual - Vulcan Energy</title>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+  <style>
+    :root {
+      --vulcan-blue: #00297A;
+      --vulcan-blue-light: #E8EEF9;
+      --vulcan-accent: #1E56B5;
+      --bg-white: #FFFFFF;
+      --text-dark: #1A202C;
+      --text-muted: #718096;
+      --border-color: #CBD5E0;
+      --success-green: #166534;
+      --success-bg: #DCFCE7;
+      --danger-red: #991B1B;
+      --danger-bg: #FEE2E2;
+      --warning-amber: #92400E;
+      --warning-bg: #FEF3C7;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background-color: #F7FAFC;
+      color: var(--text-dark);
+      padding: 16px;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      background: var(--bg-white);
+      border-radius: 8px;
+      box-shadow: 0 2px 10px rgba(0, 41, 122, 0.08);
+      padding: 20px 24px;
+    }
+
+    /* ENCABEZADO ESTILO IMAGEN */
+    .top-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--vulcan-blue);
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .logo-area {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .logo-area img {
+      height: 46px;
+      object-fit: contain;
+    }
+
+    .vulcan-wordmark {
+      font-size: 34px;
+      font-weight: 800;
+      color: var(--vulcan-blue);
+      letter-spacing: -1px;
+      font-family: 'Trebuchet MS', sans-serif;
+      display: flex;
+      align-items: center;
+    }
+
+    .vulcan-wordmark span.dot {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background: #48BB78;
+      border-radius: 50%;
+      margin-right: 2px;
+      margin-bottom: 18px;
+    }
+
+    .title-center {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 24px;
+      font-weight: 700;
+      color: #000000;
+      text-align: center;
+    }
+
+    .month-right {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .month-label {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 28px;
+      font-weight: 700;
+      color: var(--vulcan-blue);
+    }
+
+    .month-selector {
+      padding: 6px 10px;
+      border: 1px solid var(--border-color);
+      border-radius: 4px;
+      font-size: 14px;
+      color: var(--vulcan-blue);
+      font-weight: 600;
+      background: #fff;
+      cursor: pointer;
+    }
+
+    /* BARRA DE HERRAMIENTAS Y SINCRONIZACIÓN */
+    .toolbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #F1F5F9;
+      padding: 10px 14px;
+      border-radius: 6px;
+      margin: 14px 0;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 13px;
+    }
+
+    .toolbar-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 7px 14px;
+      border: none;
+      border-radius: 4px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .btn-primary {
+      background-color: var(--vulcan-blue);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--vulcan-accent);
+    }
+
+    .btn-outline {
+      background-color: #fff;
+      color: var(--vulcan-blue);
+      border: 1px solid var(--vulcan-blue);
+    }
+
+    .btn-outline:hover {
+      background-color: var(--vulcan-blue-light);
+    }
+
+    .btn-success {
+      background-color: #15803D;
+      color: #fff;
+    }
+
+    .btn-success:hover {
+      background-color: #166534;
+    }
+
+    .btn-excel {
+      background-color: #1D6F42;
+      color: #fff;
+    }
+
+    .btn-excel:hover {
+      background-color: #155732;
+    }
+
+    .status-badge {
+      padding: 4px 10px;
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    .status-local {
+      background: var(--warning-bg);
+      color: var(--warning-amber);
+    }
+
+    .status-cloud {
+      background: var(--success-bg);
+      color: var(--success-green);
+    }
+
+    /* TARJETAS KPI MENSUALES */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(195px, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .kpi-card {
+      background: #FFFFFF;
+      border: 1px solid #E2E8F0;
+      border-left: 4px solid var(--vulcan-blue);
+      border-radius: 6px;
+      padding: 10px 14px;
+    }
+
+    .kpi-title {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
+    .kpi-value {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--vulcan-blue);
+      margin-top: 4px;
+    }
+
+    .kpi-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    /* CALENDARIO MENSUAL */
+    .calendar-wrapper {
+      width: 100%;
+      overflow-x: auto;
+      margin-bottom: 20px;
+    }
+
+    table.calendar-table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      min-width: 980px;
+    }
+
+    table.calendar-table thead th {
+      text-align: left;
+      padding: 8px 10px;
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--vulcan-blue);
+      border-bottom: 2px solid var(--vulcan-blue);
+      background: #FFFFFF;
+      width: 14.28%;
+    }
+
+    table.calendar-table tbody tr:nth-child(odd) {
+      background-color: #FFFFFF;
+    }
+
+    table.calendar-table tbody tr:nth-child(even) {
+      background-color: var(--vulcan-blue-light);
+    }
+
+    table.calendar-table td {
+      vertical-align: top;
+      padding: 8px 10px;
+      height: 116px;
+      border: 1px solid #E2E8F0;
+      cursor: pointer;
+      transition: background-color 0.15s;
+      position: relative;
+    }
+
+    table.calendar-table td:hover:not(.other-month) {
+      outline: 2px solid var(--vulcan-accent);
+      outline-offset: -2px;
+    }
+
+    .day-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 6px;
+    }
+
+    .day-number {
+      font-family: Georgia, 'Times New Roman', serif;
+      font-size: 14px;
+      font-weight: 700;
+      color: #000000;
+    }
+
+    td.other-month .day-number {
+      color: #94A3B8;
+      font-weight: 600;
+    }
+
+    td.other-month {
+      cursor: default;
+    }
+
+    .compliance-pill {
+      font-size: 10px;
+      font-weight: 700;
+      padding: 1px 6px;
+      border-radius: 10px;
+    }
+
+    .pill-ok {
+      background: var(--success-bg);
+      color: var(--success-green);
+    }
+
+    .pill-low {
+      background: var(--danger-bg);
+      color: var(--danger-red);
+    }
+
+    .day-metrics {
+      font-size: 11.5px;
+      line-height: 1.45;
+    }
+
+    .metric-row {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    .metric-label {
+      color: #4A5568;
+      font-weight: 600;
+    }
+
+    .metric-val {
+      font-weight: 700;
+      color: #1A202C;
+    }
+
+    .metric-meta {
+      color: var(--vulcan-blue);
+    }
+
+    .obs-indicator {
+      margin-top: 4px;
+      font-size: 10.5px;
+      color: var(--danger-red);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      font-style: italic;
+    }
+
+    /* SECCIÓN INFERIOR: GRÁFICO Y PANEL DE OBSERVACIONES */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 20px;
+      margin-top: 16px;
+    }
+
+    @media (max-width: 1024px) {
+      .bottom-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .panel-box {
+      border: 1px solid #E2E8F0;
+      border-radius: 6px;
+      padding: 16px;
+      background: #FFFFFF;
+    }
+
+    .panel-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid var(--vulcan-blue);
+      padding-bottom: 8px;
+      margin-bottom: 12px;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .panel-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--vulcan-blue);
+    }
+
+    .chart-legend-note {
+      font-size: 11.5px;
+      color: #4A5568;
+      margin-bottom: 8px;
+    }
+
+    .chart-container {
+      position: relative;
+      height: 290px;
+      width: 100%;
+    }
+
+    .obs-list {
+      max-height: 310px;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .obs-item {
+      border-left: 3px solid var(--danger-red);
+      background: #FFF5F5;
+      padding: 8px 12px;
+      border-radius: 0 4px 4px 0;
+      font-size: 12.5px;
+    }
+
+    .obs-item.info-obs {
+      border-left-color: var(--vulcan-blue);
+      background: #F0F4F8;
+    }
+
+    .obs-item-header {
+      display: flex;
+      justify-content: space-between;
+      font-weight: 700;
+      color: var(--vulcan-blue);
+      margin-bottom: 3px;
+    }
+
+    .obs-item-diff {
+      color: var(--danger-red);
+      font-weight: 700;
+    }
+
+    .obs-item-text {
+      color: #2D3748;
+      line-height: 1.45;
+      white-space: pre-line;
+    }
+
+    /* PIE DE PÁGINA */
+    .footer-credit {
+      margin-top: 20px;
+      padding-top: 10px;
+      border-top: 1px solid #E2E8F0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .footer-credit strong {
+      color: var(--vulcan-blue);
+    }
+
+    /* MODALES */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      z-index: 1000;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+
+    .modal-backdrop.active {
+      display: flex;
+    }
+
+    .modal-card {
+      background: #fff;
+      border-radius: 8px;
+      width: 100%;
+      max-width: 480px;
+      padding: 20px 24px;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+    }
+
+    .modal-title {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--vulcan-blue);
+      margin-bottom: 14px;
+      border-bottom: 1px solid #E2E8F0;
+      padding-bottom: 8px;
+    }
+
+    .form-group {
+      margin-bottom: 12px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: #334155;
+      margin-bottom: 4px;
+    }
+
+    .form-group input,
+    .form-group textarea,
+    .form-group select {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid #CBD5E0;
+      border-radius: 4px;
+      font-size: 13.5px;
+      font-family: inherit;
+    }
+
+    .form-group input[readonly] {
+      background-color: #F1F5F9;
+      color: #334155;
+      font-weight: 700;
+      cursor: not-allowed;
+    }
+
+    .field-note {
+      font-size: 11px;
+      color: #64748B;
+      margin-top: 3px;
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-top: 16px;
+    }
+
+    /* ESTILOS DE IMPRESIÓN / EXPORTACIÓN PDF NÍTIDA */
+    @page {
+      size: landscape;
+      margin: 10mm;
+    }
+
+    @media print {
+      * {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+      }
+
+      body {
+        background: #FFFFFF !important;
+        padding: 0 !important;
+        font-size: 11px;
+      }
+
+      .container {
+        box-shadow: none !important;
+        border-radius: 0 !important;
+        padding: 0 !important;
+        max-width: 100% !important;
+        width: 100% !important;
+      }
+
+      .toolbar,
+      .no-print {
+        display: none !important;
+      }
+
+      .kpi-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 8px;
+        margin-bottom: 10px;
+        break-inside: avoid;
+      }
+
+      .kpi-value {
+        font-size: 16px;
+      }
+
+      .calendar-wrapper {
+        overflow: visible !important;
+        margin-bottom: 12px;
+      }
+
+      table.calendar-table {
+        min-width: 100% !important;
+        width: 100% !important;
+      }
+
+      table.calendar-table thead th {
+        padding: 5px 6px;
+        font-size: 12px;
+      }
+
+      table.calendar-table td {
+        height: 86px !important;
+        padding: 4px 6px !important;
+        border: 1px solid #CBD5E0 !important;
+      }
+
+      .day-metrics {
+        font-size: 10px;
+        line-height: 1.3;
+      }
+
+      .obs-indicator {
+        font-size: 9.5px;
+      }
+
+      .bottom-grid {
+        display: block !important;
+        margin-top: 8px;
+      }
+
+      .panel-box {
+        margin-bottom: 12px;
+        padding: 12px;
+        border: 1px solid #CBD5E0 !important;
+        break-inside: avoid;
+      }
+
+      .chart-container {
+        height: 240px !important;
+      }
+
+      .obs-list {
+        max-height: none !important;
+        overflow: visible !important;
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 8px;
+      }
+
+      .obs-item {
+        break-inside: avoid !important;
+        page-break-inside: avoid !important;
+        padding: 7px 10px;
+        font-size: 11px;
+        border: 1px solid #E2E8F0;
+        border-left-width: 3.5px;
+      }
+
+      .footer-credit {
+        margin-top: 10px;
+        padding-top: 6px;
+        break-inside: avoid;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- ENCABEZADO -->
+    <header class="top-header">
+      <div class="logo-area">
+        <img src="logo.png" alt="Vulcan Logo" onerror="this.style.display='none'; document.getElementById('fallbackLogo').style.display='flex';" />
+        <div id="fallbackLogo" class="vulcan-wordmark" style="display:none;">
+          <span class="dot"></span>vulcan
+        </div>
+      </div>
+
+      <div class="title-center">Producción Mensual</div>
+
+      <div class="month-right">
+        <span id="monthDisplayTitle" class="month-label">Diciembre 2026</span>
+        <input type="month" id="monthPicker" class="month-selector no-print" value="2026-12" />
+      </div>
+    </header>
+
+    <!-- BARRA DE HERRAMIENTAS Y SINCRONIZACIÓN -->
+    <div class="toolbar no-print">
+      <div class="toolbar-group">
+        <button class="btn btn-outline" onclick="openCloudModal()">⚙️ Configurar Token Nube (GitHub)</button>
+        <button class="btn btn-outline" onclick="loadFromRepoOrCloud()">🔄 Sincronizar Nube / Metas</button>
+        <label class="btn btn-outline" style="margin:0;">
+          📄 Cargar CSV/TXT Metas Local
+          <input type="file" id="txtMetaInput" accept=".txt,.csv" style="display:none;" onchange="handleLocalTxtUpload(event)" />
+        </label>
+      </div>
+
+      <div class="toolbar-group">
+        <span id="syncStatusBadge" class="status-badge status-local">mttovulcan/produccion-mensual-vulcan (Sin Token)</span>
+        <button class="btn btn-success" onclick="saveToGitHubCloud()">☁️ Guardar Cambios en Nube</button>
+        <button class="btn btn-excel" onclick="exportToExcelCSV()">📊 Descargar Excel (.csv)</button>
+        <button class="btn btn-primary" onclick="window.print()">🖨️ Imprimir / Guardar PDF</button>
+      </div>
+    </div>
+
+    <!-- TARJETAS RESUMEN DEL MES (META ASOCIADA A PRODUCCIÓN OPERADA) -->
+    <section class="kpi-grid">
+      <div class="kpi-card">
+        <div class="kpi-title">Meta Mes (Plan)</div>
+        <div class="kpi-value" id="kpiMetaTotal">0 bbl</div>
+        <div class="kpi-sub" id="kpiMetaProm">Prom. planificado: 0 bbl/d</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-title">Producción Operada Real</div>
+        <div class="kpi-value" id="kpiOperadaTotal">0 bbl</div>
+        <div class="kpi-sub" id="kpiOperadaProm">Prom. real (días cargados): 0 bbl/d</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-title">Cumplimiento Operada vs Meta</div>
+        <div class="kpi-value" id="kpiCumplimiento">0.0%</div>
+        <div class="kpi-sub" id="kpiDiferencia">Desviación real: 0 bbl</div>
+      </div>
+      <div class="kpi-card">
+        <div class="kpi-title">Producción Fiscalizada</div>
+        <div class="kpi-value" id="kpiFiscalizadaTotal">0 bbl</div>
+        <div class="kpi-sub" id="kpiFiscalizadaProm">Prom. fiscalizada: 0 bbl/d</div>
+      </div>
+    </section>
+
+    <!-- CRONOGRAMA MENSUAL -->
+    <section class="calendar-wrapper">
+      <table class="calendar-table">
+        <thead>
+          <tr>
+            <th>domingo</th>
+            <th>lunes</th>
+            <th>martes</th>
+            <th>miércoles</th>
+            <th>jueves</th>
+            <th>viernes</th>
+            <th>sábado</th>
+          </tr>
+        </thead>
+        <tbody id="calendarBody">
+          <!-- Generado dinámicamente -->
+        </tbody>
+      </table>
+    </section>
+
+    <!-- GRÁFICO DIARIO DE LÍNEAS Y PANEL DE OBSERVACIONES -->
+    <section class="bottom-grid">
+      <div class="panel-box">
+        <div class="panel-header">
+          <span class="panel-title">Tendencia Diaria: Meta vs. Operada y Fiscalizada</span>
+        </div>
+        <p class="chart-legend-note">
+          Los puntos en <strong style="color:#DC2626;">rojo ampliado</strong> sobre la línea de Producción Operada resaltan los días con desviación por debajo de la meta.
+        </p>
+        <div class="chart-container">
+          <canvas id="productionChart"></canvas>
+        </div>
+      </div>
+
+      <div class="panel-box">
+        <div class="panel-header">
+          <span class="panel-title">Observaciones y Desviaciones (Operada vs. Meta)</span>
+          <button class="btn btn-outline no-print" style="padding:4px 8px; font-size:11px;" onclick="openDayModal(selectedDateKey)">+ Agregar Nota</button>
+        </div>
+        <div class="obs-list" id="observationsPanel">
+          <!-- Generado dinámicamente -->
+        </div>
+      </div>
+    </section>
+
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer-credit">
+      <span>Control Operativo de Producción Mensual — Vulcan Energy</span>
+      <span>Desarrollado por <strong>Ing. Karli Jiménez</strong></span>
+    </footer>
+  </div>
+
+  <!-- MODAL PARA EDITAR DÍA -->
+  <div class="modal-backdrop" id="dayModal">
+    <div class="modal-card">
+      <div class="modal-title" id="dayModalTitle">Registro Diario: 2026-12-01</div>
+      <div class="form-group">
+        <label>Meta Operada Programada del Día (bbl)</label>
+        <input type="number" id="inputMeta" step="0.01" placeholder="Ej. 21000" />
+        <div class="field-note" id="metaLockNote"></div>
+      </div>
+      <div class="form-group">
+        <label>Producción Operada Real (bbl)</label>
+        <input type="number" id="inputOperada" step="0.01" placeholder="Ej. 20850" />
+      </div>
+      <div class="form-group">
+        <label>Producción Fiscalizada (bbl)</label>
+        <input type="number" id="inputFiscalizada" step="0.01" placeholder="Ej. 20700" />
+      </div>
+      <div class="form-group">
+        <label>Motivo de Desviación / Observación Operativa</label>
+        <textarea id="inputObservacion" placeholder="Explique fallas eléctricas, diferimiento por mantenimiento, parada de bomba multifásica, pozos diferidos, etc."></textarea>
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-outline" onclick="closeDayModal()">Cancelar</button>
+        <button class="btn btn-primary" onclick="saveDayData()">Aplicar al Día</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL CONFIGURACIÓN NUBE (GITHUB API TOKEN) -->
+  <div class="modal-backdrop" id="cloudModal">
+    <div class="modal-card">
+      <div class="modal-title">Conexión a la Nube (Repositorio GitHub)</div>
+      <p style="font-size:12px; color:#4A5568; margin-bottom:12px;">
+        El token se guarda localmente en su navegador para leer el archivo de metas y guardar la producción en formato JSON directamente en <strong>mttovulcan/produccion-mensual-vulcan</strong>.
+      </p>
+      <div class="form-group">
+        <label>Usuario / Organización GitHub</label>
+        <input type="text" id="ghOwner" placeholder="mttovulcan" />
+      </div>
+      <div class="form-group">
+        <label>Nombre del Repositorio</label>
+        <input type="text" id="ghRepo" placeholder="produccion-mensual-vulcan" />
+      </div>
+      <div class="form-group">
+        <label>Rama (Branch)</label>
+        <input type="text" id="ghBranch" value="main" />
+      </div>
+      <div class="form-group">
+        <label>Ruta del archivo CSV/TXT de Metas en el Repo</label>
+        <input type="text" id="ghMetaTxtPath" value="metas_diciembre_2026.csv" />
+      </div>
+      <div class="form-group">
+        <label>Ruta del archivo JSON de Datos en el Repo</label>
+        <input type="text" id="ghDataJsonPath" value="produccion_diciembre_2026.json" />
+      </div>
+      <div class="form-group">
+        <label>Personal Access Token (GitHub Fine-grained o Classic con permiso repo)</label>
+        <input type="password" id="ghToken" placeholder="ghp_xxxxxxxxxxxxxxxxxxxx" />
+      </div>
+      <div class="modal-actions">
+        <button class="btn btn-outline" onclick="closeCloudModal()">Cerrar</button>
+        <button class="btn btn-primary" onclick="saveCloudConfig()">Guardar y Sincronizar</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    let currentYear = 2026;
+    let currentMonth = 11;
+    let selectedDateKey = '2026-12-01';
+    let chartInstance = null;
+    let productionData = {};
+
+    const monthNames = [
+      'Enero', 'Febrero', 'Marzo', 'Abril', 'Mayo', 'Junio',
+      'Julio', 'Agosto', 'Septiembre', 'Octubre', 'Noviembre', 'Diciembre'
+    ];
+
+    document.addEventListener('DOMContentLoaded', () => {
+      loadCloudConfigToInputs();
+      loadLocalStorage();
+      document.getElementById('monthPicker').addEventListener('change', (e) => {
+        const [y, m] = e.target.value.split('-').map(Number);
+        currentYear = y;
+        currentMonth = m - 1;
+        updateMonthHeader();
+        renderAll();
+      });
+
+      updateMonthHeader();
+      loadFromRepoOrCloud();
+    });
+
+    function updateMonthHeader() {
+      document.getElementById('monthDisplayTitle').textContent = `${monthNames[currentMonth]} ${currentYear}`;
+      const mm = String(currentMonth + 1).padStart(2, '0');
+      selectedDateKey = `${currentYear}-${mm}-01`;
+    }
+
+    function normalizeDateKey(rawDate) {
+      const s = rawDate.trim();
+      if (/^\d{4}-\d{2}-\d{2}$/.test(s)) {
+        return s;
+      }
+      const dmyMatch = s.match(/^(\d{1,2})[\/\-](\d{1,2})[\/\-](\d{4})$/);
+      if (dmyMatch) {
+        const dd = dmyMatch[1].padStart(2, '0');
+        const mm = dmyMatch[2].padStart(2, '0');
+        const yyyy = dmyMatch[3];
+        return `${yyyy}-${mm}-${dd}`;
+      }
+      if (/^\d{1,2}$/.test(s)) {
+        const dd = s.padStart(2, '0');
+        const mm = String(currentMonth + 1).padStart(2, '0');
+        return `${currentYear}-${mm}-${dd}`;
+      }
+      return '';
+    }
+
+    function parseMetaTxt(txtContent) {
+      const lines = txtContent.split(/\r?\n/);
+      let updatedCount = 0;
+
+      lines.forEach(line => {
+        const clean = line.trim();
+        if (!clean || clean.startsWith('#')) return;
+
+        const parts = clean.split(/[,;|\t]+/).map(s => s.trim());
+        if (parts.length < 2) return;
+
+        if (/^fecha$/i.test(parts[0]) || /^date$/i.test(parts[0])) return;
+
+        const dateKey = normalizeDateKey(parts[0]);
+        const metaVal = parseFloat(parts[1].replace(/\s+/g, '').replace(',', '.'));
+
+        if (!dateKey || isNaN(metaVal)) return;
+
+        if (!productionData[dateKey]) {
+          productionData[dateKey] = {
+            meta: metaVal,
+            metaLocked: true,
+            operada: null,
+            fiscalizada: null,
+            obs: ''
+          };
+        } else {
+          productionData[dateKey].meta = metaVal;
+          productionData[dateKey].metaLocked = true;
+        }
+        updatedCount++;
+      });
+
+      return updatedCount;
+    }
+
+    function handleLocalTxtUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const count = parseMetaTxt(e.target.result);
+        saveLocalStorage();
+        renderAll();
+        alert(`Se cargaron y bloquearon ${count} metas diarias desde ${file.name}.`);
+      };
+      reader.readAsText(file);
+    }
+
+    function exportToExcelCSV() {
+      const daysInMonth = new Date(currentYear, currentMonth + 1, 0).getDate();
+      const mm = String(currentMonth + 1).padStart(2, '0');
+
+      const escapeCsv = (val) => {
+        const str = String(val ?? '');
+        return `"${str.replace(/"/g, '""')}"`;
+      };
+
+      const rows = [
+        ['Fecha', 'Meta Operada (bbl)', 'Producción Operada (bbl)', 'Producción Fiscalizada (bbl)', 'Desviación Operada vs Meta (bbl)', 'Cumplimiento Operada (%)', 'Observación / Motivo']
+      ];
+
+      let sumMeta = 0;
+      let sumMetaOpDays = 0;
+      let sumOp = 0;
+      let sumFisc = 0;
+      let opDays = 0;
+
+      for (let d = 1; d <= daysInMonth; d++) {
+        const dd = String(d).padStart(2, '0');
+        const dateKey = `${currentYear}-${mm}-${dd}`;
+        const rec = productionData[dateKey] || { meta: 0, operada: null, fiscalizada: null, obs: '' };
+
+        const meta = Number(rec.meta) || 0;
+        const op = rec.operada !== null && rec.operada !== '' ? Number(rec.operada) : null;
+        const fisc = rec.fiscalizada !== null && rec.fiscalizada !== '' ? Number(rec.fiscalizada) : null;
+
+        if (meta > 0) sumMeta += meta;
+        if (op !== null) {
+          sumOp += op;
+          opDays++;
+          if (meta > 0) sumMetaOpDays += meta;
+        }
+        if (fisc !== null) sumFisc += fisc;
+
+        const diff = (op !== null && meta > 0) ? (op - meta).toFixed(2) : '';
+        const pct = (op !== null && meta > 0) ? ((op / meta) * 100).toFixed(1) : '';
+
+        rows.push([
+          dateKey,
+          meta > 0 ? meta : '',
+          op !== null ? op : '',
+          fisc !== null ? fisc : '',
+          diff,
+          pct,
+          rec.obs || ''
+        ].map(escapeCsv));
+      }
+
+      const promOp = opDays > 0 ? (sumOp / opDays).toFixed(2) : '0.00';
+      const cumpTotal = sumMetaOpDays > 0 ? ((sumOp / sumMetaOpDays) * 100).toFixed(1) : '0.0';
+      const diffTotal = (sumOp - sumMetaOpDays).toFixed(2);
+
+      rows.push([]);
+      rows.push(['RESUMEN MENSUAL', '', '', '', '', '', ''].map(escapeCsv));
+      rows.push(['Meta Mes (Plan)', sumMeta, 'Total Operada', sumOp, 'Promedio Operada (bbl/d)', promOp, ''].map(escapeCsv));
+      rows.push(['Total Fiscalizada', sumFisc, 'Cumplimiento Real (%)', cumpTotal, 'Desviación Real (bbl)', diffTotal, ''].map(escapeCsv));
+      rows.push(['Desarrollado por', 'Ing. Karli Jiménez', '', '', '', '', ''].map(escapeCsv));
+
+      const csvContent = '\uFEFF' + rows.map(r => r.join(';')).join('\r\n');
+      const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `produccion_mensual_${currentYear}_${mm}.csv`;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    function getCloudConfig() {
+      return {
+        owner: localStorage.getItem('gh_owner') || 'mttovulcan',
+        repo: localStorage.getItem('gh_repo') || 'produccion-mensual-vulcan',
+        branch: localStorage.getItem('gh_branch') || 'main',
+        metaTxtPath: localStorage.getItem('gh_meta_txt') || 'metas_diciembre_2026.csv',
+        dataJsonPath: localStorage.getItem('gh_data_json') || 'produccion_diciembre_2026.json',
+        token: localStorage.getItem('gh_token') || ''
+      };
+    }
+
+    function loadCloudConfigToInputs() {
+      const cfg = getCloudConfig();
+      document.getElementById('ghOwner').value = cfg.owner;
+      document.getElementById('ghRepo').value = cfg.repo;
+      document.getElementById('ghBranch').value = cfg.branch;
+      document.getElementById('ghMetaTxtPath').value = cfg.metaTxtPath;
+      document.getElementById('ghDataJsonPath').value = cfg.dataJsonPath;
+      document.getElementById('ghToken').value = cfg.token;
+      updateSyncBadge();
+    }
+
+    function saveCloudConfig() {
+      localStorage.setItem('gh_owner', document.getElementById('ghOwner').value.trim() || 'mttovulcan');
+      localStorage.setItem('gh_repo', document.getElementById('ghRepo').value.trim() || 'produccion-mensual-vulcan');
+      localStorage.setItem('gh_branch', document.getElementById('ghBranch').value.trim() || 'main');
+      localStorage.setItem('gh_meta_txt', document.getElementById('ghMetaTxtPath').value.trim() || 'metas_diciembre_2026.csv');
+      localStorage.setItem('gh_data_json', document.getElementById('ghDataJsonPath').value.trim() || 'produccion_diciembre_2026.json');
+      localStorage.setItem('gh_token', document.getElementById('ghToken').value.trim());
+      closeCloudModal();
+      updateSyncBadge();
+      loadFromRepoOrCloud();
+    }
+
+    function updateSyncBadge() {
+      const cfg = getCloudConfig();
+      const badge = document.getElementById('syncStatusBadge');
+      if (cfg.token && cfg.owner && cfg.repo) {
+        badge.className = 'status-badge status-cloud';
+        badge.textContent = `Conectado: ${cfg.owner}/${cfg.repo}`;
+      } else {
+        badge.className = 'status-badge status-local';
+        badge.textContent = `${cfg.owner}/${cfg.repo} (Sin Token)`;
+      }
+    }
+
+    async function loadFromRepoOrCloud() {
+      const cfg = getCloudConfig();
+      const headers = cfg.token ? { Authorization: `Bearer ${cfg.token}`, Accept: 'application/vnd.github.v3+json' } : {};
+
+      if (cfg.owner && cfg.repo) {
+        try {
+          const jsonUrl = `https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/${cfg.dataJsonPath}?ref=${cfg.branch}`;
+          const resJson = await fetch(jsonUrl, { headers, cache: 'no-store' });
+          if (resJson.ok) {
+            const fileObj = await resJson.json();
+            const decoded = decodeURIComponent(escape(atob(fileObj.content.replace(/\n/g, ''))));
+            const cloudData = JSON.parse(decoded);
+            productionData = { ...productionData, ...cloudData };
+          }
+        } catch (err) {
+          console.warn('No se pudo cargar JSON desde GitHub API:', err);
+        }
+
+        try {
+          const txtUrl = `https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/${cfg.metaTxtPath}?ref=${cfg.branch}`;
+          const resTxt = await fetch(txtUrl, { headers, cache: 'no-store' });
+          if (resTxt.ok) {
+            const txtObj = await resTxt.json();
+            const decodedTxt = decodeURIComponent(escape(atob(txtObj.content.replace(/\n/g, ''))));
+            parseMetaTxt(decodedTxt);
+          }
+        } catch (err) {
+          console.warn('No se pudo cargar archivo de metas desde GitHub API:', err);
+        }
+      } else {
+        try {
+          const resRel = await fetch(cfg.metaTxtPath, { cache: 'no-store' });
+          if (resRel.ok) {
+            const txt = await resRel.text();
+            parseMetaTxt(txt);
+          }
+        } catch (e) {}
+      }
+
+      saveLocalStorage();
+      renderAll();
+    }
+
+    async function saveToGitHubCloud() {
+      const cfg = getCloudConfig();
+      if (!cfg.token || !cfg.owner || !cfg.repo) {
+        alert('Por favor configure primero su Token de GitHub para guardar en el repositorio.');
+        openCloudModal();
+        return;
+      }
+
+      const apiUrl = `https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/${cfg.dataJsonPath}`;
+      const headers = {
+        Authorization: `Bearer ${cfg.token}`,
+        Accept: 'application/vnd.github.v3+json',
+        'Content-Type': 'application/json'
+      };
+
+      try {
+        let sha = null;
+        const getRes = await fetch(`${apiUrl}?ref=${cfg.branch}`, { headers, cache: 'no-store' });
+        if (getRes.ok) {
+          const existing = await getRes.json();
+          sha = existing.sha;
+        }
+
+        const jsonString = JSON.stringify(productionData, null, 2);
+        const contentBase64 = btoa(unescape(encodeURIComponent(jsonString)));
+
+        const body = {
+          message: `Actualización producción diaria - ${new Date().toISOString().slice(0, 16)}`,
+          content: contentBase64,
+          branch: cfg.branch
+        };
+        if (sha) body.sha = sha;
+
+        const putRes = await fetch(apiUrl, {
+          method: 'PUT',
+          headers,
+          body: JSON.stringify(body)
+        });
+
+        if (putRes.ok) {
+          alert('✅ Datos sincronizados y guardados exitosamente en mttovulcan/produccion-mensual-vulcan.');
+        } else {
+          const errData = await putRes.json();
+          alert(`❌ Error al guardar en GitHub: ${errData.message}`);
+        }
+      } catch (error) {
+        alert(`❌ Error de red al conectar con GitHub: ${error.message}`);
+      }
+    }
+
+    function saveLocalStorage() {
+      localStorage.setItem('vulcan_prod_data', JSON.stringify(productionData));
+    }
+
+    function loadLocalStorage() {
+      const raw = localStorage.getItem('vulcan_prod_data');
+      if (raw) {
+        try {
+          productionData = JSON.parse(raw);
+        } catch (e) {
+          productionData = {};
+        }
+      }
+    }
+
+    function renderCalendar() {
+      const tbody = document.getElementById('calendarBody');
+      tbody.innerHTML = '';
+
+      const firstDayOfMonth = new Date(currentYear, currentMonth, 1).getDay();
+      const daysInMonth = new Date(currentYear, currentMonth + 1, 0).getDate();
+      const prevMonthDays = new Date(currentYear, currentMonth, 0).getDate();
+
+      let dayCounter = 1;
+      let nextMonthDay = 1;
+
+      const totalCells = Math.ceil((firstDayOfMonth + daysInMonth) / 7) * 7;
+
+      for (let i = 0; i < totalCells; i += 7) {
+        const tr = document.createElement('tr');
+
+        for (let col = 0; col < 7; col++) {
+          const cellIndex = i + col;
+          const td = document.createElement('td');
+
+          if (cellIndex < firstDayOfMonth) {
+            const prevNum = prevMonthDays - (firstDayOfMonth - 1 - cellIndex);
+            td.className = 'other-month';
+            td.innerHTML = `<div class="day-header"><span class="day-number">${prevNum}</span></div>`;
+          } else if (dayCounter <= daysInMonth) {
+            const d = dayCounter;
+            const mm = String(currentMonth + 1).padStart(2, '0');
+            const dd = String(d).padStart(2, '0');
+            const dateKey = `${currentYear}-${mm}-${dd}`;
+            const record = productionData[dateKey] || { meta: 0, metaLocked: false, operada: null, fiscalizada: null, obs: '' };
+
+            const meta = Number(record.meta) || 0;
+            const op = record.operada !== null && record.operada !== '' ? Number(record.operada) : null;
+            const fisc = record.fiscalizada !== null && record.fiscalizada !== '' ? Number(record.fiscalizada) : null;
+
+            let badgeHtml = '';
+            if (meta > 0 && op !== null) {
+              const pct = (op / meta) * 100;
+              const pillClass = pct >= 100 ? 'pill-ok' : 'pill-low';
+              badgeHtml = `<span class="compliance-pill ${pillClass}">${pct.toFixed(0)}%</span>`;
+            }
+
+            td.onclick = () => openDayModal(dateKey);
+            td.innerHTML = `
+              <div class="day-header">
+                <span class="day-number">${d}</span>
+                ${badgeHtml}
+              </div>
+              <div class="day-metrics">
+                <div class="metric-row">
+                  <span class="metric-label">Meta:</span>
+                  <span class="metric-val metric-meta">${meta > 0 ? meta.toLocaleString('es-VE') : '-'}</span>
+                </div>
+                <div class="metric-row">
+                  <span class="metric-label">Operada:</span>
+                  <span class="metric-val">${op !== null ? op.toLocaleString('es-VE') : '-'}</span>
+                </div>
+                <div class="metric-row">
+                  <span class="metric-label">Fiscaliz.:</span>
+                  <span class="metric-val">${fisc !== null ? fisc.toLocaleString('es-VE') : '-'}</span>
+                </div>
+              </div>
+              ${record.obs ? `<div class="obs-indicator" title="${record.obs}">⚠️ ${record.obs}</div>` : ''}
+            `;
+            dayCounter++;
+          } else {
+            td.className = 'other-month';
+            td.innerHTML = `<div class="day-header"><span class="day-number">${nextMonthDay}</span></div>`;
+            nextMonthDay++;
+          }
+
+          tr.appendChild(td);
+        }
+        tbody.appendChild(tr);
+      }
+    }
+
+    function renderAll() {
+      renderCalendar();
+
+      const daysInMonth = new Date(currentYear, currentMonth + 1, 0).getDate();
+      const mm = String(currentMonth + 1).padStart(2, '0');
+
+      const labels = [];
+      const metaSeries = [];
+      const operadaSeries = [];
+      const fiscalizadaSeries = [];
+      const opPointColors = [];
+      const opPointRadii = [];
+
+      let sumMetaMes = 0;
+      let sumMetaDíasOperados = 0;
+      let sumOperada = 0;
+      let sumFiscalizada = 0;
+      let daysWithMeta = 0;
+      let daysWithOperada = 0;
+      let daysWithFiscalizada = 0;
+
+      const obsContainer = document.getElementById('observationsPanel');
+      obsContainer.innerHTML = '';
+      let obsCount = 0;
+
+      for (let d = 1; d <= daysInMonth; d++) {
+        const dd = String(d).padStart(2, '0');
+        const dateKey = `${currentYear}-${mm}-${dd}`;
+        const rec = productionData[dateKey] || { meta: 0, metaLocked: false, operada: null, fiscalizada: null, obs: '' };
+
+        const meta = Number(rec.meta) || 0;
+        const op = rec.operada !== null && rec.operada !== '' ? Number(rec.operada) : null;
+        const fisc = rec.fiscalizada !== null && rec.fiscalizada !== '' ? Number(rec.fiscalizada) : null;
+
+        labels.push(`Día ${d}`);
+        metaSeries.push(meta > 0 ? meta : null);
+        operadaSeries.push(op);
+        fiscalizadaSeries.push(fisc);
+
+        if (meta > 0) {
+          sumMetaMes += meta;
+          daysWithMeta++;
+        }
+
+        const isDeviation = meta > 0 && op !== null && op < meta;
+
+        if (op !== null) {
+          sumOperada += op;
+          daysWithOperada++;
+          if (meta > 0) sumMetaDíasOperados += meta;
+
+          if (isDeviation) {
+            opPointColors.push('#DC2626');
+            opPointRadii.push(6.5);
+          } else {
+            opPointColors.push('#1E56B5');
+            opPointRadii.push(3.5);
+          }
+        } else {
+          opPointColors.push('#1E56B5');
+          opPointRadii.push(3);
+        }
+
+        if (fisc !== null) {
+          sumFiscalizada += fisc;
+          daysWithFiscalizada++;
+        }
+
+        if (rec.obs || isDeviation) {
+          obsCount++;
+          const diffStr = isDeviation
+            ? `${(op - meta).toLocaleString('es-VE', { maximumFractionDigits: 0 })} bbl (${(((op - meta) / meta) * 100).toFixed(1)}%)`
+            : 'Nota operativa';
+          const itemDiv = document.createElement('div');
+          itemDiv.className = isDeviation ? 'obs-item' : 'obs-item info-obs';
+          itemDiv.innerHTML = `
+            <div class="obs-item-header">
+              <span>${dd}/${mm}/${currentYear}</span>
+              <span class="obs-item-diff">${diffStr}</span>
+            </div>
+            <div class="obs-item-text">${rec.obs || 'Producción operada por debajo de la meta sin observación registrada (clic para documentar).'}</div>
+          `;
+          itemDiv.style.cursor = 'pointer';
+          itemDiv.onclick = () => openDayModal(dateKey);
+          obsContainer.appendChild(itemDiv);
+        }
+      }
+
+      if (obsCount === 0) {
+        obsContainer.innerHTML = `<p style="font-size:12.5px; color:#718096;">Sin desviaciones ni observaciones registradas para este mes. Haga clic en cualquier día para cargar producción operada/fiscalizada o notas.</p>`;
+      }
+
+      const promMeta = daysWithMeta > 0 ? sumMetaMes / daysWithMeta : 0;
+      const promOp = daysWithOperada > 0 ? sumOperada / daysWithOperada : 0;
+      const promFisc = daysWithFiscalizada > 0 ? sumFiscalizada / daysWithFiscalizada : 0;
+
+      document.getElementById('kpiMetaTotal').textContent = `${sumMetaMes.toLocaleString('es-VE', { maximumFractionDigits: 0 })} bbl`;
+      document.getElementById('kpiMetaProm').textContent = `Prom. planificado: ${promMeta.toLocaleString('es-VE', { maximumFractionDigits: 1 })} bbl/d`;
+
+      document.getElementById('kpiOperadaTotal').textContent = `${sumOperada.toLocaleString('es-VE', { maximumFractionDigits: 0 })} bbl`;
+      document.getElementById('kpiOperadaProm').textContent = `Prom. real (${daysWithOperada} d): ${promOp.toLocaleString('es-VE', { maximumFractionDigits: 1 })} bbl/d`;
+
+      document.getElementById('kpiFiscalizadaTotal').textContent = `${sumFiscalizada.toLocaleString('es-VE', { maximumFractionDigits: 0 })} bbl`;
+      document.getElementById('kpiFiscalizadaProm').textContent = `Prom. fiscalizada (${daysWithFiscalizada} d): ${promFisc.toLocaleString('es-VE', { maximumFractionDigits: 1 })} bbl/d`;
+
+      const cumplimientoReal = sumMetaDíasOperados > 0 ? (sumOperada / sumMetaDíasOperados) * 100 : 0;
+      const desviacionReal = sumOperada - sumMetaDíasOperados;
+
+      const cumpEl = document.getElementById('kpiCumplimiento');
+      cumpEl.textContent = daysWithOperada > 0 ? `${cumplimientoReal.toFixed(1)}%` : '0.0%';
+      cumpEl.style.color = daysWithOperada === 0 ? '#00297A' : (cumplimientoReal >= 100 ? '#166534' : '#991B1B');
+
+      document.getElementById('kpiDiferencia').textContent = daysWithOperada > 0
+        ? `Desviación real: ${desviacionReal >= 0 ? '+' : ''}${desviacionReal.toLocaleString('es-VE', { maximumFractionDigits: 0 })} bbl`
+        : 'Desviación real: sin datos cargados';
+
+      renderLineChart(labels, metaSeries, operadaSeries, fiscalizadaSeries, opPointColors, opPointRadii);
+    }
+
+    function renderLineChart(labels, metaData, operadaData, fiscalizadaData, opPointColors, opPointRadii) {
+      const ctx = document.getElementById('productionChart').getContext('2d');
+      if (chartInstance) {
+        chartInstance.destroy();
+      }
+
+      chartInstance = new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels,
+          datasets: [
+            {
+              label: 'Meta Diaria (bbl)',
+              data: metaData,
+              borderColor: '#00297A',
+              backgroundColor: '#00297A',
+              borderWidth: 2.5,
+              borderDash: [6, 4],
+              pointRadius: 2.5,
+              pointHoverRadius: 5,
+              tension: 0.15,
+              spanGaps: true
+            },
+            {
+              label: 'Producción Operada (bbl)',
+              data: operadaData,
+              borderColor: '#1E56B5',
+              backgroundColor: 'rgba(30, 86, 181, 0.08)',
+              borderWidth: 2.8,
+              pointBackgroundColor: opPointColors,
+              pointBorderColor: '#FFFFFF',
+              pointBorderWidth: 1.5,
+              pointRadius: opPointRadii,
+              pointHoverRadius: 8,
+              tension: 0.15,
+              spanGaps: false
+            },
+            {
+              label: 'Producción Fiscalizada (bbl)',
+              data: fiscalizadaData,
+              borderColor: '#15803D',
+              backgroundColor: '#15803D',
+              borderWidth: 2.2,
+              pointRadius: 3,
+              pointHoverRadius: 6,
+              tension: 0.15,
+              spanGaps: false
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          animation: false,
+          interaction: {
+            mode: 'index',
+            intersect: false
+          },
+          plugins: {
+            legend: {
+              position: 'top',
+              labels: { font: { size: 12, weight: '600' } }
+            },
+            tooltip: {
+              callbacks: {
+                afterBody: function(items) {
+                  const idx = items[0]?.dataIndex;
+                  if (idx === undefined) return '';
+                  const m = metaData[idx];
+                  const o = operadaData[idx];
+                  if (m && o !== null && o !== undefined) {
+                    const diff = o - m;
+                    const estado = diff < 0 ? '⚠️ DESVIACIÓN BAJO META' : '✅ EN META / SOBRE META';
+                    return [`${estado}: ${diff >= 0 ? '+' : ''}${diff.toLocaleString('es-VE')} bbl`];
+                  }
+                  return '';
+                }
+              }
+            }
+          },
+          scales: {
+            y: {
+              beginAtZero: false,
+              title: { display: true, text: 'Barriles (bbl)' }
+            },
+            x: {
+              ticks: { maxRotation: 45, minRotation: 0, font: { size: 10 } }
+            }
+          }
+        }
+      });
+    }
+
+    function openDayModal(dateKey) {
+      selectedDateKey = dateKey;
+      const rec = productionData[dateKey] || { meta: '', metaLocked: false, operada: '', fiscalizada: '', obs: '' };
+      const metaInput = document.getElementById('inputMeta');
+      const lockNote = document.getElementById('metaLockNote');
+
+      document.getElementById('dayModalTitle').textContent = `Registro de Producción: ${dateKey}`;
+      metaInput.value = rec.meta || '';
+
+      if (rec.metaLocked && Number(rec.meta) > 0) {
+        metaInput.readOnly = true;
+        lockNote.textContent = '🔒 Meta predeterminada desde archivo de metas (no editable).';
+        lockNote.style.color = '#00297A';
+      } else {
+        metaInput.readOnly = false;
+        lockNote.textContent = 'Sin meta cargada en el archivo para este día.';
+        lockNote.style.color = '#64748B';
+      }
+
+      document.getElementById('inputOperada').value = rec.operada !== null ? rec.operada : '';
+      document.getElementById('inputFiscalizada').value = rec.fiscalizada !== null ? rec.fiscalizada : '';
+      document.getElementById('inputObservacion').value = rec.obs || '';
+      document.getElementById('dayModal').classList.add('active');
+    }
+
+    function closeDayModal() {
+      document.getElementById('dayModal').classList.remove('active');
+    }
+
+    function saveDayData() {
+      const existing = productionData[selectedDateKey] || { meta: 0, metaLocked: false, operada: null, fiscalizada: null, obs: '' };
+      const metaVal = existing.metaLocked
+        ? Number(existing.meta) || 0
+        : (parseFloat(document.getElementById('inputMeta').value) || 0);
+      const opRaw = document.getElementById('inputOperada').value;
+      const fiscRaw = document.getElementById('inputFiscalizada').value;
+      const obsVal = document.getElementById('inputObservacion').value.trim();
+
+      productionData[selectedDateKey] = {
+        meta: metaVal,
+        metaLocked: existing.metaLocked,
+        operada: opRaw !== '' ? parseFloat(opRaw) : null,
+        fiscalizada: fiscRaw !== '' ? parseFloat(fiscRaw) : null,
+        obs: obsVal
+      };
+
+      saveLocalStorage();
+      closeDayModal();
+      renderAll();
+    }
+
+    function openCloudModal() {
+      loadCloudConfigToInputs();
+      document.getElementById('cloudModal').classList.add('active');
+    }
+
+    function closeCloudModal() {
+      document.getElementById('cloudModal').classList.remove('active');
+    }
+  </script>
+</body>
+</html>
