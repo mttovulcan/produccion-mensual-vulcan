@@ -36,10 +36,10 @@
   },
   "2026-12-06": {
     "meta": 21400,
-    "operada": null,
-    "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "metaLocked": true,
+    "operada": 21843,
+    "fiscalizada": 22057,
+    "obs": "*(360)* Cabillero\n• MFC0114(30) Bomba dañada.\n• MFC0090(180) Cabilla suelta.\n• MFC0186(150) Reemplazo de Stuffing.\n\n*(50)* Optimización\n• MFC0050(50) Postservicio\n• MFC0083(150*) Alto Torque.\n\n*(183)* 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n*(492)* 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n*600* Optmizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n\n*212* Balance positivo de la Segregación DCO."
   },
   "2026-12-07": {
     "meta": 21400,
