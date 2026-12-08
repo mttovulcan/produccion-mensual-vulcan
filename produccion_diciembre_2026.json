@@ -1,44 +1,56 @@
 {
   "2026-12-01": {
     "meta": 21000,
+    "metaLocked": true,
     "operada": 21527,
     "fiscalizada": 22410,
-    "obs": "(250) Cabillero\n* *MFC0050(50) Tubería Rota\n(250) Optimización\n* MFC0143(150) Postservicio\n* MFC0164(100) Postservicio\n* MFC0083(150*) RA-RC\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n640 Balance positivo de la Segregación DCO.",
-    "metaLocked": true
+    "diferida": 1175,
+    "segregacionDCO": 640,
+    "obs": "(250) Cabillero\n* *MFC0050(50) Tubería Rota\n(250) Optimización\n* MFC0143(150) Postservicio\n* MFC0164(100) Postservicio\n* MFC0083(150*) RA-RC\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n640 Balance positivo de la Segregación DCO."
   },
   "2026-12-02": {
     "meta": 21000,
+    "metaLocked": true,
     "operada": 21264,
     "fiscalizada": 20029,
-    "obs": "(50) Cabillero\n* *MFC0050(50) Tubería Rota\n(200) Optimización\n* MFC0143(100) Postservicio\n* MFC0164(100) Postservicio\n* MFC0083(150*) RA-RC\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n172 Balance positivo de la Segregación DCO.",
-    "metaLocked": true
+    "diferida": 925,
+    "segregacionDCO": 172,
+    "obs": "(50) Cabillero\n* *MFC0050(50) Tubería Rota\n(200) Optimización\n* MFC0143(100) Postservicio\n* MFC0164(100) Postservicio\n* MFC0083(150*) RA-RC\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n172 Balance positivo de la Segregación DCO."
   },
   "2026-12-03": {
     "meta": 21000,
+    "metaLocked": true,
     "operada": 21742,
     "fiscalizada": 19885,
-    "obs": "(80) Cabillero\n* MFC0050(50) Tubería Rota \n* MFC0114(30) Bomba dañada.\n(100) Optimización\n* MFC0143(100) Postservicio\n* MFC0083(150*) RA-RC\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n(210) Balance negativo de la Segregación DCO.",
-    "metaLocked": true
+    "diferida": 855,
+    "segregacionDCO": -210,
+    "obs": "(80) Cabillero\n* MFC0050(50) Tubería Rota \n* MFC0114(30) Bomba dañada.\n(100) Optimización\n* MFC0143(100) Postservicio\n* MFC0083(150*) RA-RC\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n(210) Balance negativo de la Segregación DCO."
   },
   "2026-12-04": {
     "meta": 21200,
+    "metaLocked": true,
     "operada": 21718,
     "fiscalizada": 23968,
-    "obs": "(80) Cabillero\n* MFC0050(50) Tubería Rota \n* MFC0114(30) Bomba dañada.\n\n(100) Optimización\n* MFC0143(100) Postservicio\n* MFC0083(150*) RA-RC\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n308 Balance positivo de la Segregación DCO.",
-    "metaLocked": true
+    "diferida": 855,
+    "segregacionDCO": 308,
+    "obs": "(80) Cabillero\n* MFC0050(50) Tubería Rota \n* MFC0114(30) Bomba dañada.\n\n(100) Optimización\n* MFC0143(100) Postservicio\n* MFC0083(150*) RA-RC\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n308 Balance positivo de la Segregación DCO."
   },
   "2026-12-05": {
     "meta": 21200,
     "metaLocked": true,
     "operada": 20595,
     "fiscalizada": 20793,
-    "obs": "(30)* Cabillero\n• MFC0114(30) Bomba dañada.\n\n*(50)* Optimización\n• MFC0050(50) Postservicio\n• MFC0083(150*) RA-RC\n\n*(183)* 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n*(492)* 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n*(770)* Balance negativo de la Segregación DCO."
+    "diferida": 905,
+    "segregacionDCO": -770,
+    "obs": "(30)* Cabillero\n• MFC0114(30) Bomba dañada.\n\n*(200)* Optimización\n• MFC0050(50) Postservicio\n• MFC0083(150*) RA-RC\n\n*(183)* 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n*(492)* 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n*(770)* Balance negativo de la Segregación DCO."
   },
   "2026-12-06": {
     "meta": 21400,
     "metaLocked": true,
     "operada": 21843,
     "fiscalizada": 22057,
+    "diferida": 635,
+    "segregacionDCO": 212,
     "obs": "*(360)* Cabillero\n• MFC0114(30) Bomba dañada.\n• MFC0090(180) Cabilla suelta.\n• MFC0186(150) Reemplazo de Stuffing.\n\n*(50)* Optimización\n• MFC0050(50) Postservicio\n• MFC0083(150*) Alto Torque.\n\n*(183)* 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n*(492)* 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n*600* Optmizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n\n*212* Balance positivo de la Segregación DCO."
   },
   "2026-12-07": {
@@ -46,181 +58,233 @@
     "metaLocked": true,
     "operada": 22070,
     "fiscalizada": 21788,
+    "diferida": 640,
+    "segregacionDCO": 440,
     "obs": "(330) Cabillero\n* MFC0090(180) Cabilla suelta.\n* MFC0186(150) Reemplazo de Stuffing.\n* MFC0083(150*) Chequeo de Fondo\n(55) Optimización\n* MFC0114(30) Postservicio\n* MFC0050(25) Postservicio\n(180) SSEE\n* MFC0129(30) Inactivo por falla de alta tensión.\n* MFC0113(90) Inactivo por falla de alta tensión.\n* MFC0207(30) Inactivo por falla de alta tensión.\n* MFC0218(30) Inactivo por falla de alta tensión.\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600 Optimización de pozos provenientes de servicios de cabillero y por oportunidad.\n440 Balance positivo de la Segregación DCO."
   },
   "2026-12-08": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-09": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-10": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-11": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-12": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-13": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-14": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-15": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-16": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-17": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-18": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-19": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-20": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-21": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-22": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-23": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-24": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-25": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-26": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-27": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-28": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-29": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-30": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-12-31": {
     "meta": 21400,
+    "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
-    "obs": "",
-    "metaLocked": true
+    "diferida": null,
+    "segregacionDCO": null,
+    "obs": ""
   },
   "2026-11-30": {
     "meta": 21300,
     "metaLocked": true,
     "operada": 20776,
     "fiscalizada": 20603,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "(250) Cabillero\n* *MFC0050(50) Tubería Rota\n(400) Optimización\n* MFC0143(200) Postservicio\n* MFC0164(200) Postservicio\n* MFC0083(150*) RA-RC\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n(961) Balance negativo de la Segregación DCO."
   },
   "2026-11-29": {
@@ -228,6 +292,8 @@
     "metaLocked": true,
     "operada": 22330,
     "fiscalizada": 21368,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "(250) Cabillero\n* MFC0143(200) Bomba Mala\n* *MFC0050(50) Tubería Rota\n(200) Optimización\n* MFC0164(200) Postservicio\n* MFC0083(150*) RA-RC\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n1.016 Balance positivo de la Segregación DCO."
   },
   "2026-11-28": {
@@ -235,6 +301,8 @@
     "metaLocked": true,
     "operada": 20425,
     "fiscalizada": 20725,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "(250) Cabillero\n* MFC0143(200) Bomba Mala\n* *MFC0050(50) Tubería Rota\n\n(200) Optimización\n* MFC0164(200) Postservicio\n* MFC0083(150*) RA-RC\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(313) Balance negativo de la Segregación DCO."
   },
   "2026-11-27": {
@@ -242,6 +310,8 @@
     "metaLocked": true,
     "operada": 20433,
     "fiscalizada": 20534,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "(200) Cabillero\n* MFC0143(200) Bomba Mala\n\n(250) Optimización\n* MFC0164(200) Postservicio\n* *MFC0050(50) Deficiente.\n* MFC0083(150*) RA-RC\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(402) Balance negativo de la Segregación DCO."
   },
   "2026-11-01": {
@@ -249,6 +319,8 @@
     "metaLocked": true,
     "operada": 18841,
     "fiscalizada": 21389,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "(760) Diferida de Cabillero\n* MFC0196(230) Bomba dañada.\n* MFC0154(350) Bomba dañada.\n* MFC0106(180) Cabilla Suelta.\n\n(100) Optimización \n* MFC0193(100) Postservicio\n* MFC207(50') Postservicio \n* *MFC0104(50') Postservicio\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(1.000) Parada y recirculacion de Bomba multifasica #1 por alta temperatura, generando  presionamiento de las Macollas asociadas a Cariña Norte.\n\n(800) Estabilización de las interfaz de los tanques de lavado 40001 y 20005."
   },
   "2026-11-02": {
@@ -256,6 +328,8 @@
     "metaLocked": true,
     "operada": 20686,
     "fiscalizada": 19631,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "(530) Diferida de Cabillero\n* MFC0154(350) Bomba dañada.\n* MFC0106(180) Cabilla Suelta.\n\n(70) Mantenimiento\n* MFC0186(70) Alto torque, posible cabezal Trancado. Activo \n\n(230) Optimización\n* MFC0196(230) Postservicio.\n* MFC207(50') Postservicio \n* *MFC0104(50') Postservicio\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n52 Balance positivo de la segregación DCO."
   },
   "2026-11-03": {
@@ -263,6 +337,8 @@
     "metaLocked": true,
     "operada": 20610,
     "fiscalizada": 20303,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "(530) Diferida de Cabillero\n* MFC0154(350) Bomba dañada.\n* MFC0174(200) Cabilla Suelta.\n\n(430) Optimización\n* MFC0196(230) Postservicio.\n* MFC207(50') Postservicio \n* MFC0104(50') Postservicio\n* MFC0106(180) Postservicio\n* MFC0135(400) Sin Producción \n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(621) Balance negativo de la segregación DCO."
   },
   "2026-11-04": {
@@ -270,6 +346,8 @@
     "metaLocked": true,
     "operada": 22246,
     "fiscalizada": 22681,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "(950) Diferida de Cabillero\n* MFC0154(350) Bomba dañada.\n* MFC0174(200) Cabilla Suelta.\n* MFC0135(400) Cabilla Suelta.\n\n(60) Mantenimiento\n* MFC0184(60) Falla en Variador de Frecuencia.\n\n(220) Optimización\n* MFC0196(100) Postservicio.\n* MFC207(50') Postservicio \n* MFC0104(50') Postservicio\n* MFC0106(120) Postservicio\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n1499 Balance positivo de la segregación DCO."
   },
   "2026-11-05": {
@@ -277,6 +355,8 @@
     "metaLocked": true,
     "operada": 20689,
     "fiscalizada": 21286,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "(550) Diferida de Cabillero\n* MFC0154(350) Bomba dañada.\n* MFC0174(200) Cabilla Suelta.\n\n(120) Mantenimiento\n* MFC0184(60) Falla en Variador de Frecuencia.\n* MFC0106(60) Falla en Variador de Frecuencia.\n\n(530) Optimización\n* MFC0196(50) Postservicio\n* MFC0135(400) Postservicio\n* MFC207(50') Postservicio\n* MFC0104(50') Postservicio\n* MFC0106(80) Postservicio\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n228 Balance positivo de la segregación DCO.\n\n278 Balance positivo de inventario del Tanque del COB."
   },
   "2026-11-06": {
@@ -284,6 +364,8 @@
     "metaLocked": true,
     "operada": 21576,
     "fiscalizada": 20506,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "(350) Diferida de Cabillero\n* MFC0154(350) Bomba dañada.\n\n(60) Mantenimiento\n* MFC0184(60) Falla en Variador de Frecuencia.\n\n(580) Optimización\n* MFC0174(200) Postservicio.\n* MFC0135(300) Postservicio\n* MFC207(50') Postservicio\n* MFC0104(50') Postservicio\n* MFC0106(80) Postservicio\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n325 Balance positivo de la segregación DCO.\n\n196 Balance positivo de inventario del Tanque del COB."
   },
   "2026-11-07": {
@@ -291,6 +373,8 @@
     "metaLocked": true,
     "operada": 21266,
     "fiscalizada": 20925,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(210) Cabillero\n* MFC0187(210) Rediseño\n\n(60) Mantenimiento\n* MFC0184(60) Falla en Variador de Frecuencia.\n\n(650) Optimización\n* MFC0154(350) Postservicio\n* MFC0174(200) Postservicio.\n* MFC0135(100) Postservicio\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(500) Apertura simultánea a las 14:15 horas de los circuitos 5.1/5.2/10.2 de la S/E Bare afectando la estación de descarga Bared10, la bomba PT06 del COB y 4 pozos asociados de la macolla Luisa Caceres y Negra Matea a causa de dwacargas atmosfericas.\n\n800 Incremento en la interfaz de los tanques de lavado 40001 y 20005.\n\n(298) Balance negativo de la segregación DCO.\""
   },
   "2026-11-08": {
@@ -298,6 +382,8 @@
     "metaLocked": true,
     "operada": 20786,
     "fiscalizada": 20805,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(210) Cabillero\n* MFC0187(210) Rediseño\n\n(60) Mantenimiento\n* MFC0184(60) Falla en Variador de Frecuencia.\n\n(450) Optimización\n* MFC0154(350) Postservicio\n* MFC0174(100) Postservicio.\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(1.111) Balance negativo de la segregación DCO.\""
   },
   "2026-11-09": {
@@ -305,6 +391,8 @@
     "metaLocked": true,
     "operada": 18367,
     "fiscalizada": 20338,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(280) Cabillero\n* MFC0187(210) Rediseño\n* MFC0148(90) Bomba dañada\n\n(60) Mantenimiento\n* MFC0184(60) Falla en Variador de Frecuencia.\n\n(300) Optimización\n* MFC0154(300) Postservicio\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(1.300) Parada no programada de la Bomba de Inyección de Nafta del COB desde las 12:20 hasta las 13:21 horas, generando la parada de los bombas MPP'1 y MPP'2 de Cariña norte por baja presión de inyección a los sellos mecánicos, causando alta presión de cabezal en las Macollas.\n\n(603) Balance negativo de la segregación DCO.\""
   },
   "2026-11-10": {
@@ -312,6 +400,8 @@
     "metaLocked": true,
     "operada": 20014,
     "fiscalizada": 20848,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(420) Cabillero\n* MFC0148(90) Bomba dañada\n* MFC0140(330) Tubería Rota\n\n(60) Mantenimiento\n* MFC0184(60) Falla en Variador de Frecuencia.\n\n(410) Optimización\n* MFC0154(200) Postservicio\n* MFC0187(210) Postservicio \n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(800) Disminución de interfaz de tanque de lavado 40001 y 20005 a causa de rebalse fuera de especificación.\n\n974 Balance positivo de la segregación DCO.\""
   },
   "2026-11-11": {
@@ -319,6 +409,8 @@
     "metaLocked": true,
     "operada": 21553,
     "fiscalizada": 19367,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(420) Cabillero\n* MFC0148(90) Bomba dañada\n* MFC0140(330) Tubería Rota\n\n(310) Optimización\n* MFC0154(100) Postservicio\n* MFC0187(210) Postservicio \n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación..\n\n383 Balance positivo de la segregación DCO.\""
   },
   "2026-11-12": {
@@ -326,6 +418,8 @@
     "metaLocked": true,
     "operada": 21748,
     "fiscalizada": 21518,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(420) Cabillero\n* MFC0148(90) Bomba dañada\n* MFC0140(330) Tubería Rota\n\n(260) Optimización\n* MFC0187(210) Postservicio \n* *MFC0050(50) Deficiente.\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación..\n\n477 Balance positivo de la segregación DCO.\""
   },
   "2026-11-13": {
@@ -333,6 +427,8 @@
     "metaLocked": true,
     "operada": 22387,
     "fiscalizada": 22048,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(680) Cabillero\n* MFC0148(90) Bomba dañada\n* MFC0140(330) Tubería Rota\n* MFC0152(260) Pesca de Cabilla\n\n(160) Optimización\n* MFC0187(110) Postservicio \n* *MFC0050(50) Deficiente.\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación..\n\n799 Balance positivo de la segregación DCO.\""
   },
   "2026-11-14": {
@@ -340,6 +436,8 @@
     "metaLocked": true,
     "operada": 22960,
     "fiscalizada": 22956,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(680) Cabillero\n* MFC0148(90) Bomba dañada\n* MFC0140(330) Tubería Rota\n* MFC0152(260) Pesca de Cabilla\n\n(160) Optimización\n* MFC0187(110) Postservicio \n* *MFC0050(50) Deficiente.\n\n(242) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n500 Incremento en la interfaz del tanque de lavado 20005.\n\n896 Balance positivo de la segregación DCO.\""
   },
   "2026-11-15": {
@@ -347,6 +445,8 @@
     "metaLocked": true,
     "operada": 19023,
     "fiscalizada": 20060,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(350) Cabillero\n* MFC0148(90) Bomba dañada\n* MFC0152(260) Pesca de Cabilla\n\n(480) Optimización\n* MFC0187(100) Postservicio \n* *MFC0050(50) Deficiente.\n* MFC0140(330) Postservicio\n\n(242) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(1631) Balance negativo de la segregación DCO.\n\n(298) Balance de inventario de Nafta del COB.\""
   },
   "2026-11-16": {
@@ -354,6 +454,8 @@
     "metaLocked": true,
     "operada": 20470,
     "fiscalizada": 20546,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(350) Cabillero\n* MFC0148(90) Bomba dañada\n* MFC0152(260) Pesca de Cabilla\n\n(380) Optimización \n* *MFC0050(50) Deficiente.\n* MFC0140(330) Postservicio\n\n(242) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(298) Balance negativo de la segregación DCO.\n\n(132) Blance de inventario de Nafta del COB.\""
   },
   "2026-11-17": {
@@ -361,6 +463,8 @@
     "metaLocked": true,
     "operada": 18611,
     "fiscalizada": 19883,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(90) Cabillero\n* MFC0148(90) Bomba dañada\n\n(510) Optimización \n* *MFC0050(50) Deficiente.\n* MFC0140(200) Postservicio\n* MFC0152(260) Postservicio\n\n(242) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(850) Disminución de interfaz de tanque de lavado 40001 y 20005 por rebalse fuera de especificación a causa, de Estación de Bared 10, operando en MODO MANUAL por falla en el PLC, está sin control o motorización de todas las variables de los equipos de separacion.\n\n(775) Balance de inventario de Nafta del COB.\""
   },
   "2026-11-18": {
@@ -368,6 +472,8 @@
     "metaLocked": true,
     "operada": 19803,
     "fiscalizada": 18324,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(330) Cabillero\n* MFC0148(90) Bomba dañada\n* MFC0190(240) Cabilla Suelta\n\n(410) Optimización \n* *MFC0050(50) Deficiente.\n* MFC0140(100) Postservicio\n* MFC0152(260) Postservicio\n\n(242) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(415) Balance negativo de la segregación DCO.\""
   },
   "2026-11-19": {
@@ -375,6 +481,8 @@
     "metaLocked": true,
     "operada": 22459,
     "fiscalizada": 21885,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(330) Cabillero\n* MFC0148(90) Bomba dañada\n* MFC0190(240) Cabilla Suelta\n\n(410) Optimización \n* *MFC0050(50) Deficiente.\n* MFC0140(100) Postservicio\n* MFC0152(260) Postservicio\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\""
   },
   "2026-11-20": {
@@ -382,6 +490,8 @@
     "metaLocked": true,
     "operada": 21687,
     "fiscalizada": 21978,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(240) Cabillero\n* MFC0190(240) Cabilla Suelta\n\n(340) Optimización \n* *MFC0050(50) Deficiente.\n* MFC0152(200) Postservicio\n* MFC0148(90) Postservicio\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n205 Balance positivo de la segregación DCO.\""
   },
   "2026-11-21": {
@@ -389,6 +499,8 @@
     "metaLocked": true,
     "operada": 19731,
     "fiscalizada": 20011,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(150) Cabillero\n* MFC0221(150) Cabila Suelta \n\n(580) Optimización \n* *MFC0050(50) Deficiente.\n* MFC0152(200) Postservicio\n* MFC0148(90) Postservicio\n* MFC0190(240) Postservicio\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(1.284) Balance negativo de la segregación DCO.\""
   },
   "2026-11-22": {
@@ -396,6 +508,8 @@
     "metaLocked": true,
     "operada": 21450,
     "fiscalizada": 21468,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(150) Cabillero\n* MFC0221(150) Cabila Suelta \n\n(480) Optimización \n* MFC0050(50) Deficiente.\n* MFC0152(150) Postservicio\n* MFC0148(80) Postservicio\n* MFC0190(200) Postservicio\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n308 Balance positivo de la segregación DCO.\""
   },
   "2026-11-23": {
@@ -403,6 +517,8 @@
     "metaLocked": true,
     "operada": 21418,
     "fiscalizada": 22102,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(690) Cabillero\n* MFC0164(200) Bomba mala\n* MFC0143(200) Cabilla Suelta\n* MFC0192(290) Cabilla Suelta\n\n(380) Optimización \n* *MFC0050(50) Deficiente.\n* MFC0148(80) Postservicio\n* MFC0190(100) Postservicio\n* MFC0221(150) Postservicio\n* MFC0083(150*) RA-RC\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n1030 Balance positivo de la segregación DCO.\""
   },
   "2026-11-24": {
@@ -410,6 +526,8 @@
     "metaLocked": true,
     "operada": 21449,
     "fiscalizada": 20951,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(490) Cabillero\n* MFC0164(200) Bomba mala\n* MFC0192(290) Cabilla Suelta\n\n(450) Optimización\n* MFC0143(200) Postservicio\n* *MFC0050(50) Deficiente.\n* MFC0148(50) Postservicio\n* MFC0221(150) Postservicio\n* MFC0083(150*) RA-RC\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n693 Balance positivo de la segregación DCO.\""
   },
   "2026-11-25": {
@@ -417,6 +535,8 @@
     "metaLocked": true,
     "operada": 20911,
     "fiscalizada": 20503,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(690) Cabillero\n* MFC0164(200) Bomba mala\n* MFC0192(290) Cabilla Suelta\n* MFC0143(200) Postservicio\n\n(250) Optimización\n* *MFC0050(50) Deficiente.\n* MFC0148(50) Postservicio\n* MFC0221(150) Postservicio\n* MFC0083(150*) RA-RC\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\""
   },
   "2026-11-26": {
@@ -424,6 +544,8 @@
     "metaLocked": true,
     "operada": 20376,
     "fiscalizada": 20264,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(400) Cabillero\n* MFC0164(200) Bomba mala\n* MFC0143(200) Postservicio\n\n(540) Optimización\n* MFC0192(290) Postservicio\n* *MFC0050(50) Deficiente.\n* MFC0148(50) Postservicio\n* MFC0221(150) Postservicio\n* MFC0083(150*) RA-RC\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(596) Balance negativo de la Segregación DCO.\""
   },
   "2026-10-01": {
@@ -431,6 +553,8 @@
     "metaLocked": true,
     "operada": 20664,
     "fiscalizada": 21459,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(345) Diferida de Cabillero\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0062(100) Bomba dañada.\n* MFC0089(100) Bomba dañada\n\n(780) Optimización\n* MFC0046(100') Postservicio.\n* MFC0139(150') Postservicio.\n* MFC0141(300') Postservicio.\n* MFC0151(280) Sin producción \n* MFC0193(100) Postservicio\n* MFC0140(100) Postservicio\n* MFC0074(100) Postservicio\n* MFC0102(100) Postservicio\n* MFC0059(100) Postservicio \n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n360 Balance de inventario de NAFTA del COB.\""
   },
   "2026-10-02": {
@@ -438,6 +562,8 @@
     "metaLocked": true,
     "operada": 19329,
     "fiscalizada": 19750,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(345) Diferida de Cabillero\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0062(100) Bomba dañada.\n* MFC0089(100) Bomba dañada\n\n(580) Optimización\n* MFC0151(280) Sin producción \n* MFC0140(100) Postservicio\n* MFC0074(100) Postservicio\n* MFC0059(100) Postservicio \n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* *MFC0218(50') Reactivacion\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(600) Estabilización de la interfaz del tanque de Lavado 20005 por la especificacion del crudo de rebose hacia tanque de almacenamiento 55006.\n\n(705) Balance negativo de la segregación DCO.\""
   },
   "2026-10-03": {
@@ -445,6 +571,8 @@
     "metaLocked": true,
     "operada": 20953,
     "fiscalizada": 19874,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(345) Diferida de Cabillero\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0062(100) Bomba dañada.\n* MFC0089(100) Bomba dañada\n\n(280) Optimización\n* MFC0151(280) Sin producción \n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* *MFC0218(50') Reactivacion\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n600 Incremento de la interfaz del tanque de Lavado 20005.\n\n(249) Balance negativo de la Segregación DCO.\""
   },
   "2026-10-04": {
@@ -452,6 +580,8 @@
     "metaLocked": true,
     "operada": 21361,
     "fiscalizada": 21054,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(345) Diferida de Cabillero\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0062(100) Bomba dañada.\n* MFC0089(100) Bomba dañada\n\n(280) Optimización\n* MFC0151(280)  Deficiente\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* *MFC0218(50') Reactivacion\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(300) Disparo sin reenganche en circuito Pedro Vasquez, con potencial asociado de 26 pozos, 2.905 BNPD y 11.389 BBPD.\n\n600 Incremento en la Interfaz del tanque de lavado 40001.\n\n(384) Balance negativo de la Segregación DCO.\""
   },
   "2026-10-05": {
@@ -459,6 +589,8 @@
     "metaLocked": true,
     "operada": 21448,
     "fiscalizada": 21564,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(505) Diferida de Cabillero\n* MFC0064(80) Bomba dañada.\n* MFC0110(65) Bomba dañada.\n* MFC0089(100) Bomba dañada.\n* MFC0114(30) Cabilla Suelta.\n* MFC0194(230) Cabilla Suelta.\n\n(100) Optimización\n* MFC0062(100) Postservicio\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* *MFC0218(50') Reactivacion\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(121) Balance negativo de la Segregación DCO.\""
   },
   "2026-10-06": {
@@ -466,6 +598,8 @@
     "metaLocked": true,
     "operada": 20743,
     "fiscalizada": 21673,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(405) Diferida de Cabillero\n* MFC0064(80) Bomba dañada.\n* MFC0110(65) Bomba dañada.\n* MFC0114(30) Cabilla Suelta.\n* MFC0194(230) Cabilla Suelta.\n\n(100) Optimización\n* MFC0062(100) Postservicio\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* *MFC0218(50') Reactivacion\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(300) Disparo sin reenganche del círcuito Pedro Vásquez, interruptor D205 S/E Cariña Norte con potencial asociado de 26 pozos con 3.065 BNPD y 11.256 BNPD. Inicio: 18:25 horas, Final: 19:40 horas. \n\n(264) Balance negativo de la Segregación DCO.\""
   },
   "2026-10-07": {
@@ -473,6 +607,8 @@
     "metaLocked": true,
     "operada": 21332,
     "fiscalizada": 21141,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(325) Diferida de Cabillero\n* MFC0110(65) Bomba dañada.\n* MFC0114(30) Cabilla Suelta.\n* MFC0194(230) Cabilla Suelta.\n\n(130) Optimización\n* MFC0062(50) Postservicio.\n* MFC0064(80) Postservicio.\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* *MFC0218(50') Reactivacion\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n589 Balance positivo de la Segregación DCO.\""
   },
   "2026-10-08": {
@@ -480,6 +616,8 @@
     "metaLocked": true,
     "operada": 21429,
     "fiscalizada": 21344,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(655) Diferida de Cabillero\n* MFC0110(65) Bomba dañada.\n* MFC0114(30) Cabilla Suelta.\n* MFC0194(230) Cabilla Suelta.\n* MFC0153(330) Cabilla Suelta\n\n(240) Optimización\n* MFC0064(40) Postservicio.\n•MFC0229(400) Sin Producción.\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* *MFC0218(50') Reactivacion\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n542 Balance positivo de la Segregación DCO.\""
   },
   "2026-10-09": {
@@ -487,6 +625,8 @@
     "metaLocked": true,
     "operada": 21488,
     "fiscalizada": 20598,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(725) Diferida de Cabillero\n* MFC0110(65) Bomba dañada.\n* MFC0114(30) Cabilla Suelta.\n* MFC0194(230) Cabilla Suelta.\n* MFC0229(400) Bomba dañada.\n\n(330) Optimización\n* MFC0153(330) Postservicio.\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* MFC0218(50') Reactivacion\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n+1000 Incremento en la Interfaz del tanque de lavado 20005.\n\n(205) Balance negativo de la Segregación DCO.\""
   },
   "2026-10-10": {
@@ -494,6 +634,8 @@
     "metaLocked": true,
     "operada": 21253,
     "fiscalizada": 21880,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(845) Diferida de Cabillero\n* MFC0110(65) Bomba dañada.\n* MFC0114(30) Cabilla Suelta.\n* MFC0194(230) Cabilla Suelta.\n* MFC0229(400) Bomba dañada.\n* MFC0247(120) Cabilla Suelta.\n\n(300) Optimización\n* MFC0153(330) Postservicio.\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* MFC0218(50') Reactivacion\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n+68 Balance positivo de inventario de NAFTA\""
   },
   "2026-10-11": {
@@ -501,6 +643,8 @@
     "metaLocked": true,
     "operada": 21103,
     "fiscalizada": 21538,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(615) Diferida de Cabillero\n* MFC0110(65) Bomba dañada.\n* MFC0114(30) Cabilla Suelta.\n* MFC0229(400) Bomba dañada.\n* MFC0247(120) Cabilla Suelta.\n\n(530) Optimización\n* MFC0153(330) Postservicio.\n* MFC0194(230) Postservicio\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* MFC0218(50') Reactivacion\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n+473 Balance positivo de la segregación DCO.\""
   },
   "2026-10-12": {
@@ -508,6 +652,8 @@
     "metaLocked": true,
     "operada": 20609,
     "fiscalizada": 21299,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1000) Transformador de 25 KVa quemado, ocasionando la parada no programada de bomba múltfasica #1,  bomba Duplex y compresor de aire instrumentos.\n\n(845) Diferida de Cabillero\n* MFC0110(65) Bomba dañada.\n* MFC0114(30) Cabilla Suelta.\n* MFC0229(400) Bomba dañada.\n* MFC0247(120) Cabilla Suelta.\n* MFC0194(230) Cabilla Suelta.\n\n(100) Optimización\n* MFC0153(100) Postservicio.\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* MFC0218(50') Reactivacion\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n+956 Balance positivo de la segregación DCO.\""
   },
   "2026-10-13": {
@@ -515,6 +661,8 @@
     "metaLocked": true,
     "operada": 20522,
     "fiscalizada": 19549,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(535) Diferida de Cabillero\n* MFC0110(65) Bomba dañada.\n* MFC0114(30) Cabilla Suelta.\n* MFC0247(120) Cabilla Suelta.\n* MFC0194(230) Cabilla Suelta.\n* MFC0209(90) Bomba dañada.\n\n(400) OPTIMIZACIÓN.\n* MFC0229(400) Postservicio.\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* MFC0218(50') Reactivacion\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(361) Balance negativo de la segregación DCO.\""
   },
   "2026-10-14": {
@@ -522,6 +670,8 @@
     "metaLocked": true,
     "operada": 20224,
     "fiscalizada": 20321,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(300) Disparo con reenganche en circuito Pedro Vasquez, interruptor D-205 S/E Cariña Norte, con potencial asociado de 26 pozos, 3.065 BNPD y 11.256 BBPD. Inicio: 16:25 horas, Final: 18:18 horas.\n\n(415) Diferida de Cabillero\n* MFC0110(65) Bomba dañada.\n* MFC0114(30) Cabilla Suelta.\n* MFC0194(230) Cabilla Suelta.\n* MFC0209(90) Bomba dañada.\n\n(520) OPTIMIZACIÓN.\n* MFC0229(400) Postservicio.\n* MFC0247(120) Postservicio\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* MFC0218(50') Reactivacion\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(661) Balance negativo de la segregación DCO.\""
   },
   "2026-10-15": {
@@ -529,6 +679,8 @@
     "metaLocked": true,
     "operada": 20053,
     "fiscalizada": 20696,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(415) Diferida de Cabillero\n* MFC0110(65) Bomba dañada.\n* MFC0114(30) Bomba dañada.\n* MFC0194(230) Bomba dañada.\n* MFC0209(90) Bomba dañada.\n\n(400) OPTIMIZACIÓN.\n* MFC0229(300) Postservicio.\n* MFC0247(100) Postservicio\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* MFC0218(50') Reactivacion\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(530) Correccion volumètrica por crudo fuera de especificación con incremento de 0.8% @ 1.6 %AyS en tanque de almacenamiento 55005.\n\n(500) Disminución de interfaz de tanques de lavado 40001 por inestabilidad en el rebose hacia el tanque de almacenamiento 55005.\n\n+233 Balance positivo de inventario de NAFTA..\""
   },
   "2026-10-16": {
@@ -536,6 +688,8 @@
     "metaLocked": true,
     "operada": 20315,
     "fiscalizada": 18416,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(350) Diferida de Cabillero\n* MFC0114(30) Bomba dañada.\n* MFC0194(230) Bomba dañada.\n* MFC0209(90) Bomba dañada.\n\n(365) OPTIMIZACIÓN.\n* MFC0229(250) Postservicio.\n* MFC0247(50) Postservicio\n* MFC0110(65) Bomba dañada.\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* MFC0218(50') Reactivacion\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(510) Correccion volumètrica por crudo fuera de especificación con incremento de 0.8% @ 1.4 %AyS en tanque de almacenamiento 55006.\n\n+88 Balance positivo de inventario de NAFTA..\""
   },
   "2026-10-17": {
@@ -543,6 +697,8 @@
     "metaLocked": true,
     "operada": 21807,
     "fiscalizada": 21553,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(350) Diferida de Cabillero\n* MFC0114(30) Bomba dañada.\n* MFC0194(230) Bomba dañada.\n* MFC0209(90) Bomba dañada.\n\n(130) OPTIMIZACIÓN.\n* MFC0229(100) Postservicio.\n* MFC0110(30) Postservicio\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* MFC0218(50') Reactivacion\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(544) Balance negativo de la segregación DCO.\""
   },
   "2026-10-18": {
@@ -550,6 +706,8 @@
     "metaLocked": true,
     "operada": 20596,
     "fiscalizada": 21767,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(350) Diferida de Cabillero\n* MFC0114(30) Bomba dañada.\n* MFC0194(230) Bomba dañada.\n* MFC0209(90) Bomba dañada.\n\n(130) OPTIMIZACIÓN.\n* MFC0229(100) Postservicio.\n* MFC0110(30) Postservicio\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* MFC0218(50') Reactivacion\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(544) Balance negativo de la segregación DCO.\""
   },
   "2026-10-19": {
@@ -557,6 +715,8 @@
     "metaLocked": true,
     "operada": 20202,
     "fiscalizada": 20089,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(90) Diferida de Cabillero\n* MFC0209(90) Bomba dañada.\n\n(260) OPTIMIZACIÓN.\n* MFC0114(30) Postservicio\n* MFC0194(230) Bomba dañada.\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* MFC0218(50') Reactivacion\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(1.105) Balance negativo de la segregación DCO.\""
   },
   "2026-10-20": {
@@ -564,6 +724,8 @@
     "metaLocked": true,
     "operada": 21349,
     "fiscalizada": 20826,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(90) Diferida de Cabillero\n* MFC0209(90) Bomba dañada.\n\n(260) OPTIMIZACIÓN.\n* MFC0114(30) Postservicio\n* MFC0194(230) Bomba dañada.\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* MFC0218(50') Reactivacion\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(1.105) Balance negativo de la segregación DCO.\""
   },
   "2026-10-21": {
@@ -571,6 +733,8 @@
     "metaLocked": true,
     "operada": 21639,
     "fiscalizada": 22108,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(90) Diferida de Cabillero\n* MFC0209(90) Bomba dañada.\n\n(100) OPTIMIZACIÓN.\n* MFC0194(100) Bomba dañada.\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* MFC0218(50') Reactivacion\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\""
   },
   "2026-10-22": {
@@ -578,6 +742,8 @@
     "metaLocked": true,
     "operada": 20719,
     "fiscalizada": 20207,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(90) Diferida de Cabillero\n* MFC0209(90) Bomba dañada.\n\n(100) OPTIMIZACIÓN.\n* MFC0194(100) Postservicio \n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* MFC0218(50') Reactivacion\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(754) Balance negativo de la Segregación DCO.\""
   },
   "2026-10-23": {
@@ -585,6 +751,8 @@
     "metaLocked": true,
     "operada": 21501,
     "fiscalizada": 21651,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(240) Diferida de Cabillero\n* MFC0209(90) Bomba dañada.\n* MFC0193(150) Pesca de Cabilla.\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* MFC0218(50') Reactivacion\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n+119 Balance de inventario de NAFTA del COB.\""
   },
   "2026-10-24": {
@@ -592,6 +760,8 @@
     "metaLocked": true,
     "operada": 22187,
     "fiscalizada": 21527,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(240) Diferida de Cabillero\n* MFC0209(90) Bomba dañada.\n* MFC0193(150) Pesca de Cabilla.\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* MFC0218(50') Reactivacion\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n+1000 Incremento en la Interfaz del tanque de Lavado 40001 y 20005.\n\n(243) Balance de inventario de NAFTA del COB.\n\n+143 Balance positivo de la segregación DCO.\""
   },
   "2026-10-25": {
@@ -599,6 +769,8 @@
     "metaLocked": true,
     "operada": 23562,
     "fiscalizada": 23428,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"150) Diferida de Cabillero\n* MFC0193(150) Pesca de Cabilla.\n\n(90) Optimización \n* MFC0209(90) Postservicio.\n\n(95) Yacimientos\n* MFC0154(95) Declinación energética.\n* MFC0046(100') RA-RC\n* MFC0139(150') RA-RC.\n* MFC0141(300') RA-RC\n* MFC0063(150') RA-RC\n* MFC0070(130') RA-RC\n* MFC0218(50') Reactivacion\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n+800 Incremento en la Interfaz del tanque de Lavado 40001.\n\n+146 Balance de inventario de NAFTA del COB.\n\n+1288 Balance positivo de la segregación DCO.\""
   },
   "2026-10-26": {
@@ -606,6 +778,8 @@
     "metaLocked": true,
     "operada": 21936,
     "fiscalizada": 22321,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-10-27": {
@@ -613,6 +787,8 @@
     "metaLocked": true,
     "operada": 21455,
     "fiscalizada": 22350,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-10-28": {
@@ -620,6 +796,8 @@
     "metaLocked": true,
     "operada": 20515,
     "fiscalizada": 21432,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-10-29": {
@@ -627,6 +805,8 @@
     "metaLocked": true,
     "operada": 20370,
     "fiscalizada": 19359,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-10-30": {
@@ -634,6 +814,8 @@
     "metaLocked": true,
     "operada": 21328,
     "fiscalizada": 21891,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(580) Diferida de Cabillero\n* MFC0196(230) Cabilla Suelta\n* MFC0154(350) Bomba dañada\n\n(450) Optimización \n* MFC0146(300) Postservicio.\n* MFC207(50') Postservicio \n* MFC0193(150) Postservicio\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n286 Balance positivo de la segregación DCO\""
   },
   "2026-10-31": {
@@ -641,6 +823,8 @@
     "metaLocked": true,
     "operada": 21855,
     "fiscalizada": 20329,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(580) Diferida de Cabillero\n* MFC0196(230) Cabilla Suelta\n* MFC0154(350) Bomba dañada\n\n(100) Optimización \n* MFC0193(100) Postservicio\n* MFC207(50') Postservicio \n* MFC0104(50') Postservicio\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(219) Balance negativo de la segregación DCO.\n\n(108) Variación de inventario del tanque del COB.\""
   },
   "2026-09-01": {
@@ -648,6 +832,8 @@
     "metaLocked": true,
     "operada": 21247,
     "fiscalizada": 22095,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(60) Diferida de Cabillero\n* MFC0151(60) Rediseño\n* MFC0063(150') Tubería Rota.\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(230) En evaluación Postservicio \n* MFC0196(230)\n\n(70) Pozos por fallas menores\n* MFC0125(70): Reemplazo de Variador.\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(639) 08 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(249) Balance negativo de la segregación DCO.\""
   },
   "2026-09-02": {
@@ -655,6 +841,8 @@
     "metaLocked": true,
     "operada": 21681,
     "fiscalizada": 21482,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(60) Diferida de Cabillero\n* MFC0151(60) Rediseño\n* MFC0063(150') Tubería Rota.\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(230) En evaluación Postservicio \n* MFC0196(230)\n\n(70) Pozos por fallas menores\n* MFC0125(70): Reemplazo de Variador.\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(639) 08 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n370 Balance positivo de la segregación DCO.\""
   },
   "2026-09-03": {
@@ -662,6 +850,8 @@
     "metaLocked": true,
     "operada": 20256,
     "fiscalizada": 20657,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(500) Inestabilidad en la hidráulica a causa de Filtración en Línea de producción colectora de 16\"\" asociada a las macollas Concepción Mariño, Guayacán, Juana Ramírez y Guatamare*\n\n(60) Diferida de Cabillero\n* MFC0151(60) Rediseño\n* MFC0063(150') Tubería Rota.\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(100) En evaluación Postservicio \n* MFC0196(230)\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(639) 08 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(875) Balance negativo de la segregación DCO.\""
   },
   "2026-09-04": {
@@ -669,6 +859,8 @@
     "metaLocked": true,
     "operada": 23138,
     "fiscalizada": 22210,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(60) Diferida de Cabillero\n* MFC0151(60) Rediseño\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(50) En evaluación Postservicio \n* MFC0196(230)\n* MFC0063(150')\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(639) 08 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n1.106 Balance positivo de la segregación DCO.\""
   },
   "2026-09-05": {
@@ -676,6 +868,8 @@
     "metaLocked": true,
     "operada": 21351,
     "fiscalizada": 21641,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(60) Diferida de Cabillero\n* MFC0151(60) Rediseño\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(50) En evaluación Postservicio \n* MFC0196(230)\n* MFC0063(150')\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(639) 08 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(598) Balance negativo de la segregación DCO.\""
   },
   "2026-09-06": {
@@ -683,6 +877,8 @@
     "metaLocked": true,
     "operada": 21591,
     "fiscalizada": 21842,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.260) Diferida de Cabillero\n* MFC0233(410) Pesca de Cabilla\n* MFC0174(230) Pesca de Cabilla \n* MFC0133(340) Pesca de Cabilla\n* MFC0151(280) Bomba mala.\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(50) En evaluación Postservicio \n* MFC0196(230)\n* MFC0063(150')\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(639) 08 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n338 Balance positivo de la segregación DCO.\""
   },
   "2026-09-07": {
@@ -690,6 +886,8 @@
     "metaLocked": true,
     "operada": 20439,
     "fiscalizada": 21236,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.300) Diferida de Cabillero\n* MFC0233(410) Pesca de Cabilla.\n* MFC0174(230) Pesca de Cabilla.\n* MFC0151(280) Bomba mala.\n* MFC0221(150) Pesca de Cabilla.\n* MFC0196(230) Pesca de Cabilla.\n\n(340) Optimización\n* MFC0133(340) Postservicio.\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(639) 08 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(81) Balance negativo de la segregación DCO.\""
   },
   "2026-09-08": {
@@ -697,6 +895,8 @@
     "metaLocked": true,
     "operada": 19401,
     "fiscalizada": 21722,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.500) Parada no programada de bomba MPP#2  de Cariña Norte por fuga de NAFTA por los sellos mecánicos. \n\n(1.300) Diferida de Cabillero\n* MFC0233(410) Pesca de Cabilla.\n* MFC0174(230) Pesca de Cabilla.\n* MFC0151(280) Bomba mala.\n* MFC0221(150) Pesca de Cabilla.\n* MFC0196(230) Pesca de Cabilla.\n\n(200) Optimización\n* MFC0133(200) Postservicio.\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(639) 08 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n750 Balance positivo de la segregación DCO.\""
   },
   "2026-09-09": {
@@ -704,6 +904,8 @@
     "metaLocked": true,
     "operada": 18248,
     "fiscalizada": 18796,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(2000) Parada no programada de bomba MPP#1 de Cariña Norte a causa de eje partido.\n\n(660) Diferida de Cabillero\n* MFC0151(280) Bomba mala.\n* MFC0221(150) Pesca de Cabilla.\n* MFC0196(230) Pesca de Cabilla.\n\n(640) Optimización\n* MFC0233(410) Postservicio.\n* MFC0174(230) Postservicio.\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(639) 08 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n136 Balance positivo de la segregación DCO.\""
   },
   "2026-09-10": {
@@ -711,6 +913,8 @@
     "metaLocked": true,
     "operada": 13025,
     "fiscalizada": 18844,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(2500) Parada no programada de bomba MPP#1 de Cariña Norte a causa de eje partido.\n\n(2500) Parada no programada de bomba MPP#2 de Cariña Norte a causa de daños en los cojinetes lado libre  del motor de 1500 HP.\n\n(1000) Filtración en Línea de producción colectora de 16\"\" asociada a las macollas Concepción Mariño, Guayacán, Juana Ramírez y Guatamare, con disminución de 6.140 BBPD en la hidráulica.\n\n(500) Alto porcentaje agua- sedimento (AYS: 3.5% / 45.54°API) Está condición afecta la hidráulica en todas las líneas recolectoras de las Macollas. \n\n(680) Diferida de Cabillero\n* MFC0151(280) Bomba mala.\n* MFC0135(400) Bomba dañada\n\n(1020) Optimización\n* MFC0233(410) Postservicio.\n* MFC0174(230) Postservicio.\n* MFC0196(230) Postservicio.\n* MFC0221(150) Postservicio.\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(639) 08 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n496 Balance positivo de la segregación DCO.\""
   },
   "2026-09-11": {
@@ -718,6 +922,8 @@
     "metaLocked": true,
     "operada": 14445,
     "fiscalizada": 11179,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1000) Estabilización de bomba MPP-1 por reemplazo. Activo a las 04:15 horas.\n\n(2000) Parada no programada de bomba MPP#2 de Cariña Norte a causa de daños en los cojinetes lado libre  del motor de 1500 HP.\n\n(700) Estabilización de Filtración en Línea de producción colectora de 16\"\" asociada a las macollas Concepción Mariño, Guayacán, Juana Ramírez y Guatamare, con disminución de 6.140 BBPD en la hidráulica.\n\n(890) Diferida de Cabillero\n* MFC0151(280) Bomba mala.\n* MFC0135(400) Bomba dañada\n* MFC0074(130) Levantar y Circular.\n* MFC0064(80) Bomba mala.\n\n(875) Optimización\n* MFC0233(200) Postservicio.\n* MFC0174(230) Postservicio.\n* MFC0196(230) Postservicio.\n* MFC0221(150) Postservicio.\n* MFC0110(65) Sin Producción.\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(639) 08 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(1.000) Mantenimiento Operacional\n* MFC0061(190) Filtración en linea de producción.\n* MFC0193(150) correas, Cabezal Kudu\n* MFC0246(690) Cabezal Trancado. Activo\n* MFC0053(290) Correas, Cabezal Baker. Activo\n* MFC0162(290) Falla en VFD. Activo.\n\n218 Balance positivo de la segregación DCO.\""
   },
   "2026-09-12": {
@@ -725,6 +931,8 @@
     "metaLocked": true,
     "operada": 20934,
     "fiscalizada": 15592,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(2000) Parada no programada de bomba MPP#2 de Cariña Norte a causa de daños en los cojinetes lado libre  del motor de 1500 HP.\n\n(1.605) Diferida de Cabillero\n* MFC0151(280) Bomba mala.\n* MFC0135(400) Bomba dañada\n* MFC0074(130) Bomba mala\n* MFC0064(80) Bomba mala.\n* MFC0199(200) Pesca de Cabilla.\n* MFC0110(65) Pesca de Cabilla.\n* MFC0217(200) Rediseño\n* MFC0189(250) Tubería Rota.\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(639) 08 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(200) Mantenimiento Operacional\n* MFC0061(190) Filtración en linea de producción. Activo \n* MFC0193(150): correas, Cabezal Kudu. Activo.\n•.MFC0053(240): Correas Rotas, Baker. Activo.\n* MFC0218(35)* Por conexiones.\n\n1000 Incremento en la Interfaz del tanque de lavado 20005.\n\n290 Balance positivo de la segregación DCO.\""
   },
   "2026-09-13": {
@@ -732,6 +940,8 @@
     "metaLocked": true,
     "operada": 20951,
     "fiscalizada": 20838,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.825) Diferida de Cabillero\n* MFC0135(400) Bomba dañada\n* MFC0074(130) Bomba dañada\n* MFC0064(80) Bomba dañada\n* MFC0199(200) Pesca de Cabilla.\n* MFC0110(65) Bomba dañada.\n* MFC0217(200) Rediseño.\n* MFC0189(250) Tubería Rota.\n* MFC0053(240) Bomba dañada.\n* MFC0059(160) Pesca de Cabilla.\n* MFC0062(100) Bomba dañada.\n\n\n(280) En evaluacion por Optimizacion:\n* MFC0151(280) Postservicio.\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(557) 07 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(35') Mantenimiento Operacional\n* MFC0218(35)* Por conexiones.\n\n\n151 Balance positivo de la segregación DCO.\""
   },
   "2026-09-14": {
@@ -739,6 +949,8 @@
     "metaLocked": true,
     "operada": 21462,
     "fiscalizada": 21704,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.825) Diferida de Cabillero\n* MFC0135(400) Bomba dañada\n* MFC0074(130) Bomba dañada\n* MFC0064(80) Bomba dañada\n* MFC0199(200) Pesca de Cabilla.\n* MFC0110(65) Bomba dañada.\n* MFC0217(200) Rediseño.\n* MFC0189(250) Tubería Rota.\n* MFC0053(240) Bomba dañada.\n* MFC0059(160) Pesca de Cabilla.\n* MFC0062(100) Bomba dañada.\n\n(280) En evaluacion por Optimizacion:\n* MFC0151(280) Postservicio.\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(557) 07 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(35') Mantenimiento Operacional\n* MFC0218(35)* Por conexiones.\n\n604 Balance positivo de la segregación DCO.\""
   },
   "2026-09-15": {
@@ -746,6 +958,8 @@
     "metaLocked": true,
     "operada": 19176,
     "fiscalizada": 21054,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.825) Diferida de Cabillero\n* MFC0135(400) Bomba dañada\n* MFC0074(130) Bomba dañada\n* MFC0064(80) Bomba dañada\n* MFC0199(200) Pesca de Cabilla.\n* MFC0110(65) Bomba dañada.\n* MFC0217(200) Rediseño.\n* MFC0189(250) Tubería Rota.\n* MFC0053(240) Bomba dañada.\n* MFC0059(160) Pesca de Cabilla.\n* MFC0062(100) Bomba dañada.\n\n(150) En evaluacion por Optimizacion:\n* MFC0151(280) Postservicio.\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(557) 07 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(35') Mantenimiento Operacional\n* MFC0218(35)* Por conexiones.\n\n(800)  Inestabilidad de la presión de NAFTA (-70 Psi) suministraada a Campo desde las 23:35 hasta las 12:35 horas, disminuyendo el consumo de 7.320 a 6.720 Barriles.\n\n(206) Balance negativo de la segregación DCO.\""
   },
   "2026-09-16": {
@@ -753,6 +967,8 @@
     "metaLocked": true,
     "operada": 19211,
     "fiscalizada": 18091,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.025) Diferida de Cabillero\n* MFC0074(130) Bomba dañada\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0189(250) Tubería Rota.\n* MFC0053(240) Bomba dañada.\n* MFC0059(160) Bomba mala\n* MFC0062(100) Bomba dañada.\n\n(680) Mantenimiento Operacional \n* MFC0199(200) Conexión \n* MFC0217(200) Conexión.\n* MFC0151(280) Cabezal Trancado.\n\n(400) En evaluacion por Optimizacion:\n* MFC0135(400) Bomba dañada\n* MFC0218(35)* Postservicio.\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación\n\n1.289 Balance negativo de la segregación DCO.\""
   },
   "2026-09-17": {
@@ -760,6 +976,8 @@
     "metaLocked": true,
     "operada": 20592,
     "fiscalizada": 20213,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.305) Diferida de Cabillero\n* MFC0074(130) Bomba dañada\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0189(250) Tubería Rota.\n* MFC0053(240) Bomba dañada.\n* MFC0059(160) Bomba mala\n* MFC0062(100) Bomba dañada.\n* MFC0151(280) Bomba Dañada\n\n(600) En evaluacion por Optimizacion:\n* MFC0135(200) Postservicio\n* MFC0218(35)* Postservicio.\n* MFC0199(200) Postservicio\n* MFC0217(200) Postservicio\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación\n\n(259) Balance negativo de la segregación DCO.\""
   },
   "2026-09-18": {
@@ -767,6 +985,8 @@
     "metaLocked": true,
     "operada": 20724,
     "fiscalizada": 20724,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.305) Diferida de Cabillero\n* MFC0074(130) Bomba dañada\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0189(250) Tubería Rota.\n* MFC0053(240) Bomba dañada.\n* MFC0059(160) Bomba mala\n* MFC0062(100) Bomba dañada.\n* MFC0151(280) Bomba Dañada\n\n(400) En evaluacion por Optimizacion:\n* MFC0135(100) Postservicio\n* MFC0218(35)* Postservicio.\n* MFC0199(100) Postservicio\n* MFC0217(200) Postservicio\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación\n\n(327) Balance negativo de la segregación DCO.\""
   },
   "2026-09-19": {
@@ -774,6 +994,8 @@
     "metaLocked": true,
     "operada": 19898,
     "fiscalizada": 20728,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.555) Diferida de Cabillero\n* MFC0074(130) Bomba dañada\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0189(250) Tubería Rota.\n* MFC0053(240) Bomba dañada.\n* MFC0059(160) Bomba mala\n* MFC0062(100) Bomba dañada.\n* MFC0151(280) Bomba Dañada\n* MFC0089(100) Bomba dañada\n* MFC0193(150) Tubería Rota\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación\n\n(600) Parada programada de la Macolla Teresa Herederia para Migración de la Casa de Fuerza a Variadores Convencionales con un potencial de 11 pozos con 1.950 Bls.\n\n(259) Balance negativo de la segregación DCO.\""
   },
   "2026-09-20": {
@@ -781,6 +1003,8 @@
     "metaLocked": true,
     "operada": 20295,
     "fiscalizada": 19787,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.305) Diferida de Cabillero\n* MFC0074(130) Bomba dañada\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0053(240) Bomba dañada.\n* MFC0059(160) Bomba mala\n* MFC0062(100) Bomba dañada.\n* MFC0151(280) Bomba Dañada\n* MFC0089(100) Bomba dañada\n* MFC0193(150) Tubería Rota\n\n(350) Optimización\n* MFC0189(250) Postservicio.\n* MFC0217(100) Postservicio.\n* MFC0139(150') Postservicio.\n\n(190) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación\n\n(353) Balance negativo de la segregación DCO.\""
   },
   "2026-09-21": {
@@ -788,6 +1012,8 @@
     "metaLocked": true,
     "operada": 20990,
     "fiscalizada": 20957,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.395) Diferida de Cabillero\n* MFC0074(130) Bomba dañada\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0059(160) Bomba mala\n* MFC0062(100) Bomba dañada.\n* MFC0151(280) Bomba Dañada\n* MFC0089(100) Bomba dañada\n* MFC0193(150) Tubería Rota\n* MFC0140(330) Bomba Dañada.\n\n(150) Optimización\n* MFC0189(150) Postservicio.\n* MFC0139(150') Postservicio.\n* MFC0141(300') Postservicio.\n\n(430) Yacimientos \n* MFC0161(160) Arenado\n* MFC0225(30) Arenado\n* MFC0053(240) Arenado\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación\n\n500 Incremento en la Interfaz del Tanque de lavado 20005.\n\n(235) Balance negativo de la segregación DCO.\""
   },
   "2026-09-22": {
@@ -795,6 +1021,8 @@
     "metaLocked": true,
     "operada": 20633,
     "fiscalizada": 21408,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.395) Diferida de Cabillero\n* MFC0074(130) Bomba dañada\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0059(160) Bomba mala\n* MFC0062(100) Bomba dañada.\n* MFC0151(280) Bomba Dañada\n* MFC0089(100) Bomba dañada\n* MFC0193(150) Tubería Rota\n* MFC0140(330) Bomba Dañada.\n\n(150) Optimización\n* MFC0189(150) Postservicio.\n* MFC0139(150') Postservicio.\n* MFC0141(300') Postservicio.\n\n(430) Yacimientos \n* MFC0161(160) Arenado.\n* MFC0225(30) Arenado.\n* MFC0053(240) Arenado.\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación\n\n88 Balance positivo de la segregación DCO.\""
   },
   "2026-09-23": {
@@ -802,6 +1030,8 @@
     "metaLocked": true,
     "operada": 20502,
     "fiscalizada": 20207,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.395) Diferida de Cabillero\n* MFC0074(130) Bomba dañada\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0059(160) Bomba mala\n* MFC0062(100) Bomba dañada.\n* MFC0151(280) Bomba Dañada\n* MFC0089(100) Bomba dañada\n* MFC0193(150) Tubería Rota\n* MFC0140(330) Bomba Dañada.\n\n(100) Optimización\n* MFC0189(100) Postservicio.\n* MFC0139(150') Postservicio.\n* MFC0141(300') Postservicio.\n\n(430) Yacimientos \n* MFC0161(160) Arenado.\n* MFC0225(30) Arenado.\n* MFC0053(240) Arenado.\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación\n\n(107) Balance negativo de la segregación DCO.\""
   },
   "2026-09-24": {
@@ -809,6 +1039,8 @@
     "metaLocked": true,
     "operada": 18561,
     "fiscalizada": 19601,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1200) Disparo sin reenganche del interruptor D205 de Pedro Vásquez asociado a 26 pozos con 2905 Bls de potencial y 11.389 Barriles de fluido que mentiene la hidráulica del sistema recolector asociados a las Multifasicas de Cariña Norte.\n\n(1.395) Diferida de Cabillero\n* MFC0074(130) Bomba dañada\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0059(160) Bomba mala\n* MFC0062(100) Bomba dañada.\n* MFC0151(280) Bomba Dañada\n* MFC0089(100) Bomba dañada\n* MFC0193(150) Tubería Rota\n* MFC0140(330) Bomba Dañada.\n\n(100) Optimización\n* MFC0189(100) Postservicio.\n* MFC0139(150') Postservicio.\n* MFC0141(300') Postservicio.\n\n(430) Yacimientos \n* MFC0161(160) Arenado.\n* MFC0225(30) Arenado.\n* MFC0053(240) Arenado.\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación\n\n(426) Balance negativo de la segregación DCO.\""
   },
   "2026-09-25": {
@@ -816,6 +1048,8 @@
     "metaLocked": true,
     "operada": 21529,
     "fiscalizada": 19107,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.195) Diferida de Cabillero\n* MFC0074(130) Bomba dañada\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0059(160) Bomba mala\n* MFC0062(100) Bomba dañada.\n* MFC0089(100) Bomba dañada\n* MFC0140(330) Bomba Dañada.\n* MFC0102(230) Cabilla Suelta.\n\n(430) Optimización\n* MFC0046(100') Postservicio.\n* MFC0139(150') Postservicio.\n* MFC0141(300') Postservicio.\n* MFC0151(280) Bomba Dañada\n* MFC0193(150) Tubería Rota\n\n(430) Yacimientos \n* MFC0161(160) Arenado.\n* MFC0225(30) Arenado.\n* MFC0053(240) Arenado.\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación\n\n329 Balance positivo de la segregación DCO.\""
   },
   "2026-09-26": {
@@ -823,6 +1057,8 @@
     "metaLocked": true,
     "operada": 21708,
     "fiscalizada": 22301,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(865) Diferida de Cabillero\n* MFC0074(130) Bomba dañada\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0059(160) Bomba mala\n* MFC0062(100) Bomba dañada.\n* MFC0089(100) Bomba dañada\n* MFC0102(230) Cabilla Suelta.\n\n(760) Optimización\n* MFC0046(100') Postservicio.\n* MFC0139(150') Postservicio.\n* MFC0141(300') Postservicio.\n* MFC0151(280) Postservicio.\n* MFC0193(150) Postservicio\n* MFC0140(330) Postservicio\n\n(430) Yacimientos \n* MFC0161(160) Arenado.\n* MFC0225(30) Arenado.\n* MFC0053(240) Arenado.\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación\n\n655 Balance positivo de la segregación DCO.\""
   },
   "2026-09-27": {
@@ -830,6 +1066,8 @@
     "metaLocked": true,
     "operada": 19920,
     "fiscalizada": 20413,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(865) Diferida de Cabillero\n* MFC0074(130) Bomba dañada\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0059(160) Bomba mala\n* MFC0062(100) Bomba dañada.\n* MFC0089(100) Bomba dañada\n* MFC0102(230) Cabilla Suelta.\n\n(530) Optimización\n* MFC0046(100') Postservicio.\n* MFC0139(150') Postservicio.\n* MFC0141(300') Postservicio.\n* MFC0151(280) Postservicio.\n* MFC0193(100) Postservicio\n* MFC0140(150) Postservicio\n\n(430) Yacimientos \n* MFC0161(160) Arenado.\n* MFC0225(30) Arenado.\n* MFC0053(240) Arenado.\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(406) Balance negativo de la segregación DCO.\""
   },
   "2026-09-28": {
@@ -837,6 +1075,8 @@
     "metaLocked": true,
     "operada": 19708,
     "fiscalizada": 20936,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(505) Diferida de Cabillero\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0059(160) Bomba mala\n* MFC0062(100) Bomba dañada.\n* MFC0089(100) Bomba dañada\n\n(940) Optimización\n* MFC0046(100') Postservicio.\n* MFC0139(150') Postservicio.\n* MFC0141(300') Postservicio.\n* MFC0151(280) Postservicio.\n* MFC0193(100) Postservicio\n* MFC0140(200) Postservicio\n* MFC0074(130) Postservicio\n* MFC0102(230) Postservicio\n\n(430) Yacimientos \n* MFC0161(160) Arenado.\n* MFC0225(30) Arenado.\n* MFC0053(240) Arenado.\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(1.200) Presionamiento del sistema recolector asociado al Campo Cariña, a causa de la Inestabilidad de la gravedad de 52.0  @ 45.70 °API, variando bruscamente el factor de Dilucion.\n\n900 Balance positivo de la segregación DCO.\""
   },
   "2026-09-29": {
@@ -844,6 +1084,8 @@
     "metaLocked": true,
     "operada": 20883,
     "fiscalizada": 19797,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(345) Diferida de Cabillero\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0062(100) Bomba dañada.\n* MFC0089(100) Bomba dañada\n\n(1.090) Optimización\n* MFC0046(100') Postservicio.\n* MFC0139(150') Postservicio.\n* MFC0141(300') Postservicio.\n* MFC0151(280) Postservicio.\n* MFC0193(100) Postservicio\n* MFC0140(190) Postservicio\n* MFC0074(130) Postservicio\n* MFC0102(230) Postservicio\n* MFC0059(160) Postservicio \n\n(430) Yacimientos \n* MFC0161(160) Arenado.\n* MFC0225(30) Arenado.\n* MFC0053(240) Arenado.\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(300) Disparo de fusible de alta tensión asociada a la Macolla Pedro Camejo. 11 pozos con 1.680 Barriles de potencial.\n\n742 Balance positivo de la segregación DCO.\""
   },
   "2026-09-30": {
@@ -851,6 +1093,8 @@
     "metaLocked": true,
     "operada": 21014,
     "fiscalizada": 19833,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(345) Diferida de Cabillero\n* MFC0064(80) Bomba dañada\n* MFC0110(65) Bomba dañada.\n* MFC0062(100) Bomba dañada.\n* MFC0089(100) Bomba dañada\n\n(600) Optimización\n* MFC0046(100') Postservicio.\n* MFC0139(150') Postservicio.\n* MFC0141(300') Postservicio.\n* MFC0151(100) Postservicio.\n* MFC0193(100) Postservicio\n* MFC0140(100) Postservicio\n* MFC0074(100) Postservicio\n* MFC0102(100) Postservicio\n* MFC0059(100) Postservicio \n\n(430) Yacimientos \n* MFC0161(160) Arenado.\n* MFC0225(30) Arenado.\n* MFC0053(240) Arenado.\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(750) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(337) Balance negativo de la segregación DCO.\""
   },
   "2025-12-01": {
@@ -858,6 +1102,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-02": {
@@ -865,6 +1111,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-03": {
@@ -872,6 +1120,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-04": {
@@ -879,6 +1129,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-05": {
@@ -886,6 +1138,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-06": {
@@ -893,6 +1147,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-07": {
@@ -900,6 +1156,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-08": {
@@ -907,6 +1165,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-09": {
@@ -914,6 +1174,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-10": {
@@ -921,6 +1183,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-11": {
@@ -928,6 +1192,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-12": {
@@ -935,6 +1201,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-13": {
@@ -942,6 +1210,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-14": {
@@ -949,6 +1219,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-15": {
@@ -956,6 +1228,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-16": {
@@ -963,6 +1237,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-17": {
@@ -970,6 +1246,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-18": {
@@ -977,6 +1255,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-19": {
@@ -984,6 +1264,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-20": {
@@ -991,6 +1273,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-21": {
@@ -998,6 +1282,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-22": {
@@ -1005,6 +1291,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-23": {
@@ -1012,6 +1300,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-24": {
@@ -1019,6 +1309,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-25": {
@@ -1026,6 +1318,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-26": {
@@ -1033,6 +1327,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-27": {
@@ -1040,6 +1336,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-28": {
@@ -1047,6 +1345,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-29": {
@@ -1054,6 +1354,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-30": {
@@ -1061,6 +1363,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2025-12-31": {
@@ -1068,6 +1372,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-01": {
@@ -1075,6 +1381,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-02": {
@@ -1082,6 +1390,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-03": {
@@ -1089,6 +1399,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-04": {
@@ -1096,6 +1408,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-05": {
@@ -1103,6 +1417,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-06": {
@@ -1110,6 +1426,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-07": {
@@ -1117,6 +1435,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-08": {
@@ -1124,6 +1444,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-09": {
@@ -1131,6 +1453,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-10": {
@@ -1138,6 +1462,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-11": {
@@ -1145,6 +1471,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-12": {
@@ -1152,6 +1480,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-13": {
@@ -1159,6 +1489,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-14": {
@@ -1166,6 +1498,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-15": {
@@ -1173,6 +1507,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-16": {
@@ -1180,6 +1516,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-17": {
@@ -1187,6 +1525,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-18": {
@@ -1194,6 +1534,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-19": {
@@ -1201,6 +1543,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-20": {
@@ -1208,6 +1552,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-21": {
@@ -1215,6 +1561,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-22": {
@@ -1222,6 +1570,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-23": {
@@ -1229,6 +1579,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-24": {
@@ -1236,6 +1588,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-25": {
@@ -1243,6 +1597,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-26": {
@@ -1250,6 +1606,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-27": {
@@ -1257,6 +1615,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-28": {
@@ -1264,6 +1624,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-29": {
@@ -1271,6 +1633,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-30": {
@@ -1278,6 +1642,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-01-31": {
@@ -1285,6 +1651,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-01": {
@@ -1292,6 +1660,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-02": {
@@ -1299,6 +1669,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-03": {
@@ -1306,6 +1678,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-04": {
@@ -1313,6 +1687,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-05": {
@@ -1320,6 +1696,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-06": {
@@ -1327,6 +1705,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-07": {
@@ -1334,6 +1714,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-08": {
@@ -1341,6 +1723,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-09": {
@@ -1348,6 +1732,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-10": {
@@ -1355,6 +1741,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-11": {
@@ -1362,6 +1750,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-12": {
@@ -1369,6 +1759,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-13": {
@@ -1376,6 +1768,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-14": {
@@ -1383,6 +1777,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-15": {
@@ -1390,6 +1786,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-16": {
@@ -1397,6 +1795,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-17": {
@@ -1404,6 +1804,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-18": {
@@ -1411,6 +1813,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-19": {
@@ -1418,6 +1822,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-20": {
@@ -1425,6 +1831,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-21": {
@@ -1432,6 +1840,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-22": {
@@ -1439,6 +1849,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-23": {
@@ -1446,6 +1858,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-24": {
@@ -1453,6 +1867,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-25": {
@@ -1460,6 +1876,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-26": {
@@ -1467,6 +1885,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-27": {
@@ -1474,6 +1894,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-02-28": {
@@ -1481,6 +1903,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-03-01": {
@@ -1488,6 +1912,8 @@
     "metaLocked": true,
     "operada": 22167,
     "fiscalizada": 22619,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(810) Incremento de la Diferida de Cabillero.\n\n* MFC0090(180) RBCP\n* MFC0106(180) RBCP\n* MFC0239(60) PTR\n* MFC0169 (110) PTR\n* MFC0111(80) PCS\n* MFC0087(170) PCS\n* MFC0114 (30) RBCP\n\n(220) Pozos en evaluación.\n\n* MFC0122(120) PTR\n* MFC0250(100) RBCP\n\n(300) Pozo MFC0181(470) diagnosticado Cabezal Weatherford Trancado.\n\n(587) Corrección volumétrica por Crudo fuera de especificacion en el Tanque 55005 (1.4 %AyS @ 2') y (1.0 %AyS @ 4').\n\n1.292 Balance positivo de la Segregación DCO.\""
   },
   "2026-03-02": {
@@ -1495,6 +1921,8 @@
     "metaLocked": true,
     "operada": 20920,
     "fiscalizada": 9231,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(810) Incremento de la Diferida de Cabillero\n* MFC0090(180) RBCP\n* MFC0106(180) RBCP\n* MFC0239(60) PTR\n* MFC0169 (110) PTR\n* MFC0111(80) PCS\n* MFC0087(170) PCS\n* MFC0114 (30) RBCP\n\n(200) Pozos en evaluación\n* MFC0122(100) PTR\n* MFC0250(100) RBCP\n\n60 Balance positivo de la Segregación DCO.\""
   },
   "2026-03-03": {
@@ -1502,6 +1930,8 @@
     "metaLocked": true,
     "operada": 22382,
     "fiscalizada": 12555,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(810) Incremento de la Diferida de Cabillero\n* MFC0090(180) RBCP\n* MFC0106(180) RBCP\n* MFC0239(60) PTR\n* MFC0169 (110) PTR\n* MFC0111(80) RBCP\n* MFC0087(170) PCS\n* MFC0114 (30) RBCP\n\n(80) Pozos en evaluación\n* MFC0122(80) PTR\n\n800 Incremento en la interfaz del tanque de lavado 40001.\n\n688 Balance positivo de la Segregación DCO.\""
   },
   "2026-03-04": {
@@ -1509,6 +1939,8 @@
     "metaLocked": true,
     "operada": 20875,
     "fiscalizada": 12992,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.250) Incremento de la Diferida de Cabillero\n* MFC0090(180) RBCP\n* MFC0106(180) RBCP\n* MFC0239(60) PTR\n* MFC0169 (110) PTR\n* MFC0111(80) RBCP\n* MFC0087(170) PCS\n* MFC0114 (30) RBCP\n* MFC0097(50) STF\n* MFC0174(390) RBP\n\n612 Balance positivo de la Segregación DCO.\""
   },
   "2026-03-05": {
@@ -1516,6 +1948,8 @@
     "metaLocked": true,
     "operada": 19620,
     "fiscalizada": 19744,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.610) Incremento de la Diferida de Cabillero.\n\n* MFC0090(180) RBCP\n* MFC0106(180) RBCP\n* MFC0239(60) PTR\n* MFC0169 (110) PTR\n* MFC0111(80) RBCP\n* MFC0087(170) PCS\n* MFC0114 (30) RBCP\n* MFC0097(50) RSTF\n* MFC0174(390) RBP\n* MFC0183(210) PTR\n* MFC0160(150) RSTF\n\n(900) Reemplazo del transformador de potencia de 2,5 MVA 34,5/13,8 kV, ubicado en Cariña Sur afectando por 4 horas de las macollas:\n♦️ Macolla Pedro Camejo.\n♦️ Macolla Luisa Caceres.\n♦️ Macolla Negra Matea.\n♦️ Macolla Luisa Pascani\n\n349 Corrección volumetríca de NAFTA fuera de especificacion: 3.5 %AyS y 46.21 °API.\n\n(768) Balance negativo de la Segregación DCO.\""
   },
   "2026-03-06": {
@@ -1523,6 +1957,8 @@
     "metaLocked": true,
     "operada": 19778,
     "fiscalizada": 19703,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.610) Incremento de la Diferida de Cabillero.\n\n* MFC0090(180) RBCP\n* MFC0106(180) RBCP\n* MFC0239(60) PTR\n* MFC0169 (110) PTR\n* MFC0111(80) RBCP\n* MFC0087(170) PCS\n* MFC0114 (30) RBCP\n* MFC0097(50) RSTF\n* MFC0174(390) RBP\n* MFC0183(210) PTR\n* MFC0160(150) RSTF\n\n(610) Balance negativo de la Segregación DCO\""
   },
   "2026-03-07": {
@@ -1530,6 +1966,8 @@
     "metaLocked": true,
     "operada": 19629,
     "fiscalizada": 20072,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "(1.220) Incremento de la Diferida de Cabillero.\n* MFC0090(180) RBCP\n* MFC0106(180) RBCP\n* MFC0239(60) PTR\n* MFC0169 (110) PTR\n* MFC0111(80) RBCP\n* MFC0087(170) PCS\n* MFC0114 (30) RBCP\n* MFC0097(50) RSTF\n* MFC0183(210) PTR\n•MFC0160(150) RSTF\n(390) Pozo en evaluación.\n* MFC-174(390) Alto torque.\n(294) Corrección volumètrica de NAFTA fuera de especificacion: 2.66 %AyS y 47.94 °API.\n(386) Balance negativo de la Segregación DCO\""
   },
   "2026-03-08": {
@@ -1537,6 +1975,8 @@
     "metaLocked": true,
     "operada": 20544,
     "fiscalizada": 19332,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.690) Incremento de la Diferida de Cabillero\n\n* MFC0090(180) Reemplazo de BCP\n* MFC0106(180) Reemplazo de BCP\n* MFC0239(60) Tubería Rota.\n* MFC0169 (110)  Tubería Rota \n* MFC0111(80)  Reemplazo de BCP.\n* MFC0087(170)  Reemplazo de BCP\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0097(50) Stuffigbox\n* MFC0183(210) Tubería  Rota.\n* MFC0160(150) Reemplazo de BCP.\n* MFC243(470)  Cabilla Suelta\n\n(200) Pozo en evaluación.\n\n* MFC0174 (200) Alto torque\n\n(710) Corrección volumètrica por crudo fuera de especificacion: 2.0 %AyS y 16.8 °API. TK55006.\n\n1000 Incremento en la interfaz del tanque de lavado 40001.\n\n(231) Balance negativo de la Segregación DCO.\""
   },
   "2026-03-09": {
@@ -1544,6 +1984,8 @@
     "metaLocked": true,
     "operada": 19800,
     "fiscalizada": 11467,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.640) Incremento de la Diferida de Cabillero\n\n* MFC0090(180) Reemplazo de BCP\n* MFC0106(180) Reemplazo de BCP\n* MFC0239(60) Tubería Rota.\n* MFC0169 (110)  Tubería Rota \n* MFC0111(80)  Reemplazo de BCP.\n* MFC0087(170)  Reemplazo de BCP\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0183(210) Tubería  Rota.\n* MFC0160(150) Reemplazo de BCP.\n* MFC243(470)  Cabilla Suelta\n\n(220) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\nMFC0039(20) Alto %AyS\nMFC0218(35) Alto %AyS\nMFC0120(60) Alto %AyS\nMFC0156(105) Alto %AyS \n\n(381) Balance negativo de la Segregación DCO.\""
   },
   "2026-03-10": {
@@ -1551,6 +1993,8 @@
     "metaLocked": true,
     "operada": 20747,
     "fiscalizada": 23069,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.170) Incremento de la Diferida de Cabillero\n\n* MFC0090(180) Reemplazo de BCP\n* MFC0106(180) Reemplazo de BCP\n* MFC0239(60) Tubería Rota.\n* MFC0169 (110)  Tubería Rota \n* MFC0111(80)  Reemplazo de BCP.\n* MFC0087(170)  Reemplazo de BCP\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0183(210) Tubería  Rota.\n* MFC0160(150) Reemplazo de BCP.\n\n(520) Pozo en evaluación.\n* MFC243(470) Servicio de Cabillero.\n* MFC0097(50) Stufing.\n\n(235) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n\n300  Corrección volumètrica por NAFTA fuera de especificacion: 3.6 %AyS y 49.71 °API.\n\n91 Balance positivo de la Segregación DCO.\""
   },
   "2026-03-11": {
@@ -1558,6 +2002,8 @@
     "metaLocked": true,
     "operada": 20755,
     "fiscalizada": 26235,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.170) Incremento de la Diferida de Cabillero\n\n* MFC0090(180) Reemplazo de Tubería Rota.\n* MFC0106(180) RBCP + Separador.\n* MFC0239(60) Reemplazo de BCP\n* MFC0169 (110)  Tubería Rota\n* MFC0111(80)  Reemplazo de BCP.\n* MFC0087(170)  Pesca de Cabilla Suelta\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0183(210) Tubería  Rota.\n* MFC0160(150) RBCP + Separador.\n\n(440) Pozo en evaluación.\n\n* MFC243(400) Servicio de Cabillero.\n* MFC0097(40) Stufing.\n\n(235) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n\n750 Corrección Volumètrica de la Nafta, fuera de especificacion con: 9.75 %AyS y 43.82 °API.\n\n(737) Balance Negativo de la Segregación DCO.\""
   },
   "2026-03-12": {
@@ -1565,6 +2011,8 @@
     "metaLocked": true,
     "operada": 22158,
     "fiscalizada": 23053,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.340) Incremento de la Diferida de Cabillero\n\n* MFC0090(180) Tubería Rota.\n* MFC0106(180) RBCP + Separador.\n* MFC0239(60) Reemplazo de BCP\n* MFC0169 (110) Tubería Rota\n* MFC0111(80)  Reemplazo de BCP.\n* MFC0087(170) Cabilla Suelta\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0183(210) Tubería  Rota.\n* MFC0160(150) RBCP + Separador.\n* MFC0250(170) Reemplazo de BCP.\n\n(325) Pozo en evaluación.\n* MFC243(300) Servicio de Cabillero.\n* MFC0097(25) Stufing.\n\n(315) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80) Alto %AyS\n\n550 Corrección Volumètrica de la Nafta, fuera de especificacion con: 6.4 %AyS y 49.44 °API.\n\n181 Balance positivo de la Segregación DCO.\n\n755 Variación de inventario del Tanque de NAFTA del COB.\""
   },
   "2026-03-13": {
@@ -1572,6 +2020,8 @@
     "metaLocked": true,
     "operada": 20077,
     "fiscalizada": 20889,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.340) Incremento de la Diferida de Cabillero\n\n* MFC0090(180) Reemplazo de Tubería Rota.\n* MFC0106(180) RBCP + Separador.\n* MFC0239(60) Reemplazo de BCP\n* MFC0169 (110)  Tubería Rota\n* MFC0111(80)  Reemplazo de BCP.\n* MFC0087(170)  Pesca de Cabilla Suelta\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0183(210) Tubería  Rota.\n* MFC0160(150) RBCP + Separador.\n* MFC0250(170)* Reemplazo de BCP.\n\n(315) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80) Alto %AyS\n\n(150) Pozo MFC0153(170) diagnosticado cabezal Weatherford Trancado. Pozo activo.\n\n350 Corrección Volumètrica de la Nafta, fuera de especificacion con: 4.16 %AyS y 47.42°API.\n\n(664) Balance negativo de la Segregación DCO\""
   },
   "2026-03-14": {
@@ -1579,6 +2029,8 @@
     "metaLocked": true,
     "operada": 21604,
     "fiscalizada": 21179,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.130) Incremento de la Diferida de Cabillero\n\n* MFC0090(180) Reemplazo de Tubería Rota.\n* MFC0106(180) RBCP + Separador.\n* MFC0239(60) Reemplazo de BCP\n* MFC0169 (110)  Tubería Rota\n* MFC0111(80)  Reemplazo de BCP.\n* MFC0087(170)  Pesca de Cabilla Suelta\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0160(150) RBCP + Separador.\n* MFC0250(170)* Reemplazo de BCP.\n\n(315) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80) Alto %AyS\n\n(210) Pozo en evaluación.\n* MFC0183(210) Servicio de Cabillero.\n\n350 Corrección Volumètrica de la Nafta, fuera de especificacion con: 4.14 %AyS y 44.21°API\n\n508 Balance positivo de la Segregación DCO.\""
   },
   "2026-03-15": {
@@ -1586,6 +2038,8 @@
     "metaLocked": true,
     "operada": 21565,
     "fiscalizada": 21910,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.130) Incremento de la Diferida de Cabillero\n\n* MFC0090(180) Reemplazo de Tubería Rota.\n* MFC0106(180) RBCP + Separador.\n* MFC0239(60) Reemplazo de BCP\n* MFC0169 (110)  Tubería Rota\n* MFC0111(80)  Reemplazo de BCP.\n* MFC0087(170)  Pesca de Cabilla Suelta\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0160(150) RBCP + Separador.\n* MFC0250(170)* Reemplazo de BCP.\n\n(315) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80) Alto %AyS\n\n250 Corrección Volumètrica de la Nafta, fuera de especificacion con: 2.93 %AyS y 43.92°API.\n\n951 Balance positivo de la Segregación DCO.\""
   },
   "2026-03-16": {
@@ -1593,6 +2047,8 @@
     "metaLocked": true,
     "operada": 20622,
     "fiscalizada": 19877,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(1.130) Incremento de la Diferida de Cabillero\n\n* MFC0090(180) Reemplazo de Tubería Rota.\n* MFC0106(180) RBCP + Separador.\n* MFC0239(60) Reemplazo de BCP\n* MFC0169 (110)  Tubería Rota\n* MFC0111(80)  Reemplazo de BCP.\n* MFC0087(170)  Pesca de Cabilla Suelta\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0160(150) RBCP + Separador.\n* MFC0250(170)* Reemplazo de BCP.\n\n(315) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80) Alto %AyS\n\n150 Corrección Volumètrica de la Nafta, fuera de especificacion con: 1.89 %AyS y 44.70°API.\n\n1600 Incremento en la interfaz de los tanques de lavado 40001 y 20005.\n\n104 Balance positivo de la Segregación DCO.\""
   },
   "2026-03-17": {
@@ -1600,6 +2056,8 @@
     "metaLocked": true,
     "operada": 20032,
     "fiscalizada": 20224,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(950) Incremento de la Diferida de Cabillero\n\n* MFC0106(180) RBCP + Separador.\n* MFC0239(60) Reemplazo de BCP\n* MFC0169 (110)  Tubería Rota\n* MFC0111(80)  Reemplazo de BCP.\n* MFC0087(170)  Pesca de Cabilla Suelta\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0160(150) RBCP + Separador.\n* MFC0250(170) Reemplazo de BCP.\n\n(315) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80) Alto %AyS\n\n(180) Pozo en evaluación.\n* MFC0090(180) Servicio de Cabillero.\n\n1.800 incremento de la interfaz de tanque de lavado 40001 y 20005.\n\n300 Corrección Volumètrica de la Nafta, fuera de especificacion con: 3.96 %AyS y 44.80 a°API.\n\n(746) Balance negativo de la Segregación DCO.\""
   },
   "2026-03-18": {
@@ -1607,6 +2065,8 @@
     "metaLocked": true,
     "operada": 21229,
     "fiscalizada": 22234,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(780) Incremento de la Diferida de Cabillero\n* MFC0106(180) RBCP + Separador.\n* MFC0239(60) Reemplazo de BCP\n* MFC0169 (110)  Tubería Rota\n* MFC0111(80)  Reemplazo de BCP.\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0160(150) RBCP + Separador.\n* MFC0250(170) Reemplazo de BCP.\n\n(315) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80) Alto %AyS\n\n(270) Pozo en evaluación.\n* MFC0090(100) Servicio de Cabillero.\n* MFC0087(170)  Servicio de Cabillero.\n\n779 Balance positivo de la Segregación DCO.\""
   },
   "2026-03-19": {
@@ -1614,6 +2074,8 @@
     "metaLocked": true,
     "operada": 21572,
     "fiscalizada": 21888,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(600) Incremento de la Diferida de Cabillero.\n\n* MFC0239(60) Reemplazo de BCP\n* MFC0169 (110)  Tubería Rota\n* MFC0111(80)  Reemplazo de BCP.\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0160(150) RBCP + Separador.\n* MFC0250(170) Reemplazo de BCP.\n\n(315) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80) Alto %AyS\n\n(170) Pozo en evaluación:\n\n* MFC0087(180)  Servicio de Cabillero.\n\n(180) Pozo por conexiones:\n* MFC0106(180) RBCP + Separador.\n\n250 Corrección Volumètrica por NAFTA fuera de especificacion: 2.79 %AyS ; 44.10 °API.\n\n400 Incremento de la interfaz del Tanque de lavado 40001.\n\n840 Balance positivo de la Segregación DCO\""
   },
   "2026-03-20": {
@@ -1621,6 +2083,8 @@
     "metaLocked": true,
     "operada": 20472,
     "fiscalizada": 20618,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(600) Incremento de la Diferida de Cabillero\n\n* MFC0239(60) Reemplazo de BCP\n* MFC0169 (110)  Tubería Rota\n* MFC0111(80)  Reemplazo de BCP\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0160(150) RBCP + Separador.\n* MFC0250(170) Reemplazo de BCP.\n\n(315) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80) Alto %AyS\n\n(150) Pozos por fallas Menores.\n\nMFC094(150) Correas Rotas, cabezal Weatherford 100 Hp. Activo con 80rpm/1108lb-pie/48 amp.\n\n(450) Pozo en evaluación:\n\n* MFC0090(100) Servicio de Cabillero.\n* MFC0087(170)  Servicio de Cabillero.\n* MFC0106(180) RBCP + Separador.\n\n(55) Balance negativo de la Segregación DCO\""
   },
   "2026-03-21": {
@@ -1628,6 +2092,8 @@
     "metaLocked": true,
     "operada": 21820,
     "fiscalizada": 20064,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(600) Incremento de la Diferida de Cabillero\n‌* MFC0239(60) Reemplazo de BCP\n* MFC0169 (110)  Tubería Rota\n* MFC0111(80)  Reemplazo de BCP\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0160(150) RBCP + Separador.\n* MFC0250(170) Reemplazo de BCP.\n(315) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80) Alto %AyS\n(250) Pozo en evaluación:\n* MFC0087(100)  Servicio de Cabillero.\n* MFC0106(150) RBCP + Separador.\n500 Incremento en la interfaz del tanque de lavado 40001.\n905 Balance positivo de la Segregación DCO\""
   },
   "2026-03-22": {
@@ -1635,6 +2101,8 @@
     "metaLocked": true,
     "operada": 20773,
     "fiscalizada": 21733,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(490) Incremento de la Diferida de Cabillero\n\n* MFC0239(60) Reemplazo de BCP\n* MFC0111(80)  Reemplazo de BCP\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0160(150) RBCP + Separador.\n* MFC0250(170) Reemplazo de BCP.\n\n(315) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80) Alto %AyS\n\n(200) Pozo en evaluación:\n* MFC0087(80)  Servicio de Cabillero.\n* MFC0106(120) RBCP + Separador.\n\n(110) Pozos por conexiones:\n* MFC0169 (110)  servicio de Cabillero\n\n(200) Pozos por fallas Menores:\n* MFC-180 (220) Pozo activo proveniente de falla en VFD\n‎‎• Mfc-158(210): Pozo activo proveniente de falla en VFD\n‎‎• Mfc-205(110): Pozo activo proveniente de falla en VFD\n* Mfc-121(150) Pozo activo proveniente por reemplazo de Correas.\n\n(189) Balance negativo de la Segregación DCO.\""
   },
   "2026-03-23": {
@@ -1642,6 +2110,8 @@
     "metaLocked": true,
     "operada": 20256,
     "fiscalizada": 15189,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(490) Incremento de la Diferida de Cabillero\n\n* MFC0239(60) Reemplazo de BCP\n* MFC0111(80)  Reemplazo de BCP\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0160(150) RBCP + Separador.\n* MFC0250(170) Reemplazo de BCP.\n\n(315) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80) Alto %AyS\n\n(180) Pozo en evaluación:\n* MFC0106(70) RBCP + Separador.\n* MFC0169 (110)  servicio de Cabillero\n\n(300) Pozos por fallas Menores:\n\n‎‎• MFC-205(110): Pozo activo proveniente de falla en VFD.\n* MFC-121(150) Pozo activo proveniente por reemplazo de Correas.\n* MFC0187(160): Pozo activo proveniente de falla en VFD.\n* MFC0066(60): Pozo inactivo por falla eléctrica.\""
   },
   "2026-03-24": {
@@ -1649,6 +2119,8 @@
     "metaLocked": true,
     "operada": 19582,
     "fiscalizada": 19857,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(740) Incremento de la Diferida de Cabillero\n\n* MFC0239(60) Reemplazo de BCP\n* MFC0111(80)  Reemplazo de BCP\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0160(150) RBCP + Separador.\n* MFC0250(170) Reemplazo de BCP.\n* MFC0189(250) Posible Cabilla Suelta.\n\n(315) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80) Alto %AyS\n\n(140) Pozo en evaluación:\n* MFC0106(70) RBCP + Separador.\n* MFC0169 (70)  Servicio de Cabillero\n\n(770) Hurtos de componentes eléctricos: \n* MFC0174(390) Activo\n* MFC0167(380) Activo\n\n700 Incremento de interfaz del Tanque de lavado 40001.\n\n(725) Balance negativo de la segregación DCO.\""
   },
   "2026-03-25": {
@@ -1656,6 +2128,8 @@
     "metaLocked": true,
     "operada": 20650,
     "fiscalizada": 26481,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(740) Incremento de la Diferida de Cabillero\n\n* MFC0239(60) Reemplazo de BCP\n* MFC0111(80)  Reemplazo de BCP\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0160(150) RBCP + Separador.\n* MFC0250(170) Reemplazo de BCP.\n* MFC0189(250) Posible Cabilla Suelta.\n\n(315) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80) Alto %AyS\n\n(200) Pozo en evaluación:\n\n* MFC0106(100) RBCP + Separador.\n* MFC0169 (100)  Servicio de Cabillero\n\n(400) Estabilización de pozos reactivados por Hurtos de Motores  eléctricos: \n\n* MFC0174(390) Activo\n* MFC0167(380) Activo\n\n1.056 Balance positivo de la segregación DCO.\n\""
   },
   "2026-03-26": {
@@ -1663,6 +2137,8 @@
     "metaLocked": true,
     "operada": 18918,
     "fiscalizada": 17043,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(570) Incremento de la Diferida de Cabillero\n\n* MFC0239(60) Reemplazo de BCP\n* MFC0111(80)  Reemplazo de BCP\n* MFC0114 (30)  Reemplazo de BCP\n* MFC0160(150) RBCP + Separador.\n* MFC0189(250) Posible Cabilla Suelta.\n\n(415) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80) Alto %AyS\n* MFC0107(100) Alto %AyS\n\n(270) Pozo en evaluación:\n* MFC0106(50) RBCP + Separador.\n* MFC0169 (50)  Servicio de Cabillero\n* MFC0250(170) Reemplazo de BCP.\n\n1300 Incremento en la interfaz del tanque de lavado 20005 y 40001.\n\n(1.726) Balance negativo de la segregación DCO.\""
   },
   "2026-03-27": {
@@ -1670,6 +2146,8 @@
     "metaLocked": true,
     "operada": 20846,
     "fiscalizada": 21552,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(290) Incremento de la Diferida de Cabillero\n\n* MFC0239(60) Reemplazo de BCP\n* MFC0111(80)  Reemplazo de BCP\n* MFC0160(150) RBCP + Separador.\n\n\n(515) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80) Alto %AyS\n* MFC0107(100) Alto %AyS\n* MFC0225(100) Alto %AyS\n\n(530) Pozo en evaluación:\n* MFC0106(50) RBCP + Separador.\n* MFC0169 (50)  Servicio de Cabillero\n* MFC0250(150) Reemplazo de BCP.\n* MFC0189(250) Cabilla Suelta.\n* MFC0114 (30)  Reemplazo de BCP\n\n(140) Filtración en linea de producción del MFC 61(140).\n\n328 Corrección volumètrica por NAFTA fuera de especificacion. 3.42% AyS y 45.37°api.\n\n63 Balance positivo de la segregación DCO.\""
   },
   "2026-03-28": {
@@ -1677,6 +2155,8 @@
     "metaLocked": true,
     "operada": 21281,
     "fiscalizada": 20755,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(410) Incremento de la Diferida de Cabillero\n\n* MFC0239(60) Reemplazo de BCP\n* MFC0111(80)  Reemplazo de BCP\n* MFC0160(150) RBCP + Separador.\n* MFC0108(120) Reemplazo de Barra pulida \n\n(515) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80) Alto %AyS\n* MFC0107(100) Alto %AyS\n* MFC0225(100) Alto %AyS\n\n(350) Pozo en evaluación:\n* MFC0106(50) RBCP + Separador.\n* MFC0169 (50)  Servicio de Cabillero\n* MFC0250(100) Reemplazo de BCP.\n* MFC0189(150) Cabilla Suelta.\n\n(140) Corregida Filtración en linea de producción del MFC 61(140).\n\n200 Corrección volumètrica por NAFTA fuera de especificacion. 2.0% AyS y 44.17°api.\n\n688 Balance positivo de la segregación DCO.\""
   },
   "2026-03-29": {
@@ -1684,6 +2164,8 @@
     "metaLocked": true,
     "operada": 19753,
     "fiscalizada": 20092,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(270) Incremento de la Diferida de Cabillero\n\n* MFC0160(150) RBCP + Separador.\n* MFC0108(120) Reemplazo de Barra pulida \n\n(515) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80) Alto %AyS\n* MFC0107(100) Alto %AyS\n* MFC0225(100) Alto %AyS\n\n(490) Pozo en evaluación:\n* MFC0106(50) RBCP + Separador.\n* MFC0169 (50)  Servicio de Cabillero\n* MFC0250(100) Reemplazo de BCP.\n* MFC0189(150) Cabilla Suelta.\n* MFC0239(60) Reemplazo de BCP\n* MFC0111(80)  Reemplazo de BCP\n\n(180)  Pozos por fallas menores\n* MFC 61(140): Corregida Filtración en linea de producción .\n* MFC0227(160): Se reemplazó correas, cabezal Weatherford.\n\n(150) Parada de tres pozos para corregir punto caliente en cable de Bajante.\n* Mfc-74(130): 120 RPM/456 lbft/ 51 amp.\n* Mfc-79(170): 90 rpm/673 lbft/ 52 amp.\n* Mfc-166(140): 90 rpm/458 lbft/64 amp\n\n1600 Incremento en la interfaz del tanque de lavado 40001.\n\n(270) Balance negstivo de la segregación DCO.\""
   },
   "2026-03-30": {
@@ -1691,6 +2173,8 @@
     "metaLocked": true,
     "operada": 19613,
     "fiscalizada": 20732,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(270) Incremento de la Diferida de Cabillero\n\n* MFC0160(150) RBCP + Separador.\n* MFC0108(120) Reemplazo de Barra pulida \n\n(515) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80)  Alto %AyS\n* MFC0107(100) Alto %AyS\n* MFC0225(100) Alto %AyS\n\n(320) Pozo en evaluación:\n\n* MFC0106(50) RBCP + Separador.\n* MFC0169 (50)  Servicio de Cabillero\n* MFC0239(30) Reemplazo de BCP\n* MFC0111(40)  Reemplazo de BCP\n* MFC0163(60)  Baja sumergencia\n* MFC0247(50) Baja sumergencia\n* MFC0198(40) Alto Torque, Activo.\n\n(1000)  Apertura del circuito Pedro Vasquez asociado al interruptor D-205 de la S/E Cariña Norte, con intento de cierre remoto Negativo. Afectando 26 pozos con 3070 BN.\n\n(500) Disparo del fusible de alta asociados al TX 34.5/13.8 KV frente la estación de Flujo Cariña Sur, afectando 13 pozos cat-1 con 2.610.\n\n(300) Corrección volumètrica por NAFTA fuera de especificacion con 44.71 °API y 3.8 %AyS.\n\n258 Variación de Inventario del tanque de NAFTA del COB.\""
   },
   "2026-03-31": {
@@ -1698,6 +2182,8 @@
     "metaLocked": true,
     "operada": 20737,
     "fiscalizada": 38446,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(270) Incremento de la Diferida   Cabillero\n\n* MFC0160(150) RBCP + Separador.\n* MFC0108(120) Reemplazo de Barra pulida \n\n(515) Pozos fuera de potencial por incremento de corte de Agua y antieconomicos.\n\n* MFC0039(20) Alto %AyS\n* MFC0218(35) Alto %AyS\n* MFC0120(60) Alto %AyS\n* MFC0156(105) Alto %AyS\n* MFC0212(15)  Alto %AyS\n* MFC0202(80)  Alto %AyS\n* MFC0107(100) Alto %AyS\n* MFC0225(100) Alto %AyS\n\n(290) Pozo en evaluación:\n* MFC0106(50) RBCP + Separador.\n* MFC0169 (50)  Servicio de Cabillero\n* MFC0239(40) Reemplazo de BCP\n* MFC0111(40)  Reemplazo de BCP\n* MFC0163(60)  Baja sumergencia\n* MFC0247(50) Baja sumergencia\n\n(500)  Estabilización del disparo del circuito Pedro Vasquez asociado al interruptor D-205 de la S/E Cariña Norte, con intento de cierre remoto Negativo. Afectando 26 pozos con 3070 BN.\n\n(350) Corrección volumètrica por NAFTA fuera de especificacion con 44.22 °API y 4.43%AyS.\n\n(1.006) Balance negativo de la segregación DCO\""
   },
   "2026-04-01": {
@@ -1705,6 +2191,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-02": {
@@ -1712,6 +2200,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-03": {
@@ -1719,6 +2209,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-04": {
@@ -1726,6 +2218,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-05": {
@@ -1733,6 +2227,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-06": {
@@ -1740,6 +2236,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-07": {
@@ -1747,6 +2245,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-08": {
@@ -1754,6 +2254,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-09": {
@@ -1761,6 +2263,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-10": {
@@ -1768,6 +2272,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-11": {
@@ -1775,6 +2281,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-12": {
@@ -1782,6 +2290,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-13": {
@@ -1789,6 +2299,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-14": {
@@ -1796,6 +2308,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-15": {
@@ -1803,6 +2317,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-16": {
@@ -1810,6 +2326,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-17": {
@@ -1817,6 +2335,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-18": {
@@ -1824,6 +2344,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-19": {
@@ -1831,6 +2353,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-20": {
@@ -1838,6 +2362,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-21": {
@@ -1845,6 +2371,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-22": {
@@ -1852,6 +2380,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-23": {
@@ -1859,6 +2389,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-24": {
@@ -1866,6 +2398,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-25": {
@@ -1873,6 +2407,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-26": {
@@ -1880,6 +2416,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-27": {
@@ -1887,6 +2425,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-28": {
@@ -1894,6 +2434,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-29": {
@@ -1901,6 +2443,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-04-30": {
@@ -1908,6 +2452,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-01": {
@@ -1915,6 +2461,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-02": {
@@ -1922,6 +2470,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-03": {
@@ -1929,6 +2479,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-04": {
@@ -1936,6 +2488,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-05": {
@@ -1943,6 +2497,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-06": {
@@ -1950,6 +2506,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-07": {
@@ -1957,6 +2515,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-08": {
@@ -1964,6 +2524,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-09": {
@@ -1971,6 +2533,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-10": {
@@ -1978,6 +2542,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-11": {
@@ -1985,6 +2551,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-12": {
@@ -1992,6 +2560,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-13": {
@@ -1999,6 +2569,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-14": {
@@ -2006,6 +2578,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-15": {
@@ -2013,6 +2587,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-16": {
@@ -2020,6 +2596,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-17": {
@@ -2027,6 +2605,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-18": {
@@ -2034,6 +2614,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-19": {
@@ -2041,6 +2623,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-20": {
@@ -2048,6 +2632,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-21": {
@@ -2055,6 +2641,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-22": {
@@ -2062,6 +2650,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-23": {
@@ -2069,6 +2659,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-24": {
@@ -2076,6 +2668,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-25": {
@@ -2083,6 +2677,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-26": {
@@ -2090,6 +2686,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-27": {
@@ -2097,6 +2695,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-28": {
@@ -2104,6 +2704,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-29": {
@@ -2111,6 +2713,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-30": {
@@ -2118,6 +2722,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-05-31": {
@@ -2125,6 +2731,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-01": {
@@ -2132,6 +2740,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-02": {
@@ -2139,6 +2749,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-03": {
@@ -2146,6 +2758,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-04": {
@@ -2153,6 +2767,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-05": {
@@ -2160,6 +2776,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-06": {
@@ -2167,6 +2785,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-07": {
@@ -2174,6 +2794,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-08": {
@@ -2181,6 +2803,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-09": {
@@ -2188,6 +2812,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-10": {
@@ -2195,6 +2821,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-11": {
@@ -2202,6 +2830,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-12": {
@@ -2209,6 +2839,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-13": {
@@ -2216,6 +2848,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-14": {
@@ -2223,6 +2857,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-15": {
@@ -2230,6 +2866,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-16": {
@@ -2237,6 +2875,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-17": {
@@ -2244,6 +2884,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-18": {
@@ -2251,6 +2893,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-19": {
@@ -2258,6 +2902,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-20": {
@@ -2265,6 +2911,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-21": {
@@ -2272,6 +2920,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-22": {
@@ -2279,6 +2929,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-23": {
@@ -2286,6 +2938,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-24": {
@@ -2293,6 +2947,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-25": {
@@ -2300,6 +2956,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-26": {
@@ -2307,6 +2965,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-27": {
@@ -2314,6 +2974,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-28": {
@@ -2321,6 +2983,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-29": {
@@ -2328,6 +2992,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-06-30": {
@@ -2335,6 +3001,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-01": {
@@ -2342,6 +3010,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-02": {
@@ -2349,6 +3019,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-03": {
@@ -2356,6 +3028,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-04": {
@@ -2363,6 +3037,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-05": {
@@ -2370,6 +3046,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-06": {
@@ -2377,6 +3055,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-07": {
@@ -2384,6 +3064,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-08": {
@@ -2391,6 +3073,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-09": {
@@ -2398,6 +3082,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-10": {
@@ -2405,6 +3091,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-11": {
@@ -2412,6 +3100,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-12": {
@@ -2419,6 +3109,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-13": {
@@ -2426,6 +3118,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-14": {
@@ -2433,6 +3127,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-15": {
@@ -2440,6 +3136,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-16": {
@@ -2447,6 +3145,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-17": {
@@ -2454,6 +3154,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-18": {
@@ -2461,6 +3163,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-19": {
@@ -2468,6 +3172,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-20": {
@@ -2475,6 +3181,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-21": {
@@ -2482,6 +3190,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-22": {
@@ -2489,6 +3199,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-23": {
@@ -2496,6 +3208,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-24": {
@@ -2503,6 +3217,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-25": {
@@ -2510,6 +3226,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-26": {
@@ -2517,6 +3235,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-27": {
@@ -2524,6 +3244,8 @@
     "metaLocked": true,
     "operada": 21004,
     "fiscalizada": 20911,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(440) Diferida de Cabillero\n* MFC0151(60) Rediseño\n* MFC0081(120) Bomba Mala.\n* MFC0050(50) Bomba Mala\n* MFC0047(100) Bomba mala.\n* MFC0179(110) Cabilla Suelta.\n\n(510) En evaluación por:\n* MFC0094(290) Postservicio\n* MFC0161(100) Postservicio.\n* MFC0194(80) Postservicio.\n* MFC0077(60') Reactivación.\n* MFC0102(40) Alta relación de gas.\n\n(503)  07 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(678) 08 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n122 Balance positivo de la segregación DCO.\n\n(286) Balance de inventario de NAFTA del COB.\""
   },
   "2026-07-28": {
@@ -2531,6 +3253,8 @@
     "metaLocked": true,
     "operada": 21065,
     "fiscalizada": 21190,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": "\"(560) Diferida de Cabillero\n* MFC0151(60) Rediseño\n* MFC0081(120) Bomba Mala.\n* MFC0050(50) Bomba Mala\n* MFC0047(100) Bomba mala.\n* MFC0179(110) Cabilla Suelta.\n•MFC0122(120) Cabilla Suelta.\n\n(330) En evaluación por:\n* MFC0139(200'') Postservicio.\n* MFC0094(200) Postservicio.\n* MFC0161(50) Postservicio.\n* MFC0194(40) Postservicio.\n* MFC0077(60') Reactivación.\n* MFC0102(40) Alta relación de gas.\n\n(503)  07 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(678) 08 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n524 Balance positivo de la segregación DCO.\""
   },
   "2026-07-29": {
@@ -2538,6 +3262,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-30": {
@@ -2545,6 +3271,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-07-31": {
@@ -2552,6 +3280,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-01": {
@@ -2559,6 +3289,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-02": {
@@ -2566,6 +3298,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-03": {
@@ -2573,6 +3307,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-04": {
@@ -2580,6 +3316,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-05": {
@@ -2587,6 +3325,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-06": {
@@ -2594,6 +3334,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-07": {
@@ -2601,6 +3343,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-08": {
@@ -2608,6 +3352,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-09": {
@@ -2615,6 +3361,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-10": {
@@ -2622,6 +3370,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-11": {
@@ -2629,6 +3379,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-12": {
@@ -2636,6 +3388,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-13": {
@@ -2643,6 +3397,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-14": {
@@ -2650,6 +3406,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-15": {
@@ -2657,6 +3415,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-16": {
@@ -2664,6 +3424,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-17": {
@@ -2671,6 +3433,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-18": {
@@ -2678,6 +3442,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-19": {
@@ -2685,6 +3451,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-20": {
@@ -2692,6 +3460,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-21": {
@@ -2699,6 +3469,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-22": {
@@ -2706,6 +3478,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-23": {
@@ -2713,6 +3487,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-24": {
@@ -2720,6 +3496,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-25": {
@@ -2727,6 +3505,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-26": {
@@ -2734,6 +3514,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-27": {
@@ -2741,6 +3523,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-28": {
@@ -2748,6 +3532,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-29": {
@@ -2755,6 +3541,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-30": {
@@ -2762,6 +3550,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   },
   "2026-08-31": {
@@ -2769,6 +3559,8 @@
     "metaLocked": true,
     "operada": null,
     "fiscalizada": null,
+    "diferida": null,
+    "segregacionDCO": null,
     "obs": ""
   }
 }
