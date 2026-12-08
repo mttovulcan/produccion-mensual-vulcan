@@ -482,12 +482,17 @@
 
     .chart-container {
       position: relative;
-      height: 360px;
+      height: 380px;
       width: 100%;
     }
 
+    .chart-container canvas {
+      width: 100% !important;
+      height: 100% !important;
+    }
+
     .obs-list {
-      max-height: 360px;
+      max-height: 380px;
       overflow-y: auto;
       display: flex;
       flex-direction: column;
@@ -657,7 +662,7 @@
     /* ESTILOS DE IMPRESIÓN / PDF NÍTIDO */
     @page {
       size: landscape;
-      margin: 8mm;
+      margin: 7mm;
     }
 
     @media print {
@@ -769,19 +774,21 @@
 
       /* PÁGINA EXCLUSIVA Y AMPLIA PARA LA GRÁFICA */
       .chart-panel {
+        display: block !important;
         width: 100% !important;
-        page-break-before: always;
-        break-before: page;
-        page-break-after: always;
-        break-after: page;
-        page-break-inside: avoid;
-        break-inside: avoid;
+        max-width: 100% !important;
+        page-break-before: always !important;
+        break-before: page !important;
+        page-break-after: always !important;
+        break-after: page !important;
+        page-break-inside: avoid !important;
+        break-inside: avoid !important;
         padding: 14px 18px !important;
         border: 1px solid #CBD5E0 !important;
       }
 
       .chart-panel .panel-title {
-        font-size: 17px !important;
+        font-size: 18px !important;
       }
 
       .chart-legend-note {
@@ -790,8 +797,16 @@
       }
 
       .chart-container {
+        display: block !important;
         width: 100% !important;
-        height: 540px !important;
+        max-width: 100% !important;
+        height: 550px !important;
+      }
+
+      .chart-container canvas {
+        display: block !important;
+        width: 100% !important;
+        height: 550px !important;
       }
 
       .obs-panel {
@@ -1101,6 +1116,23 @@
         }
         updateMonthHeader();
         renderAll();
+      });
+
+      const printMediaQuery = window.matchMedia('print');
+      if (printMediaQuery && printMediaQuery.addEventListener) {
+        printMediaQuery.addEventListener('change', (e) => {
+          if (chartInstance) {
+            chartInstance.resize();
+            chartInstance.update('none');
+          }
+        });
+      }
+
+      window.addEventListener('beforeprint', () => {
+        if (chartInstance) {
+          chartInstance.resize();
+          chartInstance.update('none');
+        }
       });
 
       updateMonthHeader();
@@ -1911,6 +1943,12 @@
         chartInstance.destroy();
       }
 
+      const allVals = [...metaData, ...operadaData, ...fiscalizadaData].filter(v => v !== null && v !== undefined && !isNaN(v));
+      const minVal = allVals.length ? Math.min(...allVals) : 0;
+      const maxVal = allVals.length ? Math.max(...allVals) : 25000;
+      const span = maxVal - minVal;
+      const stepY = span > 6000 ? 1000 : 500;
+
       chartInstance = new Chart(ctx, {
         type: 'line',
         data: {
@@ -1933,7 +1971,7 @@
               data: operadaData,
               borderColor: '#1E56B5',
               backgroundColor: 'rgba(30, 86, 181, 0.08)',
-              borderWidth: 3,
+              borderWidth: 3.2,
               pointBackgroundColor: opPointColors,
               pointBorderColor: '#FFFFFF',
               pointBorderWidth: 1.5,
@@ -1961,7 +1999,7 @@
           animation: false,
           devicePixelRatio: 2,
           layout: {
-            padding: { top: 8, right: 18, bottom: 6, left: 8 }
+            padding: { top: 10, right: 20, bottom: 8, left: 10 }
           },
           interaction: {
             mode: 'index',
@@ -1971,9 +2009,9 @@
             legend: {
               position: 'top',
               labels: {
-                padding: 18,
+                padding: 20,
                 usePointStyle: true,
-                font: { size: 13, weight: '700' }
+                font: { size: 13.5, weight: '700' }
               }
             },
             tooltip: {
@@ -2006,8 +2044,8 @@
                 lineWidth: 0.8
               },
               ticks: {
-                stepSize: 250,
-                font: { size: 12, weight: '600' },
+                stepSize: stepY,
+                font: { size: 12.5, weight: '600' },
                 callback: function(value) {
                   return Number(value).toLocaleString('es-VE');
                 }
@@ -2015,7 +2053,7 @@
               title: {
                 display: true,
                 text: 'Barriles (bbl)',
-                font: { size: 13, weight: '700' }
+                font: { size: 13.5, weight: '700' }
               }
             },
             x: {
@@ -2028,12 +2066,13 @@
                 autoSkip: false,
                 maxRotation: 0,
                 minRotation: 0,
+                padding: 4,
                 font: { size: 11.5, weight: '700' }
               },
               title: {
                 display: true,
                 text: isWeek ? 'Fecha (Día/Mes)' : `Días de ${monthNames[currentMonth]} ${currentYear}`,
-                font: { size: 13, weight: '700' }
+                font: { size: 13.5, weight: '700' }
               }
             }
           }
@@ -2044,8 +2083,9 @@
     function printReport() {
       if (chartInstance) {
         chartInstance.resize();
+        chartInstance.update('none');
       }
-      setTimeout(() => window.print(), 180);
+      setTimeout(() => window.print(), 200);
     }
 
     function openDayModal(dateKey) {
