@@ -50,7 +50,7 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      padding-bottom: 12px;
+      padding-bottom: 10px;
       border-bottom: 2px solid var(--vulcan-blue);
       flex-wrap: wrap;
       gap: 12px;
@@ -63,7 +63,7 @@
     }
 
     .logo-area img {
-      height: 46px;
+      height: 44px;
       object-fit: contain;
     }
 
@@ -89,7 +89,7 @@
 
     .title-center {
       font-family: Georgia, 'Times New Roman', serif;
-      font-size: 23px;
+      font-size: 22px;
       font-weight: 700;
       color: #000000;
       text-align: center;
@@ -111,7 +111,7 @@
 
     .month-label {
       font-family: Georgia, 'Times New Roman', serif;
-      font-size: 26px;
+      font-size: 25px;
       font-weight: 700;
       color: var(--vulcan-blue);
     }
@@ -249,12 +249,25 @@
       color: var(--vulcan-blue);
     }
 
-    /* TARJETAS KPI */
+    /* TARJETAS KPI: 5 COLUMNAS -> EXACTAMENTE 2 FILAS */
     .kpi-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
-      gap: 11px;
-      margin-bottom: 16px;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 10px;
+      margin-top: 12px;
+      margin-bottom: 14px;
+    }
+
+    @media (max-width: 1100px) {
+      .kpi-grid {
+        grid-template-columns: repeat(3, 1fr);
+      }
+    }
+
+    @media (max-width: 640px) {
+      .kpi-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
     }
 
     .kpi-card {
@@ -262,11 +275,11 @@
       border: 1px solid #E2E8F0;
       border-left: 4px solid var(--vulcan-blue);
       border-radius: 6px;
-      padding: 9px 12px;
+      padding: 8px 11px;
     }
 
     .kpi-title {
-      font-size: 10.5px;
+      font-size: 10px;
       text-transform: uppercase;
       letter-spacing: 0.4px;
       color: var(--text-muted);
@@ -274,14 +287,14 @@
     }
 
     .kpi-value {
-      font-size: 18px;
+      font-size: 17px;
       font-weight: 800;
       color: var(--vulcan-blue);
-      margin-top: 3px;
+      margin-top: 2px;
     }
 
     .kpi-sub {
-      font-size: 10.5px;
+      font-size: 10px;
       color: var(--text-muted);
       margin-top: 2px;
     }
@@ -302,9 +315,9 @@
 
     table.calendar-table thead th {
       text-align: left;
-      padding: 8px 10px;
+      padding: 7px 10px;
       font-family: Georgia, 'Times New Roman', serif;
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 700;
       color: var(--vulcan-blue);
       border-bottom: 2px solid var(--vulcan-blue);
@@ -469,12 +482,12 @@
 
     .chart-container {
       position: relative;
-      height: 310px;
+      height: 360px;
       width: 100%;
     }
 
     .obs-list {
-      max-height: 320px;
+      max-height: 360px;
       overflow-y: auto;
       display: flex;
       flex-direction: column;
@@ -644,7 +657,7 @@
     /* ESTILOS DE IMPRESIÓN / PDF NÍTIDO */
     @page {
       size: landscape;
-      margin: 10mm;
+      margin: 8mm;
     }
 
     @media print {
@@ -656,7 +669,7 @@
       body {
         background: #FFFFFF !important;
         padding: 0 !important;
-        font-size: 11px;
+        font-size: 10.5px;
       }
 
       .container {
@@ -673,20 +686,54 @@
         display: none !important;
       }
 
+      .top-header {
+        padding-bottom: 6px;
+      }
+
+      .logo-area img {
+        height: 36px;
+      }
+
+      .title-center {
+        font-size: 19px;
+      }
+
+      .month-label {
+        font-size: 21px;
+      }
+
+      /* 2 FILAS EXACTAS DE INDICADORES EN IMPRESIÓN (5 ARRIBA + 4 ABAJO) */
       .kpi-grid {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 7px;
-        margin-bottom: 9px;
+        display: grid !important;
+        grid-template-columns: repeat(5, 1fr) !important;
+        gap: 6px !important;
+        margin-top: 8px !important;
+        margin-bottom: 8px !important;
         break-inside: avoid;
       }
 
+      .kpi-card {
+        padding: 5px 8px !important;
+        border-left-width: 3.5px !important;
+      }
+
+      .kpi-title {
+        font-size: 9px !important;
+      }
+
       .kpi-value {
-        font-size: 14.5px;
+        font-size: 14px !important;
+        margin-top: 1px !important;
+      }
+
+      .kpi-sub {
+        font-size: 8.8px !important;
+        margin-top: 1px !important;
       }
 
       .calendar-wrapper {
         overflow: visible !important;
-        margin-bottom: 12px;
+        margin-bottom: 0 !important;
       }
 
       table.calendar-table {
@@ -695,44 +742,56 @@
       }
 
       table.calendar-table thead th {
-        padding: 5px 6px;
-        font-size: 12px;
+        padding: 4px 5px;
+        font-size: 11px;
       }
 
       table.calendar-table td {
-        height: 102px !important;
-        padding: 3px 5px !important;
+        height: 94px !important;
+        padding: 3px 4px !important;
         border: 1px solid #CBD5E0 !important;
       }
 
       .day-metrics {
-        font-size: 9px;
-        line-height: 1.22;
+        font-size: 8.6px;
+        line-height: 1.18;
       }
 
       .obs-indicator {
-        font-size: 8.5px;
+        font-size: 8px;
+        margin-top: 2px;
       }
 
       .bottom-grid {
         display: block !important;
-        margin-top: 10px;
+        margin-top: 0 !important;
       }
 
+      /* PÁGINA EXCLUSIVA Y AMPLIA PARA LA GRÁFICA */
       .chart-panel {
         width: 100% !important;
         page-break-before: always;
         break-before: page;
+        page-break-after: always;
+        break-after: page;
         page-break-inside: avoid;
         break-inside: avoid;
-        margin-bottom: 14px;
-        padding: 14px 16px;
+        padding: 14px 18px !important;
         border: 1px solid #CBD5E0 !important;
+      }
+
+      .chart-panel .panel-title {
+        font-size: 17px !important;
+      }
+
+      .chart-legend-note {
+        font-size: 12px !important;
+        margin-bottom: 10px !important;
       }
 
       .chart-container {
         width: 100% !important;
-        height: 360px !important;
+        height: 540px !important;
       }
 
       .obs-panel {
@@ -753,7 +812,7 @@
         break-inside: avoid !important;
         page-break-inside: avoid !important;
         padding: 7px 10px;
-        font-size: 11px;
+        font-size: 10.5px;
         border: 1px solid #E2E8F0;
         border-left-width: 3.5px;
       }
@@ -821,7 +880,7 @@
       <div class="period-info" id="periodSummaryBadge">Mostrando indicadores del mes completo</div>
     </div>
 
-    <!-- TARJETAS RESUMEN DEL PERÍODO SELECCIONADO -->
+    <!-- TARJETAS RESUMEN DEL PERÍODO SELECCIONADO (2 FILAS: 5 + 4) -->
     <section class="kpi-grid">
       <div class="kpi-card">
         <div class="kpi-title" id="kpiTitleMeta">Meta Mes (Plan)</div>
@@ -958,7 +1017,7 @@
         </div>
         <div class="form-group">
           <label>% de AyS (%)</label>
-          <input type="number" id="inputAys" step="0.01" placeholder="Ej. 12.4" />
+          <input type="number" id="inputAys" step="0.01" placeholder="Ej. 0.8" />
         </div>
       </div>
       <div class="form-group">
@@ -1750,10 +1809,10 @@
 
           if (isDeviation) {
             opPointColors.push('#DC2626');
-            opPointRadii.push(6.5);
+            opPointRadii.push(7.5);
           } else {
             opPointColors.push('#1E56B5');
-            opPointRadii.push(4);
+            opPointRadii.push(4.5);
           }
         } else {
           opPointColors.push('#1E56B5');
@@ -1864,8 +1923,8 @@
               backgroundColor: '#00297A',
               borderWidth: 2.5,
               borderDash: [6, 4],
-              pointRadius: 3,
-              pointHoverRadius: 5,
+              pointRadius: 3.5,
+              pointHoverRadius: 6,
               tension: 0.15,
               spanGaps: true
             },
@@ -1888,8 +1947,8 @@
               data: fiscalizadaData,
               borderColor: '#15803D',
               backgroundColor: '#15803D',
-              borderWidth: 2.4,
-              pointRadius: 3.5,
+              borderWidth: 2.6,
+              pointRadius: 4,
               pointHoverRadius: 6,
               tension: 0.15,
               spanGaps: false
@@ -1900,8 +1959,9 @@
           responsive: true,
           maintainAspectRatio: false,
           animation: false,
+          devicePixelRatio: 2,
           layout: {
-            padding: { top: 8, right: 16, bottom: 4, left: 8 }
+            padding: { top: 8, right: 18, bottom: 6, left: 8 }
           },
           interaction: {
             mode: 'index',
@@ -1911,9 +1971,9 @@
             legend: {
               position: 'top',
               labels: {
-                padding: 16,
+                padding: 18,
                 usePointStyle: true,
-                font: { size: 12.5, weight: '700' }
+                font: { size: 13, weight: '700' }
               }
             },
             tooltip: {
@@ -1941,22 +2001,39 @@
             y: {
               beginAtZero: false,
               grace: '5%',
-              grid: { color: '#E2E8F0' },
-              ticks: { font: { size: 11.5, weight: '600' } },
-              title: { display: true, text: 'Barriles (bbl)', font: { size: 12, weight: '700' } }
+              grid: {
+                color: '#CBD5E1',
+                lineWidth: 0.8
+              },
+              ticks: {
+                stepSize: 250,
+                font: { size: 12, weight: '600' },
+                callback: function(value) {
+                  return Number(value).toLocaleString('es-VE');
+                }
+              },
+              title: {
+                display: true,
+                text: 'Barriles (bbl)',
+                font: { size: 13, weight: '700' }
+              }
             },
             x: {
-              grid: { display: false },
+              grid: {
+                display: true,
+                color: '#E2E8F0',
+                lineWidth: 0.6
+              },
               ticks: {
                 autoSkip: false,
                 maxRotation: 0,
                 minRotation: 0,
-                font: { size: 11, weight: '600' }
+                font: { size: 11.5, weight: '700' }
               },
               title: {
                 display: true,
                 text: isWeek ? 'Fecha (Día/Mes)' : `Días de ${monthNames[currentMonth]} ${currentYear}`,
-                font: { size: 12, weight: '700' }
+                font: { size: 13, weight: '700' }
               }
             }
           }
@@ -1968,7 +2045,7 @@
       if (chartInstance) {
         chartInstance.resize();
       }
-      setTimeout(() => window.print(), 150);
+      setTimeout(() => window.print(), 180);
     }
 
     function openDayModal(dateKey) {
