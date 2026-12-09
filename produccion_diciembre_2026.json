@@ -424,11 +424,11 @@
     "metaLocked": true,
     "operada": 18841,
     "fiscalizada": 21389,
-    "diferida": null,
-    "segregacionDCO": null,
-    "diluente": null,
-    "api": null,
-    "ays": null,
+    "diferida": 3757,
+    "segregacionDCO": -55,
+    "diluente": 7288,
+    "api": 16.536,
+    "ays": 0.6,
     "obs": "(760) Diferida de Cabillero\n* MFC0196(230) Bomba dañada.\n* MFC0154(350) Bomba dañada.\n* MFC0106(180) Cabilla Suelta.\n\n(100) Optimización \n* MFC0193(100) Postservicio\n* MFC207(50') Postservicio \n* *MFC0104(50') Postservicio\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(1.000) Parada y recirculacion de Bomba multifasica #1 por alta temperatura, generando  presionamiento de las Macollas asociadas a Cariña Norte.\n\n(800) Estabilización de las interfaz de los tanques de lavado 40001 y 20005."
   },
   "2026-11-02": {
