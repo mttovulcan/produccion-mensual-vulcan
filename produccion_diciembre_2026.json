@@ -508,11 +508,11 @@
     "metaLocked": true,
     "operada": 20786,
     "fiscalizada": 20805,
-    "diferida": null,
-    "segregacionDCO": null,
-    "diluente": null,
-    "api": null,
-    "ays": null,
+    "diferida": 1817,
+    "segregacionDCO": -1111,
+    "diluente": 6936,
+    "api": 16.8,
+    "ays": 0.8,
     "obs": "\"(210) Cabillero\n* MFC0187(210) Rediseño\n\n(60) Mantenimiento\n* MFC0184(60) Falla en Variador de Frecuencia.\n\n(450) Optimización\n* MFC0154(350) Postservicio\n* MFC0174(100) Postservicio.\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(1.111) Balance negativo de la segregación DCO.\""
   },
   "2026-11-09": {
