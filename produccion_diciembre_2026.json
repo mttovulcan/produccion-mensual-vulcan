@@ -98,13 +98,13 @@
   "2026-12-09": {
     "meta": 21400,
     "metaLocked": true,
-    "operada": null,
-    "fiscalizada": null,
+    "operada": 20891,
+    "fiscalizada": 21785,
     "diferida": null,
-    "segregacionDCO": null,
-    "diluente": null,
-    "api": null,
-    "ays": null,
+    "segregacionDCO": -238,
+    "diluente": 7044,
+    "api": 16.5,
+    "ays": 0.8,
     "obs": ""
   },
   "2026-12-10": {
