@@ -86,10 +86,10 @@
   "2026-12-08": {
     "meta": 21400,
     "metaLocked": true,
-    "operada": null,
-    "fiscalizada": null,
+    "operada": 21727,
+    "fiscalizada": 21478,
     "diferida": null,
-    "segregacionDCO": null,
+    "segregacionDCO": -271,
     "diluente": 6856,
     "api": 16.5,
     "ays": 0.8,
