@@ -110,14 +110,14 @@
   "2026-12-10": {
     "meta": 21400,
     "metaLocked": true,
-    "operada": null,
-    "fiscalizada": null,
-    "diferida": null,
-    "segregacionDCO": null,
-    "diluente": null,
-    "api": null,
-    "ays": null,
-    "obs": ""
+    "operada": 22093,
+    "fiscalizada": 20583,
+    "diferida": 575,
+    "segregacionDCO": 552,
+    "diluente": 7359,
+    "api": 16.3,
+    "ays": 0.8,
+    "obs": "(180) Cabillero\n• MFC0083(150*) Chequeo de Fondo.\n• MFC0139(180) Cabilla Suelta\n\n(320) Optimización\n• MFC0090(180) Postservicio\n• MFC0186(100) Postservicio \n• MFC0114(30) Postservicio\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n600 Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n\n*552* Balance positivo de la Segregación DCO."
   },
   "2026-12-11": {
     "meta": 21400,
