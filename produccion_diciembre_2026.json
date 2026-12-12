@@ -105,7 +105,7 @@
     "diluente": 7044,
     "api": 16.5,
     "ays": 0.8,
-    "obs": "(1.000) Filtración de crudo en línea recolectora de macollas Semeruco y Patriota. De 16\".\nMacollas afectadas:\n-Semeruco: 190 BNPD\nMFC209(90)\nMFC220(100)\n-Patriota: 600 BNPD\nMFC74(130)\nMFC76 (90)\nMFC77(70)\nMFC79(170)\nMFC166(140)\n(360) Cabillero\n* MFC0090(180) Cabilla suelta.\n* MFC0083(150*) Chequeo de Fondo.\n* MFC0139(180) Cabilla Suelta\n(205) Optimización\n* MFC0186(150) Postservicio \n* MFC0114(30) Postservicio\n* MFC0050(25) Postservicio\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600 Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n500 Incremento en la interfaz del tanque de Lavado 20005.\n(237) Balance negativo de la Segregación DCO."
+    "obs": "(1.000) Filtración de crudo en línea recolectora de macollas Semeruco y Patriota. De 16\".\nMacollas afectadas:\n-Semeruco: 190 BNPD\nMFC209(90) - MFC220(100) \nPatriota: 600 BNPD\nMFC74(130) - MFC76 (90) - MFC77(70)\nMFC79(170) - MFC166(140)\n(360) Cabillero\n* MFC0090(180) Cabilla suelta.\n* MFC0083(150*) Chequeo de Fondo.\n* MFC0139(180) Cabilla Suelta\n(205) Optimización\n* MFC0186(150) Postservicio \n* MFC0114(30) Postservicio\n* MFC0050(25) Postservicio\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600 Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n500 Incremento en la interfaz del tanque de Lavado 20005.\n(237) Balance negativo de la Segregación DCO."
   },
   "2026-12-10": {
     "meta": 21400,
