@@ -158,14 +158,14 @@
   "2026-12-14": {
     "meta": 21400,
     "metaLocked": true,
-    "operada": null,
-    "fiscalizada": null,
-    "diferida": null,
-    "segregacionDCO": null,
-    "diluente": null,
-    "api": null,
-    "ays": null,
-    "obs": ""
+    "operada": 20423,
+    "fiscalizada": 21312,
+    "diferida": 1775,
+    "segregacionDCO": 37,
+    "diluente": 6968,
+    "api": 16.2,
+    "ays": 0.6,
+    "obs": "(1.300)* Filtración en línea de 16\" recolectora de crudo/agua asociada a las Macollas: Guayacan, J. Ramirez, Guatamare, Sarrapia, C.Mariño. Afectando 10 pozos con 7.055 BBPD de fluido total por hidráulica.\n\n(200) Cabillero\n• MFC0083(150*) Chequeo de Fondo.\n• MFC0174(200) Bomba dañada\n\n(200) Optimización\n• MFC0139(100) Postservicio\n• MFC0090(100) Postservicio\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n600 Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n\n*37* Balance positivo de la Segregación DCO.\n\n*200* Blance positivo de inventario del Tanque del COB."
   },
   "2026-12-15": {
     "meta": 21400,
