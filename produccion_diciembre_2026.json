@@ -616,11 +616,11 @@
     "metaLocked": true,
     "operada": 18611,
     "fiscalizada": 19883,
-    "diferida": null,
-    "segregacionDCO": null,
-    "diluente": null,
-    "api": null,
-    "ays": null,
+    "diferida": 2342,
+    "segregacionDCO": 22,
+    "diluente": 7559,
+    "api": 16.5,
+    "ays": 0.8,
     "obs": "\"(90) Cabillero\n* MFC0148(90) Bomba dañada\n\n(510) Optimización \n* *MFC0050(50) Deficiente.\n* MFC0140(200) Postservicio\n* MFC0152(260) Postservicio\n\n(242) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(850) Disminución de interfaz de tanque de lavado 40001 y 20005 por rebalse fuera de especificación a causa, de Estación de Bared 10, operando en MODO MANUAL por falla en el PLC, está sin control o motorización de todas las variables de los equipos de separacion.\n\n(775) Balance de inventario de Nafta del COB.\""
   },
   "2026-11-18": {
