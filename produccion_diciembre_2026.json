@@ -45,7 +45,7 @@
     "diluente": 6905,
     "api": 16.5,
     "ays": 0.8,
-    "obs": "(80) Cabillero\n* MFC0050(50) Tubería Rota \n* MFC0114(30) Bomba dañada.\n\n(100) Optimización\n* MFC0143(100) Postservicio\n* MFC0083(150*) RA-RC\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n308 Balance positivo de la Segregación DCO."
+    "obs": "(80) Cabillero\n* MFC0050(50) Tubería Rota \n* MFC0114(30) Bomba dañada.\n(100) Optimización\n* MFC0143(100) Postservicio\n* MFC0083(150*) RA-RC\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n308 Balance positivo de la Segregación DCO."
   },
   "2026-12-05": {
     "meta": 21200,
@@ -57,7 +57,7 @@
     "diluente": 7177,
     "api": 16.6,
     "ays": 0.8,
-    "obs": "(30)* Cabillero\n• MFC0114(30) Bomba dañada.\n\n*(200)* Optimización\n• MFC0050(50) Postservicio\n• MFC0083(150*) RA-RC\n\n*(183)* 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n*(492)* 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n*(770)* Balance negativo de la Segregación DCO."
+    "obs": "(30)* Cabillero\n• MFC0114(30) Bomba dañada.\n*(200)* Optimización\n• MFC0050(50) Postservicio\n• MFC0083(150*) RA-RC\n*(183)* 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n*(492)* 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n*(770)* Balance negativo de la Segregación DCO."
   },
   "2026-12-06": {
     "meta": 21400,
@@ -69,7 +69,7 @@
     "diluente": 7246,
     "api": 16.6,
     "ays": 0.8,
-    "obs": "*(360)* Cabillero\n• MFC0114(30) Bomba dañada.\n• MFC0090(180) Cabilla suelta.\n• MFC0186(150) Reemplazo de Stuffing.\n\n*(50)* Optimización\n• MFC0050(50) Postservicio\n• MFC0083(150*) Alto Torque.\n\n*(183)* 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n*(492)* 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n*600* Optmizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n\n*212* Balance positivo de la Segregación DCO."
+    "obs": "*(360)* Cabillero\n• MFC0114(30) Bomba dañada.\n• MFC0090(180) Cabilla suelta.\n• MFC0186(150) Reemplazo de Stuffing.\n*(50)* Optimización\n• MFC0050(50) Post servicio\n• MFC0083(150*) Alto Torque.\n*(183)* 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n*(492)* 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n*600* Optimización de pozos provenientes de servicios de cabillero y por oportunidad.\n*212* Balance positivo de la Segregación DCO."
   },
   "2026-12-07": {
     "meta": 21400,
@@ -117,7 +117,7 @@
     "diluente": 7359,
     "api": 16.3,
     "ays": 0.8,
-    "obs": "(180) Cabillero\n• MFC0083(150*) Chequeo de Fondo.\n• MFC0139(180) Cabilla Suelta\n\n(320) Optimización\n• MFC0090(180) Postservicio\n• MFC0186(100) Postservicio \n• MFC0114(30) Postservicio\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n600 Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n\n*552* Balance positivo de la Segregación DCO."
+    "obs": "(180) Cabillero\n• MFC0083(150*) Chequeo de Fondo.\n• MFC0139(180) Cabilla Suelta\n(320) Optimización\n• MFC0090(180) Post servicio\n• MFC0186(100) Post servicio \n• MFC0114(30) Post servicio\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600 Optimización de pozos provenientes de servicios de cabillero y por oportunidad.\n*552* Balance positivo de la Segregación DCO."
   },
   "2026-12-11": {
     "meta": 21400,
@@ -129,7 +129,7 @@
     "diluente": 7239,
     "api": 16.4,
     "ays": 0.8,
-    "obs": "(380) Cabillero\n* MFC0083(150*) Chequeo de Fondo.\n* MFC0139(180) Cabilla Suelta\n* MFC0174(200) Bomba dañada\n\n(280) Optimización\n* MFC0090(150) Postservicio\n* MFC0186(100) Postservicio \n* MFC0114(30) Postservicio\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n600 Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n\n(594) Balance negativo de la Segregación DCO."
+    "obs": "(380) Cabillero\n* MFC0083(150*) Chequeo de Fondo.\n* MFC0139(180) Cabilla Suelta\n* MFC0174(200) Bomba dañada\n(280) Optimización\n* MFC0090(150) Post servicio\n* MFC0186(100) Post servicio \n* MFC0114(30) Post servicio\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600 Optimización de pozos provenientes de servicios de cabillero y por oportunidad.\n(594) Balance negativo de la Segregación DCO."
   },
   "2026-12-12": {
     "meta": 21400,
@@ -141,7 +141,7 @@
     "diluente": 7450,
     "api": 16.4,
     "ays": 0.8,
-    "obs": "(200) Cabillero\n• MFC0083(150*) Chequeo de Fondo.\n• MFC0174(200) Bomba dañada\n\n(280) Optimización\n• MFC0139(180) Postservicio\n• MFC0090(100) Postservicio\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n600 Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n\n*314* Balance positivo de la Segregación DCO.\n\n(547) Balance negativo de inventario del tanque del COB."
+    "obs": "(200) Cabillero\n• MFC0083(150*) Chequeo de Fondo.\n• MFC0174(200) Bomba dañada\n(280) Optimización\n• MFC0139(180) Post servicio\n• MFC0090(100) Post servicio\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600 Optimización de pozos provenientes de servicios de cabillero y por oportunidad.\n*314* Balance positivo de la Segregación DCO.\n(547) Balance negativo de inventario del tanque del COB."
   },
   "2026-12-13": {
     "meta": 21400,
@@ -153,7 +153,7 @@
     "diluente": 7006,
     "api": 16.8,
     "ays": 0.8,
-    "obs": "(200) Cabillero\n• MFC0083(150*) Chequeo de Fondo.\n• MFC0174(200) Bomba dañada\n\n(200) Optimización\n• MFC0139(100) Postservicio\n• MFC0090(100) Postservicio\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n600 Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n\n*(493)* Balance negativo de la Segregación DCO."
+    "obs": "(200) Cabillero\n• MFC0083(150*) Chequeo de Fondo.\n• MFC0174(200) Bomba dañada\n(200) Optimización\n• MFC0139(100) Post servicio\n• MFC0090(100) Post servicio\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600 Optimización de pozos provenientes de servicios de cabillero y por oportunidad.\n*(493)* Balance negativo de la Segregación DCO."
   },
   "2026-12-14": {
     "meta": 21400,
@@ -165,7 +165,7 @@
     "diluente": 6968,
     "api": 16.2,
     "ays": 0.6,
-    "obs": "(1.300)* Filtración en línea de 16\" recolectora de crudo/agua asociada a las Macollas: Guayacan, J. Ramirez, Guatamare, Sarrapia, C.Mariño. Afectando 10 pozos con 7.055 BBPD de fluido total por hidráulica.\n\n(200) Cabillero\n• MFC0083(150*) Chequeo de Fondo.\n• MFC0174(200) Bomba dañada\n\n(200) Optimización\n• MFC0139(100) Postservicio\n• MFC0090(100) Postservicio\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n600 Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n\n*37* Balance positivo de la Segregación DCO.\n\n*200* Blance positivo de inventario del Tanque del COB."
+    "obs": "(1.300)* Filtración en línea de 16\" recolectora de crudo/agua asociada a las Macollas: Guayacan, J. Ramirez, Guatamare, Sarrapia, C.Mariño. Afectando 10 pozos con 7.055 BBPD de fluido total por hidráulica.\n(200) Cabillero\n• MFC0083(150*) Chequeo de Fondo.\n• MFC0174(200) Bomba dañada\n(200) Optimización\n• MFC0139(100) Post servicio\n• MFC0090(100) Post servicio\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600 Optimización de pozos provenientes de servicios de cabillero y por oportunidad.\n*37* Balance positivo de la Segregación DCO.\n*200* Blance positivo de inventario del Tanque del COB."
   },
   "2026-12-15": {
     "meta": 21400,
@@ -177,7 +177,7 @@
     "diluente": 7172,
     "api": 16.7,
     "ays": 0.7,
-    "obs": "*(550)* Estabilizacion de la Filtración en línea de 16\" recolectora de crudo/agua asociada a las Macollas: Guayacan, J. Ramirez, Guatamare, Sarrapia, C.Mariño. Afectando 10 pozos con 7.055 BBPD de fluido total por hidráulica.\n(140) Cabillero\nMFC0083(150*) Chequeo de Fondo.\nMFC0051(140) Bomba Dañada.\n\n(230) Optimización\nMFC0174(200) Postservicio\nMFC0114(30) Postservicio\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600 Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n\n\n\n*140* Balance positivo de la Segregación DCO."
+    "obs": "*(550)* Estabilización de la Filtración en línea de 16\" recolectora de crudo/agua asociada a las Macollas: Guayacan, J. Ramirez, Guatamare, Sarrapia, C.Mariño. Afectando 10 pozos con 7.055 BBPD de fluido total por hidráulica.\n(140) Cabillero\nMFC0083(150*) Chequeo de Fondo.\nMFC0051(140) Bomba Dañada.\n(230) Optimización\nMFC0174(200) Post servicio\nMFC0114(30) Post servicio\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600 Optimización de pozos provenientes de servicios de cabillero y por oportunidad.\n*140* Balance positivo de la Segregación DCO."
   },
   "2026-12-16": {
     "meta": 21400,
