@@ -520,11 +520,11 @@
     "metaLocked": true,
     "operada": 18367,
     "fiscalizada": 20338,
-    "diferida": null,
-    "segregacionDCO": null,
-    "diluente": null,
-    "api": null,
-    "ays": null,
+    "diferida": 3037,
+    "segregacionDCO": 603,
+    "diluente": 6924,
+    "api": 16.7,
+    "ays": 0.8,
     "obs": "\"(280) Cabillero\n* MFC0187(210) Rediseño\n* MFC0148(90) Bomba dañada\n\n(60) Mantenimiento\n* MFC0184(60) Falla en Variador de Frecuencia.\n\n(300) Optimización\n* MFC0154(300) Postservicio\n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(1.300) Parada no programada de la Bomba de Inyección de Nafta del COB desde las 12:20 hasta las 13:21 horas, generando la parada de los bombas MPP'1 y MPP'2 de Cariña norte por baja presión de inyección a los sellos mecánicos, causando alta presión de cabezal en las Macollas.\n\n(603) Balance negativo de la segregación DCO.\""
   },
   "2026-11-10": {
@@ -532,11 +532,11 @@
     "metaLocked": true,
     "operada": 20014,
     "fiscalizada": 20848,
-    "diferida": null,
-    "segregacionDCO": null,
-    "diluente": null,
-    "api": null,
-    "ays": null,
+    "diferida": 2787,
+    "segregacionDCO": 974,
+    "diluente": 6928,
+    "api": 16.8,
+    "ays": 0.8,
     "obs": "\"(420) Cabillero\n* MFC0148(90) Bomba dañada\n* MFC0140(330) Tubería Rota\n\n(60) Mantenimiento\n* MFC0184(60) Falla en Variador de Frecuencia.\n\n(410) Optimización\n* MFC0154(200) Postservicio\n* MFC0187(210) Postservicio \n\n(447) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia.\n\n(650) 09 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(800) Disminución de interfaz de tanque de lavado 40001 y 20005 a causa de rebalse fuera de especificación.\n\n974 Balance positivo de la segregación DCO.\""
   },
   "2026-11-11": {
