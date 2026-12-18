@@ -32,84 +32,84 @@
     "metaLocked": true,
     "operada": 21742,
     "fiscalizada": 19885,
-    "bombeo": null,
+    "bombeo": 26858,
     "diferida": 855,
     "segregacionDCO": -210,
     "balanceNafta": null,
     "diluente": 6763,
     "api": 16.9,
     "ays": 0.6,
-    "obs": "(80) Cabillero\n* MFC0050(50) Tubería Rota \n* MFC0114(30) Bomba dañada.\n(100) Optimización\n* MFC0143(100) Postservicio\n* MFC0083(150*) RA-RC\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n(210) Balance negativo de la Segregación DCO."
+    "obs": "(80) Cabillero\n MFC0050(50) Tubería Rota\n MFC0114(30) Bomba dañada.\n(100) Optimización\n MFC0143(100) Postservicio\n MFC0083(150) RA-RC\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n(210) Balance negativo de la Segregación DCO."
   },
   "2026-12-04": {
     "meta": 21200,
     "metaLocked": true,
     "operada": 21718,
     "fiscalizada": 23968,
-    "bombeo": null,
+    "bombeo": 30565,
     "diferida": 855,
     "segregacionDCO": 308,
     "balanceNafta": null,
     "diluente": 6905,
     "api": 16.5,
     "ays": 0.8,
-    "obs": "(80) Cabillero\n* MFC0050(50) Tubería Rota \n* MFC0114(30) Bomba dañada.\n(100) Optimización\n* MFC0143(100) Postservicio\n* MFC0083(150*) RA-RC\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n308 Balance positivo de la Segregación DCO."
+    "obs": "(80) Cabillero\n MFC0050(50) Tubería Rota\n MFC0114(30) Bomba dañada.\n(100) Optimización\n MFC0143(100) Postservicio\n MFC0083(150) RA-RC\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n308 Balance positivo de la Segregación DCO."
   },
   "2026-12-05": {
     "meta": 21200,
     "metaLocked": true,
     "operada": 20595,
     "fiscalizada": 20793,
-    "bombeo": null,
+    "bombeo": 28740,
     "diferida": 755,
     "segregacionDCO": -770,
     "balanceNafta": null,
     "diluente": 7177,
     "api": 16.6,
     "ays": 0.8,
-    "obs": "(30)* Cabillero\n• MFC0114(30) Bomba dañada.\n*(200)* Optimización\n• MFC0050(50) Postservicio\n• MFC0083(150*) RA-RC\n*(183)* 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n*(492)* 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n*(770)* Balance negativo de la Segregación DCO."
+    "obs": "(30) Cabillero\n MFC0114(30) Bomba dañada.\n(50) Optimización\n MFC0050(50) Postservicio\n MFC0083(150) RA-RC\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n(770) Balance negativo de la Segregación DCO."
   },
   "2026-12-06": {
     "meta": 21400,
     "metaLocked": true,
     "operada": 21843,
     "fiscalizada": 22057,
-    "bombeo": null,
+    "bombeo": 29090,
     "diferida": 1085,
     "segregacionDCO": 212,
     "balanceNafta": null,
     "diluente": 7246,
     "api": 16.6,
     "ays": 0.8,
-    "obs": "*(360)* Cabillero\n• MFC0114(30) Bomba dañada.\n• MFC0090(180) Cabilla suelta.\n• MFC0186(150) Reemplazo de Stuffing.\n*(50)* Optimización\n• MFC0050(50) Post servicio\n• MFC0083(150*) Alto Torque.\n*(183)* 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n*(492)* 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n*600* Optimización de pozos provenientes de servicios de cabillero y por oportunidad.\n*212* Balance positivo de la Segregación DCO."
+    "obs": "(360) Cabillero\n MFC0114(30) Bomba dañada.\n MFC0090(180) Cabilla suelta.\n MFC0186(150) Reemplazo de Stuffing.\n(50) Optimización\n MFC0050(50) Postservicio\n MFC0083(150) Alto Torque.\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600 Optmizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n212 Balance positivo de la Segregación DCO."
   },
   "2026-12-07": {
     "meta": 21400,
     "metaLocked": true,
     "operada": 22070,
     "fiscalizada": 21788,
-    "bombeo": null,
-    "diferida": 1240,
+    "bombeo": 28511,
+    "diferida": 1060,
     "segregacionDCO": 440,
     "balanceNafta": null,
     "diluente": 7164,
     "api": 16.9,
     "ays": 0.8,
-    "obs": "(330) Cabillero\n* MFC0090(180) Cabilla suelta.\n* MFC0186(150) Reemplazo de Stuffing.\n* MFC0083(150*) Chequeo de Fondo\n(55) Optimización\n* MFC0114(30) Postservicio\n* MFC0050(25) Postservicio\n(180) SSEE\n* MFC0129(30) Inactivo por falla de alta tensión.\n* MFC0113(90) Inactivo por falla de alta tensión.\n* MFC0207(30) Inactivo por falla de alta tensión.\n* MFC0218(30) Inactivo por falla de alta tensión.\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600 Optimización de pozos provenientes de servicios de cabillero y por oportunidad.\n440 Balance positivo de la Segregación DCO."
+    "obs": "(330) Cabillero\n MFC0090(180) Cabilla suelta.\n MFC0186(150) Reemplazo de Stuffing.\n MFC0083(150) Chequeo de Fondo\n(55) Optimización\n MFC0114(30) Postservicio\n MFC0050(25) Postservicio\n(180) SSEE\n MFC0129(30) Inactivo por falla de alta tensión.\n MFC0113(90) Inactivo por falla de alta tensión.\n MFC0207(30) Inactivo por falla de alta tensión.\n MFC0218(30) Inactivo por falla de alta tensión.\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600 Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n440 Balance positivo de la Segregación DCO."
   },
   "2026-12-08": {
     "meta": 21400,
     "metaLocked": true,
     "operada": 21727,
     "fiscalizada": 21478,
-    "bombeo": null,
-    "diferida": 1060,
+    "bombeo": 28605,
+    "diferida": 855,
     "segregacionDCO": -271,
     "balanceNafta": null,
     "diluente": 6856,
     "api": 16.5,
     "ays": 0.8,
-    "obs": "(180) Cabillero\n* MFC0090(180) Cabilla suelta.\n* MFC0083(150*) Chequeo de Fondo\n(205) Optimización\n* MFC0186(150) Postservicio \n* MFC0114(30) Postservicio\n* MFC0050(25) Postservicio\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600 Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n(271) Balance negativo de la Segregación DCO.\n\n447 Blance de inventario de Nafta del tanque 9607 del COB."
+    "obs": "(180) Cabillero\n MFC0090(180) Cabilla suelta.\n MFC0083(150) Chequeo de Fondo\n(205) Optimización\n MFC0186(150) Postservicio\n MFC0114(30) Postservicio\n MFC0050(25) Postservicio\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600 Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n(271) Balance negativo de la Segregación DCO.\n447 Blance de inventario de Nafta del tanque 9607 del COB."
   },
   "2026-12-09": {
     "meta": 21400,
