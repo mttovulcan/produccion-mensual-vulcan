@@ -404,7 +404,7 @@
     "segregacionDCO": -313,
     "diluente": 7050,
     "api": 16.9,
-    "ays": 16.3,
+    "ays": 0.8,
     "obs": "(250) Cabillero\n* MFC0143(200) Bomba Mala\n* *MFC0050(50) Tubería Rota\n\n(200) Optimización\n* MFC0164(200) Postservicio\n* MFC0083(150*) RA-RC\n\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n\n(313) Balance negativo de la Segregación DCO."
   },
   "2026-11-27": {
