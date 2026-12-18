@@ -201,7 +201,7 @@
     "operada": 20776,
     "fiscalizada": 20248,
     "bombeo": 27280,
-    "diferida": 815,
+    "diferida": 1595,
     "segregacionDCO": 140,
     "balanceNafta": null,
     "diluente": 7172,
@@ -214,28 +214,28 @@
     "metaLocked": true,
     "operada": 22796,
     "fiscalizada": 21345,
-    "bombeo": null,
+    "bombeo": 27569,
     "diferida": 1045,
     "segregacionDCO": 1070,
-    "balanceNafta": null,
+    "balanceNafta": 146,
     "diluente": 7294,
     "api": 16.6,
     "ays": 0.8,
-    "obs": "(140) Cabillero\n• MFC0083(150*) Chequeo de Fondo.\n• MFC0051(140) Bomba Dañada.\n(230) Optimización\n• MFC0174(200) Postservicio\n• MFC0114(30) Postservicio \n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación\n\n600  Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n*1.070* Balance positivo de la Segregación DCO.\n*146* Balance de inventario de Nafta del tanque del COB."
+    "obs": "(140) Cabillero\n MFC0083(150) Chequeo de Fondo.\n MFC0051(140) Bomba Dañada.\n(230) Optimización\n MFC0174(200) Postservicio\n MFC0114(30) Postservicio\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600  Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n1.070 Balance positivo de la Segregación DCO.\n146 Balance de inventario de Nafta del tanque del COB."
   },
   "2026-12-17": {
     "meta": 21400,
     "metaLocked": true,
     "operada": 20895,
     "fiscalizada": 21293,
-    "bombeo": null,
+    "bombeo": 29194,
     "diferida": 815,
     "segregacionDCO": -287,
-    "balanceNafta": null,
+    "balanceNafta": -90,
     "diluente": 7614,
     "api": 16.8,
     "ays": 0.8,
-    "obs": "(140) Cabillero\nMFC0083(150*) Chequeo de Fondo.\nMFC0051(140) Bomba Dañada.\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600 Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n*(287)* Balance negativo de la Segregación DCO.\n*(90)* Balance de inventario de Nafta del tanque del COB."
+    "obs": "(140) Cabillero\n MFC0083(150) Chequeo de Fondo.\n MFC0051(140) Bomba Dañada.\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600  Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n(287) Balance negativo de la Segregación DCO.\n(90) Balance de inventario de Nafta del tanque del COB."
   },
   "2026-12-18": {
     "meta": 21400,
