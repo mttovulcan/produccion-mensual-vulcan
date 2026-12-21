@@ -897,6 +897,7 @@
     <div class="toolbar no-print">
       <div class="toolbar-group">
         <button class="btn btn-import" onclick="openImportModal()">📋 Pegar Reporte CPP</button>
+        <button class="btn btn-outline" onclick="openPreloadModal()" title="Precargar histórico de meses anteriores a diciembre (Ene–Nov 2026) por lote, CSV/JSON o desde GitHub">📥 Precargar Meses Anteriores</button>
         <button class="btn btn-outline" onclick="openCloudModal()">⚙️ Configurar Token Nube (GitHub)</button>
         <button class="btn btn-outline" onclick="loadFromRepoOrCloud()">🔄 Sincronizar Nube / Metas</button>
         <label class="btn btn-outline" style="margin:0;">
@@ -957,7 +958,7 @@
         <div class="kpi-sub" id="kpiFiscalizadaProm">Prom. fiscalizada: 0 bbl/d</div>
       </div>
       <div class="kpi-card">
-        <div class="kpi-title">Producción Diferida</div>
+        <div class="kpi-title">Diferida Balance (Neta)</div>
         <div class="kpi-value" id="kpiDiferidaTotal" style="color:#991B1B;">0 bbl</div>
         <div class="kpi-sub" id="kpiDiferidaProm">Prom. diferida: 0 bbl/d</div>
       </div>
@@ -1063,6 +1064,47 @@
     </div>
   </div>
 
+  <!-- MODAL PRECARGA MASIVA MESES ANTERIORES (ENE–NOV 2026) -->
+  <div class="modal-backdrop" id="preloadMonthsModal">
+    <div class="modal-card" style="max-width:640px;">
+      <div class="modal-title">Precargar Meses Anteriores a Diciembre (Ene–Nov 2026)</div>
+      <p style="font-size:12px; color:#4A5568; margin-bottom:10px;">
+        Cargue el histórico de <strong>Enero a Noviembre 2026</strong> de cualquiera de estas 3 formas:
+      </p>
+      <div style="display:flex; flex-direction:column; gap:10px; margin-bottom:12px;">
+        <div style="background:#F8FAFC; border:1px solid #CBD5E0; border-radius:6px; padding:10px;">
+          <div style="font-size:12.5px; font-weight:700; color:#00297A; margin-bottom:6px;">1. Desde el Repositorio GitHub (mttovulcan/produccion-mensual-vulcan)</div>
+          <p style="font-size:11.5px; color:#4A5568; margin-bottom:8px;">
+            Busca automáticamente archivos <code>produccion_&lt;mes&gt;_2026.json</code> (enero a noviembre) en la rama configurada y los fusiona en el calendario.
+          </p>
+          <button class="btn btn-outline" onclick="preloadPreviousMonthsFromGitHub()">🔄 Buscar y Precargar Ene–Nov desde GitHub</button>
+        </div>
+
+        <div style="background:#F8FAFC; border:1px solid #CBD5E0; border-radius:6px; padding:10px;">
+          <div style="font-size:12.5px; font-weight:700; color:#00297A; margin-bottom:6px;">2. Subir archivo histórico (.json, .csv o .xlsx)</div>
+          <p style="font-size:11.5px; color:#4A5568; margin-bottom:8px;">
+            Compatible con JSON exportado de esta app o CSV/Excel con columnas (Fecha, Operada, Fiscalizada, Bombeo, Diluente, Dif. Operativa, Seg. DCO, Bal. Nafta, Aportes Posit., API, AyS).
+          </p>
+          <input type="file" id="preloadFileInput" accept=".json,.csv,.txt,.xlsx" onchange="handlePreloadFile(event)" />
+        </div>
+
+        <div style="background:#F8FAFC; border:1px solid #CBD5E0; border-radius:6px; padding:10px;">
+          <div style="font-size:12.5px; font-weight:700; color:#00297A; margin-bottom:6px;">3. Pegar varios reportes diarios CPP VULCAN (en lote)</div>
+          <textarea id="preloadBulkText" style="min-height:110px; font-family:monospace; font-size:11.5px;" placeholder="Pegue uno o varios reportes diarios de WhatsApp (separados por COF VULCAN o *CPP VULCAN*)..."></textarea>
+          <div style="margin-top:6px;">
+            <button class="btn btn-import" onclick="parseBulkReports()">⚡ Procesar y Precargar Lote</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="preloadStatusBox" style="display:none; font-size:12px; padding:8px 10px; border-radius:4px; background:#E8EEF9; color:#00297A; margin-bottom:10px;"></div>
+
+      <div class="modal-actions">
+        <button class="btn btn-outline" onclick="closePreloadModal()">Cerrar</button>
+      </div>
+    </div>
+  </div>
+
   <!-- MODAL PARA EDITAR DÍA -->
   <div class="modal-backdrop" id="dayModal">
     <div class="modal-card">
@@ -1094,16 +1136,27 @@
       </div>
       <div class="form-row-3">
         <div class="form-group">
-          <label>Diferida (bbl)</label>
-          <input type="number" id="inputDiferida" step="0.01" placeholder="Ej. 815" />
+          <label>Dif. Operativa (bbl)</label>
+          <input type="number" id="inputDifOperativa" step="0.01" placeholder="Ej. 815" oninput="recalcModalDiferidaBalance()" />
         </div>
         <div class="form-group">
           <label>Segregación DCO (bbl)</label>
-          <input type="number" id="inputSegregacionDCO" step="0.01" placeholder="Ej. -287" />
+          <input type="number" id="inputSegregacionDCO" step="0.01" placeholder="Ej. -287 o 1070" oninput="recalcModalDiferidaBalance()" />
         </div>
         <div class="form-group">
           <label>Balance Nafta COB (bbl)</label>
-          <input type="number" id="inputBalanceNafta" step="0.01" placeholder="Ej. -90" />
+          <input type="number" id="inputBalanceNafta" step="0.01" placeholder="Ej. -90 o 400" oninput="recalcModalDiferidaBalance()" />
+        </div>
+      </div>
+      <div class="form-row-2">
+        <div class="form-group">
+          <label>Aportes Posit. / Optimiz. (bbl)</label>
+          <input type="number" id="inputOtrosAportes" step="0.01" placeholder="Ej. 600" oninput="recalcModalDiferidaBalance()" />
+        </div>
+        <div class="form-group">
+          <label>Diferida Balance Total (bbl)</label>
+          <input type="number" id="inputDiferida" step="0.01" readonly title="Calculado: Dif. Operativa - (Seg. DCO + Bal. Nafta + Aportes Posit.)" />
+          <div class="field-note">Dif. Op. - (DCO + Nafta + Aportes Posit.)</div>
         </div>
       </div>
       <div class="form-row-2">
@@ -1263,16 +1316,31 @@
       return val !== null && val !== undefined && val !== '' && !isNaN(Number(val)) ? Number(val) : null;
     }
 
+    function computeDiferidaBalance(difOp, dco, nafta, otrosAportes) {
+      if (difOp === null && dco === null && nafta === null && otrosAportes === null) return null;
+      return Number(((difOp || 0) - ((dco || 0) + (nafta || 0) + (otrosAportes || 0))).toFixed(2));
+    }
+
     function ensureRecord(rec) {
+      const difOp = parseNumOrNull(rec?.diferidaOperativa);
+      const dco = parseNumOrNull(rec?.segregacionDCO);
+      const nafta = parseNumOrNull(rec?.balanceNafta);
+      const otrosAportes = parseNumOrNull(rec?.otrosAportes);
+      const hasComponents = difOp !== null || dco !== null || nafta !== null || otrosAportes !== null;
+      const difBalance = hasComponents
+        ? computeDiferidaBalance(difOp, dco, nafta, otrosAportes)
+        : parseNumOrNull(rec?.diferida);
       return {
         meta: Number(rec?.meta) || 0,
         metaLocked: Boolean(rec?.metaLocked),
         operada: parseNumOrNull(rec?.operada),
         fiscalizada: parseNumOrNull(rec?.fiscalizada),
         bombeo: parseNumOrNull(rec?.bombeo),
-        diferida: parseNumOrNull(rec?.diferida),
-        segregacionDCO: parseNumOrNull(rec?.segregacionDCO),
-        balanceNafta: parseNumOrNull(rec?.balanceNafta),
+        diferidaOperativa: difOp,
+        otrosAportes: otrosAportes,
+        diferida: difBalance,
+        segregacionDCO: dco,
+        balanceNafta: nafta,
         diluente: parseNumOrNull(rec?.diluente),
         api: parseNumOrNull(rec?.api),
         ays: parseNumOrNull(rec?.ays),
@@ -1487,8 +1555,10 @@
       // excluyendo explícitamente los Balances negativos de DCO / Nafta / Tanque COB
       // y los sub-ítems con viñeta (-, •) o asterisco (*).
       const lines = cleaned.split(/\r?\n/);
-      let sumDif = 0;
-      let foundDif = false;
+      let sumDifOp = 0;
+      let foundDifOp = false;
+      let sumOtrosPos = 0;
+      let foundOtrosPos = false;
       const obsLines = [];
       let captureObs = false;
 
@@ -1497,28 +1567,40 @@
         if (!l) return;
 
         // Iniciar captura de observaciones al detectar cualquier evento operativo o balance
-        if (/^[*`\s]*\(\d|Cabillero|estimulaci[óo]n|pozos\s+deficientes|Optimizaci[óo]n|Filtraci[óo]n|SSEE|Balance\s+(positivo|negativo)|Balance\s+de\s+inventario|Blance\s+de\s+inventario|Incremento\s+en\s+la\s+interfaz/i.test(l)) {
+        if (/^[*`\s]*\(\d|Cabillero|estimulaci[óo]n|pozos\s+deficientes|Optimizaci[óo]n|Optmizacion|Filtraci[óo]n|SSEE|Balance\s+(positivo|negativo)|Balance\s+de\s+inventario|Blance\s+de\s+inventario|Incremento\s+en\s+la\s+interfaz/i.test(l)) {
           captureObs = true;
         }
 
         if (captureObs) {
           obsLines.push(l.replace(/[*`]/g, ''));
 
-          // Ignorar sub-ítems de detalle por pozo (empiezan por '-', '•' o contienen '*')
           const isSubItem = /^[-•]/.test(l) || /^MFC\d+/i.test(l);
-          // Ignorar balances de inventario / segregación DCO / nafta / tanque COB
           const isBalanceLine = /\b(balance|blance)\b|segregaci[óo]n\s+dco|inventario|tanque\s+(?:del\s+)?cob/i.test(l);
 
           if (!isSubItem && !isBalanceLine) {
+            // Diferida operativa: valor entre paréntesis sin asterisco interno
             const dm = l.match(/^[*`\s]*\((\d[\d.,]*)\)/);
             if (dm) {
               const v = Math.abs(parseFormattedNumber(dm[1]) || 0);
-              sumDif += v;
-              foundDif = true;
+              sumDifOp += v;
+              foundDifOp = true;
+            } else {
+              // Aportes positivos operativos (ej. 600 Optimización..., 500 Incremento interfaz...)
+              const pm = l.match(/^[*`\s]*(\d[\d.,]*)[*`\s]+(?:opti?mizacion|optimizaci[óo]n|incremento|aporte)/i);
+              if (pm) {
+                const v = Math.abs(parseFormattedNumber(pm[1]) || 0);
+                sumOtrosPos += v;
+                foundOtrosPos = true;
+              }
             }
           }
         }
       });
+
+      const finalDifOp = foundDifOp ? sumDifOp : existing.diferidaOperativa;
+      const finalDco = segregacionDCO !== null ? segregacionDCO : existing.segregacionDCO;
+      const finalNafta = balanceNafta !== null ? balanceNafta : existing.balanceNafta;
+      const finalOtrosPos = foundOtrosPos ? sumOtrosPos : existing.otrosAportes;
 
       productionData[targetKey] = ensureRecord({
         ...existing,
@@ -1528,9 +1610,11 @@
         fiscalizada: fiscalizada !== null ? fiscalizada : existing.fiscalizada,
         api: api !== null ? api : existing.api,
         ays: ays !== null ? ays : existing.ays,
-        segregacionDCO: segregacionDCO !== null ? segregacionDCO : existing.segregacionDCO,
-        balanceNafta: balanceNafta !== null ? balanceNafta : existing.balanceNafta,
-        diferida: foundDif ? sumDif : existing.diferida,
+        diferidaOperativa: finalDifOp,
+        segregacionDCO: finalDco,
+        balanceNafta: finalNafta,
+        otrosAportes: finalOtrosPos,
+        diferida: computeDiferidaBalance(finalDifOp, finalDco, finalNafta, finalOtrosPos),
         obs: obsLines.length > 0 ? obsLines.join('\n') : existing.obs
       });
 
@@ -1723,7 +1807,9 @@
           'Delta Fisc. vs Oper. (bbl)': deltaFiscOp,
           'Bombeo (bbl)': bombeo,
           'Diluente (bbl)': dil,
-          'Diferida (bbl)': dif,
+          'Dif. Operativa (bbl)': rec.diferidaOperativa,
+          'Aportes Posit. / Opt. (bbl)': rec.otrosAportes,
+          'Diferida Balance (bbl)': dif,
           'Segregación DCO (bbl)': dco,
           'Balance Nafta COB (bbl)': nafta,
           'API (°API)': api,
@@ -2545,9 +2631,11 @@
       document.getElementById('inputFiscalizada').value = rec.fiscalizada !== null ? rec.fiscalizada : '';
       document.getElementById('inputBombeo').value = rec.bombeo !== null ? rec.bombeo : '';
       document.getElementById('inputDiluente').value = rec.diluente !== null ? rec.diluente : '';
-      document.getElementById('inputDiferida').value = rec.diferida !== null ? rec.diferida : '';
+      document.getElementById('inputDifOperativa').value = rec.diferidaOperativa !== null ? rec.diferidaOperativa : (rec.diferida !== null ? rec.diferida : '');
+      document.getElementById('inputOtrosAportes').value = rec.otrosAportes !== null ? rec.otrosAportes : '';
       document.getElementById('inputSegregacionDCO').value = rec.segregacionDCO !== null ? rec.segregacionDCO : '';
       document.getElementById('inputBalanceNafta').value = rec.balanceNafta !== null ? rec.balanceNafta : '';
+      recalcModalDiferidaBalance();
       document.getElementById('inputApi').value = rec.api !== null ? rec.api : '';
       document.getElementById('inputAys').value = rec.ays !== null ? rec.ays : '';
       document.getElementById('inputObservacion').value = rec.obs || '';
@@ -2558,11 +2646,25 @@
       document.getElementById('dayModal').classList.remove('active');
     }
 
+    function recalcModalDiferidaBalance() {
+      const difOp = parseNumOrNull(document.getElementById('inputDifOperativa').value);
+      const dco = parseNumOrNull(document.getElementById('inputSegregacionDCO').value);
+      const nafta = parseNumOrNull(document.getElementById('inputBalanceNafta').value);
+      const otros = parseNumOrNull(document.getElementById('inputOtrosAportes').value);
+      const res = computeDiferidaBalance(difOp, dco, nafta, otros);
+      document.getElementById('inputDiferida').value = res !== null ? res : '';
+    }
+
     function saveDayData() {
       const existing = ensureRecord(productionData[selectedDateKey]);
       const metaVal = existing.metaLocked
         ? existing.meta
         : (parseFloat(document.getElementById('inputMeta').value) || 0);
+
+      const difOpVal = parseNumOrNull(document.getElementById('inputDifOperativa').value);
+      const dcoVal = parseNumOrNull(document.getElementById('inputSegregacionDCO').value);
+      const naftaVal = parseNumOrNull(document.getElementById('inputBalanceNafta').value);
+      const otrosVal = parseNumOrNull(document.getElementById('inputOtrosAportes').value);
 
       productionData[selectedDateKey] = ensureRecord({
         meta: metaVal,
@@ -2571,9 +2673,11 @@
         fiscalizada: parseNumOrNull(document.getElementById('inputFiscalizada').value),
         bombeo: parseNumOrNull(document.getElementById('inputBombeo').value),
         diluente: parseNumOrNull(document.getElementById('inputDiluente').value),
-        diferida: parseNumOrNull(document.getElementById('inputDiferida').value),
-        segregacionDCO: parseNumOrNull(document.getElementById('inputSegregacionDCO').value),
-        balanceNafta: parseNumOrNull(document.getElementById('inputBalanceNafta').value),
+        diferidaOperativa: difOpVal,
+        otrosAportes: otrosVal,
+        segregacionDCO: dcoVal,
+        balanceNafta: naftaVal,
+        diferida: computeDiferidaBalance(difOpVal, dcoVal, naftaVal, otrosVal),
         api: parseNumOrNull(document.getElementById('inputApi').value),
         ays: parseNumOrNull(document.getElementById('inputAys').value),
         obs: document.getElementById('inputObservacion').value.trim()
@@ -2591,6 +2695,294 @@
 
     function closeCloudModal() {
       document.getElementById('cloudModal').classList.remove('active');
+    }
+
+    // ================= PRECARGA MASIVA MESES ANTERIORES (ENE–NOV 2026) =================
+    const PREV_MONTH_SLUGS = [
+      'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio',
+      'julio', 'agosto', 'septiembre', 'octubre', 'noviembre'
+    ];
+
+    function openPreloadModal() {
+      const box = document.getElementById('preloadStatusBox');
+      if (box) { box.style.display = 'none'; box.innerHTML = ''; }
+      document.getElementById('preloadMonthsModal').classList.add('active');
+    }
+
+    function closePreloadModal() {
+      document.getElementById('preloadMonthsModal').classList.remove('active');
+    }
+
+    function showPreloadStatus(msg, isError = false) {
+      const box = document.getElementById('preloadStatusBox');
+      box.style.display = 'block';
+      box.style.background = isError ? '#FEE2E2' : '#DCFCE7';
+      box.style.color = isError ? '#991B1B' : '#166534';
+      box.innerHTML = msg;
+    }
+
+    async function preloadPreviousMonthsFromGitHub() {
+      const cfg = getCloudConfig();
+      const headers = cfg.token
+        ? { Authorization: `Bearer ${cfg.token}`, Accept: 'application/vnd.github.v3+json' }
+        : { Accept: 'application/vnd.github.v3+json' };
+
+      showPreloadStatus('Buscando archivos mensuales (enero–noviembre 2026) en el repositorio...');
+      let loadedMonths = [];
+      let totalDays = 0;
+
+      for (const slug of PREV_MONTH_SLUGS) {
+        const path = `produccion_${slug}_2026.json`;
+        const url = `https://api.github.com/repos/${cfg.owner}/${cfg.repo}/contents/${path}?ref=${cfg.branch}`;
+        try {
+          const res = await fetch(url, { headers, cache: 'no-store' });
+          if (res.ok) {
+            const fileObj = await res.json();
+            const decoded = decodeURIComponent(escape(atob(fileObj.content.replace(/\n/g, ''))));
+            const cloudData = JSON.parse(decoded);
+            let monthDays = 0;
+            Object.keys(cloudData).forEach(k => {
+              productionData[k] = ensureRecord({ ...productionData[k], ...cloudData[k] });
+              monthDays++;
+            });
+            if (monthDays > 0) {
+              loadedMonths.push(`${slug} (${monthDays} d)`);
+              totalDays += monthDays;
+            }
+          }
+        } catch (err) {
+          console.warn(`Error leyendo ${path}:`, err);
+        }
+      }
+
+      if (totalDays > 0) {
+        saveLocalStorage();
+        renderAll();
+        showPreloadStatus(`✅ Se precargaron <strong>${totalDays} días</strong> de: ${loadedMonths.join(', ')}.`);
+      } else {
+        showPreloadStatus('No se encontraron archivos <code>produccion_&lt;mes&gt;_2026.json</code> en el repositorio. Puede usar la opción 2 (subir archivo) o la opción 3 (pegar lote de reportes).', true);
+      }
+    }
+
+    function applyImportedRow(row) {
+      const rawDate = row['Fecha'] || row['fecha'] || row['DATE'] || row['date'] || '';
+      const dateKey = normalizeDateKey(String(rawDate));
+      if (!dateKey) return false;
+
+      const existing = ensureRecord(productionData[dateKey]);
+      const pick = (...keys) => {
+        for (const k of keys) {
+          if (row[k] !== undefined && row[k] !== null && row[k] !== '') {
+            return parseFormattedNumber(String(row[k]));
+          }
+        }
+        return null;
+      };
+
+      const op = pick('Producción Operada (bbl)', 'Operada (bbl)', 'Produccion', 'Producción', 'operada');
+      const fisc = pick('Producción Fiscalizada (bbl)', 'Fiscalizada (bbl)', 'Fiscalizada', 'fiscalizada');
+      const bombeo = pick('Bombeo (bbl)', 'Bombeo', 'bombeo');
+      const dil = pick('Diluente (bbl)', 'Diluente', 'diluente');
+      const difOp = pick('Dif. Operativa (bbl)', 'Diferida Operativa', 'diferidaOperativa');
+      const otrosPos = pick('Aportes Posit. / Opt. (bbl)', 'Aportes Positivos', 'otrosAportes');
+      const dco = pick('Segregación DCO (bbl)', 'Seg. DCO', 'segregacionDCO');
+      const nafta = pick('Balance Nafta COB (bbl)', 'Balance Nafta', 'balanceNafta');
+      const difDirect = pick('Diferida Balance (bbl)', 'Diferida (bbl)', 'Diferida', 'diferida');
+      const api = pick('API (°API)', 'API', 'api');
+      const ays = pick('% AyS (%)', 'AyS', 'ays');
+      const obs = row['Observación / Motivo'] || row['Observacion'] || row['obs'] || existing.obs;
+
+      const finalDifOp = difOp !== null ? difOp : existing.diferidaOperativa;
+      const finalDco = dco !== null ? dco : existing.segregacionDCO;
+      const finalNafta = nafta !== null ? nafta : existing.balanceNafta;
+      const finalOtros = otrosPos !== null ? otrosPos : existing.otrosAportes;
+      const finalDif = (finalDifOp !== null || finalDco !== null || finalNafta !== null || finalOtros !== null)
+        ? computeDiferidaBalance(finalDifOp, finalDco, finalNafta, finalOtros)
+        : (difDirect !== null ? difDirect : existing.diferida);
+
+      productionData[dateKey] = ensureRecord({
+        ...existing,
+        operada: op !== null ? op : existing.operada,
+        fiscalizada: fisc !== null ? fisc : existing.fiscalizada,
+        bombeo: bombeo !== null ? bombeo : existing.bombeo,
+        diluente: dil !== null ? dil : existing.diluente,
+        diferidaOperativa: finalDifOp,
+        otrosAportes: finalOtros,
+        segregacionDCO: finalDco,
+        balanceNafta: finalNafta,
+        diferida: finalDif,
+        api: api !== null ? api : existing.api,
+        ays: ays !== null ? ays : existing.ays,
+        obs
+      });
+      return true;
+    }
+
+    function handlePreloadFile(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const name = file.name.toLowerCase();
+      const reader = new FileReader();
+
+      if (name.endsWith('.json')) {
+        reader.onload = (e) => {
+          try {
+            const parsed = JSON.parse(e.target.result);
+            let count = 0;
+            Object.keys(parsed).forEach(k => {
+              productionData[k] = ensureRecord({ ...productionData[k], ...parsed[k] });
+              count++;
+            });
+            saveLocalStorage();
+            renderAll();
+            showPreloadStatus(`✅ Se precargaron <strong>${count} días</strong> desde <code>${file.name}</code>.`);
+          } catch (err) {
+            showPreloadStatus(`❌ Error al leer JSON: ${err.message}`, true);
+          }
+        };
+        reader.readAsText(file);
+      } else {
+        reader.onload = (e) => {
+          try {
+            const data = new Uint8Array(e.target.result);
+            const wb = XLSX.read(data, { type: 'array' });
+            const ws = wb.Sheets[wb.SheetNames[0]];
+            const rows = XLSX.utils.sheet_to_json(ws, { defval: '' });
+            let count = 0;
+            rows.forEach(r => { if (applyImportedRow(r)) count++; });
+            saveLocalStorage();
+            renderAll();
+            showPreloadStatus(`✅ Se precargaron <strong>${count} registros</strong> desde <code>${file.name}</code>.`);
+          } catch (err) {
+            showPreloadStatus(`❌ Error al leer archivo tabular: ${err.message}`, true);
+          }
+        };
+        reader.readAsArrayBuffer(file);
+      }
+    }
+
+    function parseBulkReports() {
+      const raw = document.getElementById('preloadBulkText').value || '';
+      const cleaned = raw.replace(/[\u200E\u200F\u202A-\u202E]/g, '').trim();
+      if (!cleaned) {
+        showPreloadStatus('Pegue al menos un reporte diario antes de procesar.', true);
+        return;
+      }
+
+      // Separar por "COF VULCAN" o encabezados repetidos "*CPP VULCAN*"
+      const chunks = cleaned
+        .split(/(?=COF\s+VULCAN|\*?CPP\s+VULCAN\*?)/i)
+        .map(c => c.trim())
+        .filter(c => c.length > 20);
+
+      let loaded = 0;
+      const dates = [];
+
+      chunks.forEach(chunk => {
+        const dateMatch = chunk.match(/(\d{1,2}[\/\-]\d{1,2}[\/\-]\d{4})/);
+        if (!dateMatch) return;
+        const targetKey = normalizeDateKey(dateMatch[1]);
+        if (!targetKey) return;
+
+        // Reutilizar el parser principal asignando temporalmente al textarea
+        const origText = document.getElementById('rawReportText').value;
+        document.getElementById('rawReportText').value = chunk;
+
+        const existing = ensureRecord(productionData[targetKey]);
+        const extractVal = (regex) => {
+          const m = chunk.match(regex);
+          return m ? parseFormattedNumber(m[1]) : null;
+        };
+
+        const operada = extractVal(/Producci[óo]n[`*\s]*:\s*[*`\s]*([\d.,()-]+)/i);
+        const diluente = extractVal(/Diluente[`*\s]*:\s*[*`\s]*([\d.,()-]+)/i);
+        const bombeo = extractVal(/Bombeo[`*\s]*:\s*[*`\s]*([\d.,()-]+)/i);
+        const fiscalizada = extractVal(/Fiscalizada[`*\s]*:\s*[*`\s]*([\d.,()-]+)/i);
+        const api = extractVal(/API[`*\s]*:\s*[*`\s]*([\d.,]+)/i);
+        const ays = extractVal(/%?\s*AyS[`*\s]*:\s*[*`\s]*([\d.,]+)/i);
+
+        let segregacionDCO = null;
+        const dcoMatch = chunk.match(/(?:^|\n)[*`\s]*(\(?\s*-?\s*[\d.,]+\s*\)?)[*`\s]*(?:(?:Balance|Blance)(?:\s+(positivo|negativo))?\s+(?:de\s+la\s+)?)?Segregaci[óo]n\s+DCO/i);
+        if (dcoMatch) {
+          const rv = parseFormattedNumber(dcoMatch[1]);
+          if (rv !== null) {
+            const v = Math.abs(rv);
+            segregacionDCO = ((dcoMatch[2] && dcoMatch[2].toLowerCase() === 'negativo') || rv < 0 || /\(/.test(dcoMatch[1])) ? -v : v;
+          }
+        }
+
+        let balanceNafta = null;
+        const naftaMatch = chunk.match(/(?:^|\n)[*`\s]*(\(?\s*-?\s*[\d.,]+\s*\)?)[*`\s]*(?:Balance|Blance)(?:\s+(positivo|negativo))?\s+de\s+inventario\s+de\s+Nafta/i);
+        if (naftaMatch) {
+          const rv = parseFormattedNumber(naftaMatch[1]);
+          if (rv !== null) {
+            const v = Math.abs(rv);
+            balanceNafta = ((naftaMatch[2] && naftaMatch[2].toLowerCase() === 'negativo') || rv < 0 || /\(/.test(naftaMatch[1])) ? -v : v;
+          }
+        }
+
+        let sumDifOp = 0, foundDifOp = false, sumOtrosPos = 0, foundOtrosPos = false;
+        const obsLines = [];
+        let captureObs = false;
+        chunk.split(/\r?\n/).forEach(line => {
+          const l = line.trim();
+          if (!l) return;
+          if (/^[*`\s]*\(\d|Cabillero|estimulaci[óo]n|pozos\s+deficientes|Optimizaci[óo]n|Optmizacion|Filtraci[óo]n|SSEE|Balance\s+(positivo|negativo)|Balance\s+de\s+inventario|Blance\s+de\s+inventario|Incremento\s+en\s+la\s+interfaz/i.test(l)) {
+            captureObs = true;
+          }
+          if (captureObs) {
+            obsLines.push(l.replace(/[*`]/g, ''));
+            const isSubItem = /^[-•]/.test(l) || /^MFC\d+/i.test(l);
+            const isBalanceLine = /\b(balance|blance)\b|segregaci[óo]n\s+dco|inventario|tanque\s+(?:del\s+)?cob/i.test(l);
+            if (!isSubItem && !isBalanceLine) {
+              const dm = l.match(/^[*`\s]*\((\d[\d.,]*)\)/);
+              if (dm) {
+                sumDifOp += Math.abs(parseFormattedNumber(dm[1]) || 0);
+                foundDifOp = true;
+              } else {
+                const pm = l.match(/^[*`\s]*(\d[\d.,]*)[*`\s]+(?:opti?mizacion|optimizaci[óo]n|incremento|aporte)/i);
+                if (pm) {
+                  sumOtrosPos += Math.abs(parseFormattedNumber(pm[1]) || 0);
+                  foundOtrosPos = true;
+                }
+              }
+            }
+          }
+        });
+
+        const finalDifOp = foundDifOp ? sumDifOp : existing.diferidaOperativa;
+        const finalDco = segregacionDCO !== null ? segregacionDCO : existing.segregacionDCO;
+        const finalNafta = balanceNafta !== null ? balanceNafta : existing.balanceNafta;
+        const finalOtrosPos = foundOtrosPos ? sumOtrosPos : existing.otrosAportes;
+
+        productionData[targetKey] = ensureRecord({
+          ...existing,
+          operada: operada !== null ? operada : existing.operada,
+          diluente: diluente !== null ? diluente : existing.diluente,
+          bombeo: bombeo !== null ? bombeo : existing.bombeo,
+          fiscalizada: fiscalizada !== null ? fiscalizada : existing.fiscalizada,
+          api: api !== null ? api : existing.api,
+          ays: ays !== null ? ays : existing.ays,
+          diferidaOperativa: finalDifOp,
+          segregacionDCO: finalDco,
+          balanceNafta: finalNafta,
+          otrosAportes: finalOtrosPos,
+          diferida: computeDiferidaBalance(finalDifOp, finalDco, finalNafta, finalOtrosPos),
+          obs: obsLines.length > 0 ? obsLines.join('\n') : existing.obs
+        });
+
+        document.getElementById('rawReportText').value = origText;
+        loaded++;
+        dates.push(formatShortDate(targetKey));
+      });
+
+      if (loaded > 0) {
+        saveLocalStorage();
+        renderAll();
+        showPreloadStatus(`✅ Se procesaron y precargaron <strong>${loaded} reportes</strong>: ${dates.join(', ')}.`);
+      } else {
+        showPreloadStatus('No se detectaron fechas válidas (DD-MM-YYYY) en el texto pegado.', true);
+      }
     }
   </script>
 </body>
