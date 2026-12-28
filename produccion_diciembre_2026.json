@@ -434,18 +434,18 @@
   "2026-12-28": {
     "meta": 21400,
     "metaLocked": true,
-    "operada": null,
-    "fiscalizada": null,
-    "bombeo": null,
-    "diferida": null,
+    "operada": 21274,
+    "fiscalizada": 21190,
+    "bombeo": 29033,
+    "diferida": 965,
     "positivoCabillero": null,
     "detalleDiferida": "",
-    "segregacionDCO": null,
+    "segregacionDCO": -258,
     "balanceNafta": null,
-    "diluente": null,
-    "api": null,
-    "ays": null,
-    "obs": ""
+    "diluente": 7585,
+    "api": 16.2,
+    "ays": 0.8,
+    "obs": "(110) Cabillero\n• MFC0205(110) Bomba Dañada\n(180) Optimización\n• MFC066(40) Post servicios\n• MFC0051(140) Post servicios\n• MFC0083(150) Chequeo de Fondo.\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600  Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n(258) Balance negativo de la segregación DCO."
   },
   "2026-12-29": {
     "meta": 21400,
