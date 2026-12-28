@@ -5,7 +5,7 @@
     "operada": 21527,
     "fiscalizada": 22410,
     "bombeo": 28561,
-    "diferida": 1175,
+    "diferida": 975,
     "positivoCabillero": null,
     "detalleDiferida": "",
     "segregacionDCO": 641,
@@ -13,7 +13,7 @@
     "diluente": 6792,
     "api": 16.6,
     "ays": 0.8,
-    "obs": "(250) Cabillero\n* *MFC0050(50) Tubería Rota\n(250) Optimización\n* MFC0143(150) Postservicio\n* MFC0164(100) Postservicio\n* MFC0083(150*) RA-RC\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n641 Balance positivo de la Segregación DCO."
+    "obs": "(50) Cabillero\n* *MFC0050(50) Tubería Rota\n(250) Optimización\n* MFC0143(150) Postservicio\n* MFC0164(100) Postservicio\n* MFC0083(150*) RA-RC\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n641 Balance positivo de la Segregación DCO."
   },
   "2026-12-02": {
     "meta": 21000,
