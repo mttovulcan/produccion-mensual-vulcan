@@ -466,18 +466,18 @@
   "2026-12-30": {
     "meta": 21400,
     "metaLocked": true,
-    "operada": 21888,
-    "fiscalizada": null,
+    "operada": 22540,
+    "fiscalizada": 22702,
     "bombeo": 29737,
     "diferida": 1135,
-    "positivoCabillero": null,
+    "positivoCabillero": 600,
     "detalleDiferida": "",
-    "segregacionDCO": null,
-    "balanceNafta": null,
-    "diluente": 7687,
-    "api": null,
-    "ays": null,
-    "obs": "(420) Cabillero\n• MFC0205(110) Bomba Dañada\n• MFC0052(100) Cabilla Suelta\n• MFC0187(210) Cabilla Suelta\n(40) Optimización\n• MFC066(40) Post servicios\n• MFC0083(150) Chequeo de Fondo.\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600  Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad."
+    "segregacionDCO": 452,
+    "balanceNafta": 200,
+    "diluente": 7487,
+    "api": 16.5,
+    "ays": 0.6,
+    "obs": "(420) Cabillero\n• MFC0205(110) Bomba Dañada\n• MFC0052(100) Cabilla Suelta\n• MFC0187(210) Cabilla Suelta\n(40) Optimización\n• MFC066(40) Post servicios\n• MFC0083(150) Chequeo de Fondo.\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600 Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n452 Balance positivo de la segregación DCO.\n200 Balance positivo de inventario de Nafta del COB."
   },
   "2026-12-31": {
     "meta": 21400,
