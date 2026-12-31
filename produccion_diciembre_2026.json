@@ -482,18 +482,18 @@
   "2026-12-31": {
     "meta": 21400,
     "metaLocked": true,
-    "operada": null,
-    "fiscalizada": null,
-    "bombeo": null,
-    "diferida": null,
+    "operada": 22991,
+    "fiscalizada": 26756,
+    "bombeo": 34286,
+    "diferida": 1135,
     "positivoCabillero": null,
     "detalleDiferida": "",
-    "segregacionDCO": null,
-    "balanceNafta": null,
-    "diluente": null,
-    "api": null,
-    "ays": null,
-    "obs": ""
+    "segregacionDCO": 164,
+    "balanceNafta": 227,
+    "diluente": 7694,
+    "api": 16.5,
+    "ays": 0.7,
+    "obs": "(350) Cabillero\n• MFC0052(100) Cabilla Suelta\n• MFC0187(210) Cabilla Suelta\n• MFC066(40) Tubería Rota\n(110) Optimización\n• MFC0205(110) Post servicios\n• MFC0083(150) Chequeo de Fondo.\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n600 Optimizacion de pozos provenientes de servicios de cabillero y por oportunidad.\n164 Balance positivo de la segregación DCO.\n227 Balance positivo de inventario de Nafta del COB."
   },
   "2026-11-30": {
     "meta": 21300,
