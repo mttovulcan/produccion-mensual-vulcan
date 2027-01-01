@@ -6334,5 +6334,21 @@
     "api": 171,
     "ays": 6,
     "obs": "(590) Diferida de Cabillero\n* MFC0151(60) Rediseño\n* MFC0179(110) Bomba Dañada\n* MFC0161(160) Bomba Dañada\n* MFC0063(150') Tubería Rota\n* MFC0225(30) Pesca de Cabilla\n* MFC0196(230) Pesca de Cabilla\n\n(500) Pozos por fallas menores\n* MFC0125(70): Reemplazo de Variador\n* MFC-181(470): Reemplazo de Cabezal Activo\n* MFC0074(130): Reemplazo de Variador Activo\n* MFC0144(150): Falla eléctrica en Variador\n\n(367) 04 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n\n(639) 08 pozos deficientes, en secuencia para Limpieza y estimulación\n\n(271) Pozos por ajuste de potencial por PBHP optimizada\n* MFC0199(139)\n* MFC0087(55)\n* MFC0085(30)\n* MFC0188(22)\n* MFC0239(25) \n\n700 Incorporación de 7 pozos Categoría 3: MFC0077(54), MFC0096(49), MFC0120 (17), MFC0171(138), MFC0180(161), MFC-196(227), MFC0225(22)\n\n552 Balance positivo de la segregación DCO"
+  },
+  "2027-01-01": {
+    "meta": 0,
+    "metaLocked": false,
+    "operada": 20589,
+    "fiscalizada": 16255,
+    "bombeo": 25304,
+    "diferida": 1135,
+    "positivoCabillero": null,
+    "detalleDiferida": "",
+    "segregacionDCO": null,
+    "balanceNafta": -868,
+    "diluente": 8827,
+    "api": 16.5,
+    "ays": 0.4,
+    "obs": "(350) Cabillero\n• MFC0052(100) Cabilla Suelta\n• MFC0187(210) Cabilla Suelta\n• MFC066(40) Tubería Rota\n• MFC0083(150) Tubería Rota\n(110) Optimización\n• MFC0205(110) Post servicios\n(183) 03 Pozos en secuencia de estimulación con DCO por Baja sumergencia\n(492) 04 pozos deficientes, en secuencia para Limpieza y estimulación.\n(222) Balance negativo de la segregación Merey.\n(868) Balance negativo de inventario de Nafta del COB/Remiga"
   }
 }
